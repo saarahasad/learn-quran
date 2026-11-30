@@ -1128,3 +1128,281 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Study cards: colour marks the point, the words stay on white. */
+.aq2 .aq-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.aq2 .aq2-point {
+  color: #1c1917;
+  font-weight: 800;
+}
+
+.aq2 .aq2-ribbon,
+.aq2 .aq2-ribbon--green,
+.aq2 .aq2-ribbon--crimson,
+.aq2 .aq2-ribbon--gold,
+.aq2 .aq2-ribbon--yellow,
+.aq2 .aq2-ribbon--sky,
+.aq2 .aq2-band,
+.aq2 .aq2-band--teal,
+.aq2 .aq2-band--rose,
+.aq2 .aq2-band--gold,
+.aq2 .aq2-band--yellow,
+.aq2 .aq2-band--coral,
+.aq2 .aq2-band--ice,
+.aq2 .aq2-band--magenta,
+.aq2 .aq2-scroll,
+.aq2 .aq2-face,
+.aq2 .aq2-face--1,
+.aq2 .aq2-face--2,
+.aq2 .aq2-face--3,
+.aq2 .aq2-bubble,
+.aq2 .aq2-bubble--purple,
+.aq2 .aq2-bubble--teal {
+  background: #fff;
+  color: #1c1917;
+  clip-path: none;
+  border-radius: 14px;
+  border: 1px solid #e7e5e4;
+  border-left: 5px solid #1497b0;
+  box-shadow: none;
+}
+
+.aq2 .aq2-ribbon--green,
+.aq2 .aq2-band--teal { border-left-color: #0f9f8f; }
+.aq2 .aq2-ribbon--crimson,
+.aq2 .aq2-band--rose,
+.aq2 .aq2-scroll { border-left-color: #d01232; }
+.aq2 .aq2-ribbon--gold,
+.aq2 .aq2-ribbon--yellow,
+.aq2 .aq2-band--gold,
+.aq2 .aq2-band--yellow,
+.aq2 .aq2-band--coral { border-left-color: #e0a100; }
+.aq2 .aq2-ribbon--sky,
+.aq2 .aq2-band--ice { border-left-color: #2a7de1; }
+.aq2 .aq2-band--magenta,
+.aq2 .aq2-bubble--purple { border-left-color: #6d4ea8; }
+.aq2 .aq2-bubble--teal { border-left-color: #0f9f8f; }
+.aq2 .aq2-face--1 { border-left-color: #f47a2a; }
+.aq2 .aq2-face--2 { border-left-color: #1aa3b5; }
+.aq2 .aq2-face--3 { border-left-color: #2c3e50; }
+
+.aq2 .aq2-ribbon p,
+.aq2 .aq2-ribbon--gold p,
+.aq2 .aq2-ribbon--yellow p,
+.aq2 .aq2-band p,
+.aq2 .aq2-band--teal :is(p, span),
+.aq2 .aq2-band--magenta :is(p, span),
+.aq2 .aq2-band--rose :is(p, span),
+.aq2 .aq2-band--gold :is(p, span),
+.aq2 .aq2-band--yellow :is(p, span),
+.aq2 .aq2-band--coral :is(p, span),
+.aq2 .aq2-band--ice :is(p, span),
+.aq2 .aq2-scroll,
+.aq2 .aq2-scroll p,
+.aq2 .aq2-face,
+.aq2 .aq2-face--1,
+.aq2 .aq2-face--1 :is(span),
+.aq2 .aq2-face--2,
+.aq2 .aq2-face--2 :is(span),
+.aq2 .aq2-face--3,
+.aq2 .aq2-face--3 :is(span),
+.aq2 .aq2-bubble,
+.aq2 .aq2-bubble--purple,
+.aq2 .aq2-bubble--purple .aq2-ayah-inline,
+.aq2 .aq2-bubble--teal,
+.aq2 .aq2-bubble--teal .aq2-ayah-inline {
+  color: #1c1917;
+  font-weight: 450;
+  line-height: 1.7;
+  text-align: left;
+}
+
+.aq2 .aq2-ribbon .aq2-ayah-inline,
+.aq2 .aq2-band .aq2-ayah-inline,
+.aq2 .aq2-band--rose .aq2-ayah-inline,
+.aq2 .aq2-band--gold .aq2-ayah-inline,
+.aq2 .aq2-band--yellow .aq2-ayah-inline,
+.aq2 .aq2-band--coral .aq2-ayah-inline,
+.aq2 .aq2-band--ice .aq2-ayah-inline,
+.aq2 .aq2-band--teal .aq2-ayah-inline,
+.aq2 .aq2-band--magenta .aq2-ayah-inline,
+.aq2 .aq2-scroll .aq2-ayah-inline,
+.aq2 .aq2-bubble .aq2-ayah-inline,
+.aq2 .aq2-face .aq2-ayah-inline {
+  color: #1f8a4c;
+  font-style: italic;
+  font-weight: 650;
+}
+
+.aq2 .aq2-pill {
+  align-items: start;
+  border-radius: 14px;
+  border: 1px solid #e7e5e4;
+  border-left-width: 5px;
+  background: #fff;
+}
+
+.aq2 .aq2-pill--green { border-left-color: #3d9a4a; }
+.aq2 .aq2-pill--crimson { border-left-color: #e23b4a; }
+.aq2 .aq2-pill--purple { border-left-color: #6d4ea8; }
+.aq2 .aq2-pill--orange { border-left-color: #f08a24; }
+.aq2 .aq2-pill--gold { border-left-color: #e0a100; }
+.aq2 .aq2-pill--blue { border-left-color: #2a7de1; }
+
+.aq2 .aq2-pill-n { background: #1497b0; }
+.aq2 .aq2-pill--green .aq2-pill-n { background: #3d9a4a; }
+.aq2 .aq2-pill--crimson .aq2-pill-n { background: #e23b4a; }
+.aq2 .aq2-pill--purple .aq2-pill-n { background: #6d4ea8; }
+.aq2 .aq2-pill--orange .aq2-pill-n { background: #f08a24; }
+.aq2 .aq2-pill--gold .aq2-pill-n { background: #e0a100; }
+.aq2 .aq2-pill--blue .aq2-pill-n { background: #2a7de1; }
+
+.aq2 .aq2-pill p,
+.aq2 .aq2-pill p:first-child,
+.aq2 .aq2-reason p,
+.aq2 .aq2-scroll p,
+.aq2 .aq2-scroll p:first-child {
+  font-weight: 450;
+  line-height: 1.7;
+}
+
+.aq2 .aq2-reason {
+  padding: 0.85rem 0.95rem;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid #e7e5e4;
+}
+
+.aq2 .aq2-reason-panel {
+  background: transparent;
+  padding: 0;
+}
+
+.aq2 .aq2-band .aq2-band-n {
+  border-radius: 50%;
+  background: #1497b0;
+  color: #fff;
+}
+
+.aq2 .aq2-sheet,
+.aq2 .aq2-notch {
+  background: #fff;
+  border: 1px solid #e7e5e4;
+  border-radius: 16px;
+}
+
+.aq2 .aq2-notch::after {
+  display: none;
+}
+
+.aq2 .aq2-notch {
+  padding: 1rem 1.05rem;
+}
+
+/* Reading: one line to learn, then the proof, then the next idea. */
+.course-main-inner.wide > .aq2.aq-lesson {
+  max-width: 40rem;
+}
+
+.aq2 .aq-body > .aq2-mark {
+  margin-top: 1.9rem;
+  margin-bottom: 0.15rem;
+  line-height: 1.3;
+}
+
+.aq2 .aq-body > .aq2-mark:first-child {
+  margin-top: 0;
+}
+
+.aq2 .aq2-prose p,
+.aq2 .aq2-sheet p,
+.aq2 .aq2-notch p,
+.aq2 .aq2-ask p,
+.aq2 .aq2-ribbon p,
+.aq2 .aq2-reason p,
+.aq2 .aq2-band p,
+.aq2 .aq2-pill p,
+.aq2 .aq2-scroll p {
+  color: #44403c;
+  line-height: 1.75;
+}
+
+.aq2 .aq2-point {
+  color: #1c1917;
+  font-weight: 750;
+}
+
+.aq2 span.aq2-quote {
+  display: block;
+  margin: 0.7rem 0 0.1rem;
+  padding: 0.65rem 0.85rem 0.7rem 0.9rem;
+  border-left: 3px solid #1f8a4c;
+  border-radius: 0 12px 12px 0;
+  background: #f3faf5;
+  color: #166534;
+  font-style: italic;
+  font-weight: 550;
+  line-height: 1.65;
+}
+
+.aq2 span.aq2-quote.aq2-quote--ayah {
+  border-left-color: #1f8a4c;
+  background: #f3faf5;
+  color: #166534;
+}
+
+.aq2 span.aq2-quote.aq2-quote--hadith {
+  border-left-color: #c2410c;
+  background: #fff8f1;
+  color: #9a3412;
+}
+
+.aq2 span.aq2-quote cite {
+  display: block;
+  margin-top: 0.35rem;
+  color: #78716c;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 0.82rem;
+}
+
+.aq2 .aq2-band,
+.aq2 .aq2-band--teal,
+.aq2 .aq2-band--rose,
+.aq2 .aq2-band--gold,
+.aq2 .aq2-band--yellow,
+.aq2 .aq2-band--coral,
+.aq2 .aq2-band--ice,
+.aq2 .aq2-band--magenta,
+.aq2 .aq2-pill,
+.aq2 .aq2-pill--green,
+.aq2 .aq2-pill--crimson,
+.aq2 .aq2-pill--purple,
+.aq2 .aq2-pill--orange,
+.aq2 .aq2-pill--gold,
+.aq2 .aq2-pill--blue,
+.aq2 .aq2-reason {
+  border-left-color: #d6d3d1;
+  --moon: #1497b0;
+}
+
+.aq2 .aq2-band {
+  align-items: start;
+}
+
+.aq2 .aq2-pill-n,
+.aq2 .aq2-pill--green .aq2-pill-n,
+.aq2 .aq2-pill--crimson .aq2-pill-n,
+.aq2 .aq2-pill--purple .aq2-pill-n,
+.aq2 .aq2-pill--orange .aq2-pill-n,
+.aq2 .aq2-pill--gold .aq2-pill-n,
+.aq2 .aq2-pill--blue .aq2-pill-n,
+.aq2 .aq2-band .aq2-band-n {
+  background: #1497b0;
+  color: #fff;
+}

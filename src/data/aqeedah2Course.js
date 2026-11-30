@@ -1127,23 +1127,27 @@ export const AQEEDAH2_UNITS = [
         icon: "13",
         sections: [
           {
-            type: "intro",
-            text: "This unit studies Tawhid al-asma wa’s-sifat: believing in Allah’s names and attributes as they came in the Book and Sunnah, without distortion, denial, asking how, or likening Him to the creation.",
+            type: "chapterPlate",
+            n: "3",
+            title: "Oneness of the divine names and attributes",
+            subtitle: "(Tawhid al-asma wa’s-sifat)",
           },
           {
-            type: "roadmap",
+            type: "studyIndex",
+            label: "In this unit we will study",
             items: [
               {
-                title: "Oneness of the divine names and attributes",
-                subtitle: "Tawhid al-asma wa’s-sifat — its meaning according to Ahl as-Sunnah",
+                title: "Oneness of the divine names and attributes (Tawhid al-asma wa’s-sifat)",
+                tone: "gold",
               },
               {
-                title: "Ways the divine attributes are misinterpreted and distorted",
-                subtitle: "Denying the attributes, likening Allah to His creation, and discussing how His attributes are",
+                title: "Ways in which the divine attributes are misinterpreted and distorted",
+                detail: "(denying the attributes, likening Allah to His creation, discussing how His attributes are)",
+                tone: "crimson",
               },
               {
-                title: "Evidence for Tawhid al-asma wa’s-sifat",
-                subtitle: "Affirming the attributes and denying any likeness to the creation",
+                title: "Evidence to prove the Oneness of the divine names and attributes (Tawhid al-asma wa’s-sifat)",
+                tone: "gold",
               },
             ],
           },
@@ -1151,167 +1155,476 @@ export const AQEEDAH2_UNITS = [
       },
       {
         id: "asma-overview",
-        title: "Oneness of the names and attributes",
+        title: "Oneness of the divine names and attributes",
         icon: "14",
         sections: [
           {
-            type: "heading",
-            kicker: "Tawhid al-asma wa’s-sifat",
-            title: "Meaning of the Oneness of the divine names and attributes",
-          },
-          {
-            type: "definition",
-            label: "What is meant",
-            body: "To believe in the names and attributes of Allah ﷻ that are mentioned in His Book and in the Sunnah of His Messenger ﷺ, believing in their meanings and rulings in a manner that is appropriate to the majesty of Allah ﷻ, without misinterpreting or distorting them, denying them, discussing how they are, or likening them to the attributes of His creation.",
-          },
-          {
-            type: "intro",
-            text: "This is the definition given by Ahl as-Sunnah wa’l-Jama‘ah. The way in which they discuss this matter is as follows:",
-          },
-          {
-            type: "conditions",
-            items: [
+            type: "lessonSheet",
+            badge: "Oneness of the divine names and attributes",
+            badgeNote: "(Tawhid al-asma wa’s-sifat)",
+            blocks: [
               {
-                n: 1,
-                title: "With regard to affirmation",
-                body: "They affirm that which Allah affirmed for Himself in His Book or on the lips of His Messenger ﷺ, without misinterpreting or distorting, denying, discussing how, or likening Him to His creation.",
+                kind: "mark",
+                text: "Meaning of the Oneness of the divine names and attributes (Tawhid al-asma wa’s-sifat):",
               },
               {
-                n: 2,
-                title: "With regard to negation",
-                body: "They negate that which Allah negated for Himself in His Book or on the lips of His Messenger ﷺ, whilst believing and affirming the perfect quality that is opposite to that which Allah negated for Himself.",
+                text: "What is meant is to believe in the names and attributes of Allah ﷻ that are mentioned in His Book and in the Sunnah of His Messenger ﷺ, believing in their meanings and rulings in a manner that is appropriate to the majesty of Allah ﷻ, without misinterpreting or distorting them, denying them, discussing how they are or likening them to the attributes of His creation.",
               },
               {
-                n: 3,
-                title: "That concerning which there is neither negation nor affirmation",
-                body: "This refers to matters concerning which the scholars differed, such as whether Allah has a physical body, whether He occupies space, whether He has a direction, and so on. Their way of addressing such matters is as follows:",
+                parts: [
+                  "This is the definition of the divine names and attributes given by Ahl as-Sunnah wa’l-Jama‘ah. ",
+                  { em: "The way in which they discuss this matter is as follows:" },
+                ],
               },
             ],
           },
           {
-            type: "pair",
-            items: [
-              {
-                tone: "a",
-                title: "They refrain from using these terms",
-                body: "There is nothing in the Quran or Sunnah to indicate whether such terms are to be negated or affirmed.",
-              },
-              {
-                tone: "affirmation",
-                title: "They examine what such terms mean",
-                body: "If what is meant is false and incorrect, and Allah is far above that, they reject it. If what is meant is true, and is not unbefitting with regard to Allah, they accept it.",
-              },
+            type: "ribbon",
+            tone: "crimson",
+            paras: [
+              "1. With regard to affirmation:",
+              "They affirm that which Allah affirmed for Himself in His Book or on the lips of His Messenger ﷺ, without misinterpreting or distorting, denying, discussing how or likening Him to His creation.",
             ],
           },
           {
-            type: "note",
-            tone: "info",
-            title: "Why this is required",
-            body: "Discussing in detail what must be, what is possible, and what is not possible with regard to Allah ﷻ cannot be known except by referring to the Quran and Sunnah. Whatever is in accordance with them is to be accepted, and whatever is contrary to them is to be rejected.",
+            type: "ribbon",
+            tone: "gold",
+            paras: [
+              "2. With regard to negation:",
+              "They negate that which Allah negated for Himself in His Book or on the lips of His Messenger ﷺ, whilst believing and affirming the perfect quality that is opposite to that which Allah negated for Himself. This will be explained below.",
+            ],
           },
           {
-            type: "heading",
-            title: "The basic principle of Ahl as-Sunnah wa’l-Jama‘ah",
+            type: "ribbon",
+            tone: "sky",
+            paras: [
+              "3. That concerning which there is neither negation nor affirmation:",
+              "This refers to matters concerning which the scholars differed, such as whether Allah has a physical body, whether He occupies space, whether He has a direction, and so on.",
+              "Their way of addressing such matters is as follows:",
+            ],
           },
           {
-            type: "ayah",
-            text: "There is nothing like unto Him, and He is the Hearing, the Seeing.",
-            ref: "ash-Shura 42:11",
+            type: "ribbon",
+            tone: "sky",
+            paras: [
+              "They refrain from using these terms, because there is nothing in the Quran or Sunnah to indicate whether they are to be negated or affirmed.",
+            ],
           },
           {
-            type: "intro",
-            text: "In this verse, there is negation of any resemblance between the Creator and the created being in every aspect, yet it also affirms the divine attributes of hearing and seeing. This indicates that what is affirmed of Allah’s hearing and seeing is not like what is affirmed for created beings of these two attributes.",
+            type: "ribbon",
+            tone: "crimson",
+            paras: [
+              "With regard to what such terms mean, they examine the matter further. If what is meant by it is false and incorrect, and Allah is far above that, then they reject it. If what is meant is true, and is not unbefitting with regard to Allah, then they accept it. This will be explained below.",
+            ],
           },
           {
-            type: "note",
-            tone: "highlight",
-            title: "The principle in this verse",
-            body: "Ahl as-Sunnah wa’l-Jama‘ah deny that the attributes of Allah ﷻ could be likened to those of created beings, whilst affirming the divine attributes in a manner that is befitting to Allah’s majesty.",
+            type: "prose",
+            paras: [
+              "This is what is required with regard to this issue, because discussing in detail what must be, what is possible and what is not possible with regard to Allah ﷻ is something that cannot be known except by referring to the Quran and Sunnah. Whatever is in accordance with them is to be accepted, and whatever is contrary to them is to be rejected.",
+              "The basic principle of Ahl as-Sunnah wa’l-Jama‘ah with regard to the topic of the divine names and attributes is the verse in which Allah ﷻ says: {There is nothing like unto Him, and He is the Hearing, the Seeing} [ash-Shura 42:11].",
+              "In this verse, there is negation of any resemblance between the Creator and the created being in every aspect, yet it also affirms the divine attributes of hearing and seeing. This indicates that what is affirmed of Allah’s hearing and seeing is not like what is affirmed for created beings of these two attributes.",
+            ],
           },
           {
-            type: "intro",
-            text: "Allah ﷻ says:",
+            type: "ribbon",
+            tone: "crimson",
+            paras: [
+              "This verse represents the principle followed by Ahl as-Sunnah wa’l-Jama‘ah, which is to deny that the attributes of Allah ﷻ could be likened to those of created beings, whilst affirming the divine attributes in a manner that is befitting to Allah’s majesty.",
+            ],
           },
           {
-            type: "ayah",
-            text: "Certainly has Allah heard the speech of the one who argues with you, [O Muhammad], concerning her husband and directs her complaint to Allah. And Allah hears your dialogue; indeed, Allah is Hearing and Seeing.",
-            ref: "al-Mujadilah 58:1",
+            type: "prose",
+            paras: [
+              "Allah ﷻ says: {Certainly has Allah heard the speech of the one who argues with you, [O Muhammad], concerning her husband and directs her complaint to Allah. And Allah hears your dialogue; indeed, [O Muhammad], Allah is Hearing and Seeing} [al-Mujadilah 58:1].",
+              "In Sahih al-Bukhari it is narrated in a mu‘allaq report that Aisha رضي الله عنها said: Praise be to Allah Whose hearing encompasses all sounds. The woman who argued came to the Prophet ﷺ to speak to him, whilst I was in some corner of the house and could not hear. Then Allah ﷻ revealed the words: {Certainly has Allah heard the speech of the one who argues with you, [O Muhammad], concerning her husband …} [al-Mujadilah 58:1].",
+              "Other evidence that the attributes of Allah ﷻ cannot be likened or compared to those of His creation is seen in the verse: {So do not assert similarities to Allah} [an-Nahl 16:74].",
+              "At-Tabari said: So do not compare Allah to anything, and do not liken Him to what you think is similar, for there is nothing like Him or similar to Him.",
+              "What is said about His hearing and seeing may also be said about other divine attributes.",
+            ],
           },
           {
-            type: "note",
-            tone: "benefit",
-            title: "Aisha رضي الله عنها in Sahih al-Bukhari (mu‘allaq)",
-            body: "Praise be to Allah Whose hearing encompasses all sounds. The woman who argued came to the Prophet ﷺ to speak to him, whilst I was in some corner of the house and could not hear. Then Allah ﷻ revealed: “Certainly has Allah heard the speech of the one who argues with you, [O Muhammad], concerning her husband…”",
+            type: "ribbon",
+            tone: "crimson",
+            paras: [
+              "It is important to understand that every attribute that is affirmed for Allah ﷻ is a perfect attribute for which He is to be praised; there is no shortcoming whatsoever in those attributes. All the attributes of Allah ﷻ are to be affirmed in the most perfect way.",
+              "Everything that Allah negates for Himself is an imperfect attribute and is contrary to His inevitable perfection. All attributes of imperfection are impossible in the case of Allah ﷻ, because He must inevitably be perfect.",
+            ],
           },
           {
-            type: "intro",
-            text: "Other evidence that the attributes of Allah ﷻ cannot be likened or compared to those of His creation:",
-          },
-          {
-            type: "ayah",
-            text: "So do not assert similarities to Allah.",
-            ref: "an-Nahl 16:74",
-          },
-          {
-            type: "note",
-            tone: "info",
-            title: "At-Tabari said",
-            body: "So do not compare Allah to anything, and do not liken Him to what you think is similar, for there is nothing like Him or similar to Him. What is said about His hearing and seeing may also be said about other divine attributes.",
-          },
-          {
-            type: "note",
-            tone: "warning",
-            title: "It is important to understand",
-            body: "Every attribute that is affirmed for Allah ﷻ is a perfect attribute for which He is to be praised; there is no shortcoming whatsoever in those attributes. All the attributes of Allah ﷻ are to be affirmed in the most perfect way. Everything that Allah negates for Himself is an imperfect attribute and is contrary to His inevitable perfection. All attributes of imperfection are impossible in the case of Allah ﷻ, because He must inevitably be perfect.",
-          },
-          {
-            type: "note",
-            tone: "benefit",
-            title: "A principle of negation",
-            body: "Whenever Allah negates something for Himself, that attribute should be negated and the opposite attribute must be affirmed in a perfect sense.",
-          },
-          {
-            type: "evidence",
-            items: [
-              {
-                n: 1,
-                lead: "Injustice",
-                body: "Allah negates injustice for Himself. That means Allah cannot be unjust, and that the opposite — justice — must be affirmed in a perfect sense.",
-              },
-              {
-                n: 2,
-                lead: "Weariness",
-                body: "Allah ﷻ negates weariness (fatigue) for Himself. That means Allah cannot be affected by weariness, and that the opposite — strength — must be affirmed in a perfect sense.",
-              },
-              {
-                n: 3,
-                lead: "Sleep",
-                body: "Sleep is also negated, because the perfect nature of His being the Sustainer of all existence is affirmed. The same applies to everything that Allah has negated for Himself. And Allah knows best.",
-              },
+            type: "ribbon",
+            tone: "yellow",
+            paras: [
+              "There is a principle which says that whenever Allah negates something for Himself, what is meant is that this attribute should be negated and the opposite attribute must be affirmed in a perfect sense.",
+              "For example, Allah negates for Himself injustice. What is meant is that Allah cannot be unjust, and at the same time it means that the opposite, which is justice, must be affirmed in a perfect sense.",
+              "Another example is: Allah ﷻ negates for Himself weariness, which is fatigue. What is meant is that Allah cannot be affected by weariness, and at the same time it means that the opposite, which is strength, must be affirmed in a perfect sense.",
+              "Sleep is also negated, because the perfect nature of His being the Sustainer of all existence is affirmed. And the same applies to everything that Allah has negated for Himself. And Allah knows best.",
             ],
           },
         ],
       },
       {
         id: "asma-categories",
-        title: "Categories of people regarding it",
+        title: "Without distorting, denying, discussing how or likening",
         icon: "15",
-        draft: true,
-        sections: comingSoon("Categories of people regarding the names and attributes"),
+        sections: [
+          {
+            type: "mark",
+            text: "We often hear the words “without distorting, denying, discussing how or likening.” What does that mean?",
+          },
+          {
+            type: "prose",
+            tone: "red",
+            paras: ["The answer is:"],
+          },
+          {
+            type: "ribbon",
+            tone: "green",
+            paras: [
+              "Distorting means altering either the wording or the meaning of the text. This is of three types:",
+            ],
+          },
+          {
+            type: "reasons",
+            items: [
+              {
+                n: 1,
+                tone: "green",
+                paras: [
+                  "The first type is distortion of the pronunciation in such a way that it alters the meaning, such as when some of them distort the words {wa kallama Allahu Moosaa takleeman (And Allah spoke to Moses with [direct] speech)} [an-Nisa 4:164], reading the phrase as “wa kallama Allaha Musa takleeman”, which distorts the meaning and suggests that the one who spoke was Musa ﷺ.",
+                ],
+              },
+              {
+                n: 2,
+                tone: "crimson",
+                paras: [
+                  "The second type is distortion of the pronunciation without altering the meaning, such as changing {Al-hamdu Lillaahi Rabb il-‘aalameen} to “Alhamda Lillahi Rabb al-Aalamin.” This usually stems from not knowing how to pronounce it correctly, because the one who does that usually has no ulterior motive.",
+                ],
+              },
+              {
+                n: 3,
+                tone: "gold",
+                paras: [
+                  "The third type is distortion of the meaning, which means interpreting a word in a way other than the apparent meaning without evidence, such as interpreting the two hands that are attributed to Allah ﷻ as referring to strength and blessing, and the like, as some misinterpret the verse in which Allah ﷻ says: {Rather, both His hands are extended} [al-Ma‘idah 5:64].",
+                ],
+              },
+            ],
+          },
+          {
+            type: "prose",
+            tone: "red",
+            paras: [
+              "Denying: this means denying the names and attributes that must be attributed to Allah ﷻ, or denying some of them. It is of two types:",
+            ],
+          },
+          {
+            type: "reasons",
+            items: [
+              {
+                n: 1,
+                tone: "orange",
+                paras: [
+                  "1. Complete denial",
+                  "such as the denial of the Jahamis, who denied the divine attributes, and the extremists among them also denied the divine names.",
+                ],
+              },
+              {
+                n: 2,
+                tone: "orange",
+                paras: [
+                  "2. Partial denial",
+                  "such as the denial of the Ash‘aris who deny some of the divine attributes and not others.",
+                ],
+              },
+            ],
+          },
+          {
+            type: "mark",
+            text: "The difference between distortion and denial:",
+          },
+          {
+            type: "prose",
+            paras: [
+              "Distortion is a rejection of the correct meaning as indicated by the texts, and replacing it with another, incorrect meaning.",
+              "Denial, on the other hand, is a rejection of the correct meaning, without replacing it with any other meaning.",
+            ],
+          },
+          {
+            type: "ribbon",
+            tone: "sky",
+            paras: [
+              "The first one of this ummah who is known for denying the divine attributes is al-Ja‘d ibn Dirham.",
+            ],
+          },
+          {
+            type: "ribbon",
+            tone: "yellow",
+            paras: [
+              "Discussing how: This refers to speaking of how an attribute is, such as if someone says: The Hand of Allah is like this… Or: His descent to the lowest heaven is like this…",
+              "Likening (tamtheel): this means affirming that one thing is like another.",
+              "A similar concept is tashbeeh, which means affirming that one thing is similar to another.",
+            ],
+          },
+          {
+            type: "prose",
+            paras: [
+              "Tamtheel implies that one thing is like another in every respect.",
+              "Tashbeeh means that two things are similar and are the same in most attributes. These two terms may be used interchangeably.",
+            ],
+          },
+          {
+            type: "mark",
+            text: "The difference between likening (tamtheel or tashbeeh) and discussing how is twofold:",
+          },
+          {
+            type: "reasons",
+            items: [
+              {
+                n: 1,
+                tone: "orange",
+                paras: [
+                  "The first difference is that discussing how means speaking about how a thing is, either in general terms (not comparing it to anything else) or in specific terms, by comparing it to something else.",
+                  "As for likening (tamtheel or tashbeeh), it means speaking about attributes in specific terms by likening it or comparing it to something else.",
+                  "Based on that, discussing how is more general than likening or comparing.",
+                ],
+              },
+              {
+                n: 2,
+                tone: "orange",
+                paras: [
+                  "The second difference is that discussing how is only used when discussing the divine attributes, whereas likening and comparing may be used when discussing estimates, attributes and essence.",
+                ],
+              },
+            ],
+          },
+          {
+            type: "ribbon",
+            tone: "sky",
+            paras: [
+              "Moreover, the likening (tashbeeh) that was the cause of many people being misled is of two types:",
+            ],
+          },
+          {
+            type: "ribbon",
+            tone: "gold",
+            paras: ["The first type is likening the created being to the Creator."],
+          },
+          {
+            type: "ribbon",
+            tone: "gold",
+            paras: ["The second type is likening the Creator to the created being."],
+          },
+          {
+            type: "prose",
+            paras: [
+              "As for likening the created being to the Creator, what it means is attributing something to the created being that is unique to the Creator, whether it comes under the heading of actions, rights or attributes. This takes three forms:",
+            ],
+          },
+          {
+            type: "reasons",
+            items: [
+              {
+                n: 1,
+                tone: "crimson",
+                paras: [
+                  "1. That which is done by the one who associates others with Allah in His Lordship, and claims that there is another creator alongside Allah.",
+                ],
+              },
+              {
+                n: 2,
+                tone: "orange",
+                paras: [
+                  "2. That which is done by the polytheists with their idols, as they claim that they have a right to be worshipped, so they worship them alongside Allah ﷻ.",
+                ],
+              },
+              {
+                n: 3,
+                tone: "teal",
+                paras: [
+                  "3. That which is done by those who go to extremes in praising the Prophet ﷺ or anyone else, such as what al-Busayri said [in al-Burdah]: “Part of your generous gifts is this world and its counterpart [the Hereafter], and part of your knowledge is knowledge of al-Lawh al-Mahfuz and what the Pen wrote.”",
+                ],
+              },
+            ],
+          },
+          {
+            type: "prose",
+            paras: [
+              "With regard to likening the Creator to the created being, what it means is affirming for Allah ﷻ, with regard to His Essence and unique attributes, what is affirmed for the created being, such as saying: The two Hands of Allah are like the two hands of created beings, and His rising over His Throne is like their sitting, and so on.",
+            ],
+          },
+          {
+            type: "ribbon",
+            tone: "crimson",
+            paras: [
+              "It was said that the first one who promoted this type of likening was Hisham ibn al-Hakam ar-Rafidi. And Allah knows best.",
+            ],
+          },
+        ],
       },
       {
         id: "asma-transgression",
-        title: "Transgression regarding the names and attributes",
+        title: "Who were the Jahamis and the Mutazila?",
         icon: "16",
-        draft: true,
-        sections: comingSoon("Transgression and its meaning"),
+        sections: [
+          {
+            type: "mark",
+            text: "Who were the Jahamis?",
+          },
+          {
+            type: "prose",
+            paras: [
+              "The Jahamis were one of the groups of Islamic philosophers who claimed to be Muslims, but they held wrong views about belief (Aqeedah) with regard to the concept of faith, and with regard to the attributes and names of Allah ﷻ. This group is named after its founder, al-Jahm ibn Safwan al-Khurasani.",
+              "al-Jahm ibn Safwan led many people astray; he was followed in his views by a man called Wasil ibn Ataa, and another man called Amr ibn Ubayd. The views of the Mutazila are ascribed to them.",
+              "The Jahamis are the ones who said that man has no power at all; rather he is like an inanimate object. They also said that Paradise and Hell will cease to exist after their people enter them, so that there will be nothing in existence except Allah ﷻ, and that faith means acknowledging Allah only, and disbelief means ignorance of Him only. Thus they went against the texts of the Quran and Sunnah.",
+            ],
+          },
+          {
+            type: "mark",
+            text: "Al-Ja‘d ibn Dirham",
+          },
+          {
+            type: "prose",
+            paras: [
+              "Al-Ja‘d ibn Dirham was the shaykh of al-Jahm ibn Safwan. He was an innovator who went astray; he claimed that Allah did not take Ibrahim as a khaleel (close friend), and that He did not speak to Musa. He was the first one to introduce the view that the Quran is created, and to deny the attributes of Allah.",
+              "It is narrated that Khalid ibn Abdillah al-Qasri addressed the people on the Day of Sacrifice (al-Adha) in Wasit, Iraq, and said: O people, offer your sacrifices; may Allah accept your sacrifices. I am going to sacrifice (execute) al-Ja‘d ibn Dirham, because he claimed that Allah did not take Ibrahim as a khaleel (close friend), and that He did not speak to Musa. Then he came down and executed him. This is a well-known story.",
+            ],
+          },
+          {
+            type: "ribbon",
+            tone: "sky",
+            paras: [
+              "Thus the chain began with al-Ja‘d ibn Dirham, from whom al-Jahm ibn Safwan learned. He in turn was followed by Wasil ibn Ataa and Amr ibn Ubayd.",
+            ],
+          },
+          {
+            type: "mark",
+            text: "Who were the Mutazila?",
+          },
+          {
+            type: "prose",
+            paras: [
+              "The Mutazila were a group of innovators who emerged at the end of the Umayyad era and flourished during the Abbasid era. They were followers of a man called Wasil ibn Ataa. They are known for giving precedence over the religious texts to reason and to the five principles which are regarded as a common denominator between all their sects. They are also known as the Qadaris, the Wa‘eedis and the Adlis.",
+              "They are called Mutazila because of their founder’s withdrawal (i‘tizal) from the majlis of al-Hasan al-Basri رحمه الله, after he disagreed with him concerning the ruling on the fasiq (evildoer). Al-Hasan expelled Wasil ibn Ataa from his majlis when he said that the fasiq is neither a believer nor a disbeliever; rather he is in a state between those two.",
+              "The Mutazila rely solely on reason in their quest to understand Islamic belief/creed (Aqeedah), because they were influenced by some philosophical ideas that they came across, which led to them deviating from the Aqeedah of Ahl as-Sunnah wa’l-Jama‘ah.",
+              "One of the outcomes of their relying on reason is that they would decide whether things were good or bad on the basis of rational thinking only.",
+              "Because of their reliance on reason, they misinterpreted or denied the divine attributes.",
+              "Another outcome of their reliance on reason was that their prominent figures impugned some of the senior Sahabah, spoke ill of them and accused them of lying, to the extent that they said that their testimony was not to be accepted. Then the Mutazila summed up their school of thought in the following five principles:",
+            ],
+          },
+          {
+            type: "reasons",
+            items: [
+              {
+                n: 1,
+                tone: "crimson",
+                paras: [
+                  "Tawhid, by which they meant denying the attributes of Allah, and on the basis of that they said that the Quran is created.",
+                ],
+              },
+              {
+                n: 2,
+                tone: "crimson",
+                paras: [
+                  "Justice, which according to them meant that the individual creates his own deeds. Hence they are called the Magians of this ummah.",
+                ],
+              },
+              {
+                n: 3,
+                tone: "crimson",
+                paras: [
+                  "Promise and warning, by which they meant that the one who commits a major sin will inevitably be punished, and that Allah will not forgive him unless he repents.",
+                ],
+              },
+              {
+                n: 4,
+                tone: "crimson",
+                paras: [
+                  "The state between two states, which means that the one who commits a major sin is in a state between faith and disbelief, so he is neither a believer nor a disbeliever.",
+                ],
+              },
+              {
+                n: 5,
+                tone: "crimson",
+                paras: [
+                  "Enjoining what is right and forbidding what is wrong, by which they mean armed rebellion against the ruler.",
+                ],
+              },
+            ],
+          },
+        ],
       },
       {
         id: "asma-principles",
-        title: "Fundamentals and principles of dealing with them",
+        title: "The evidence for affirming Tawhid al-asma wa’s-sifat",
         icon: "17",
-        draft: true,
-        sections: comingSoon("Fundamentals of the names and attributes, and principles of dealing with them"),
+        sections: [
+          {
+            type: "mark",
+            text: "The evidence for affirming Tawhid al-asma wa’s-sifat (the oneness of the divine names and attributes):",
+          },
+          {
+            type: "prose",
+            paras: ["There is a great deal of this evidence, which includes the following:"],
+          },
+          {
+            type: "bands",
+            items: [
+              {
+                n: 1,
+                tone: "teal",
+                side: "start",
+                text: "The verse in which Allah ﷻ says: {And to Allah belong the best names, so invoke Him by them. And leave [the company of] those who practice deviation concerning His names. They will be recompensed for what they have been doing} [al-A‘raf 7:180].",
+              },
+              {
+                n: 2,
+                tone: "gold",
+                side: "start",
+                text: "The verse in which He ﷻ says: {Say, “Call upon Allah or call upon the Most Merciful. Whichever [name] you call – to Him belong the best names”} [al-Isra 17:110].",
+              },
+              {
+                n: 3,
+                tone: "ice",
+                side: "start",
+                text: "The verse in which Allah ﷻ says: {Allah – there is no god worthy of worship except Him. To Him belong the best names} [Ta-Ha 20:8].",
+              },
+              {
+                n: 4,
+                tone: "coral",
+                side: "start",
+                text: "The passage in which Allah ﷻ says: {He is Allah, other than whom there is no god worthy of worship, Knower of the unseen and the witnessed. He is the Entirely Merciful, the Especially Merciful. He is Allah, other than whom there is no god worthy of worship, the Sovereign, the Pure, the Perfection, the Bestower of Faith, the Overseer, the Exalted in Might, the Compeller, the Superior. Exalted is Allah above whatever they associate with Him He is Allah, the Creator, the Inventor, the Fashioner; to Him belong the best names. Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise} [al-Hashr 59:22-24].",
+              },
+              {
+                n: 5,
+                tone: "green",
+                side: "start",
+                text: "The verse in which Allah ﷻ says: {There is nothing like unto Him, and He is the Hearing, the Seeing} [ash-Shura 42:11].",
+              },
+              {
+                n: 6,
+                tone: "rose",
+                side: "start",
+                text: "The verse in which Allah ﷻ says: {Lord of the heavens and the earth and whatever is between them – so worship Him and have patience for His worship. Do you know of any similarity to Him?} [Maryam 19:65].",
+              },
+              {
+                n: 7,
+                tone: "gold",
+                side: "start",
+                text: "It was narrated that Abu Hurayrah رضي الله عنه said: The Prophet ﷺ said: «Indeed Allah has ninety-nine names, one hundred less one. Whoever learns them will enter Paradise.» Narrated by al-Bukhari and Muslim.",
+              },
+              {
+                n: 8,
+                tone: "ice",
+                side: "start",
+                text: "It was narrated that Ibn Mas‘ud رضي الله عنه said: the Prophet ﷺ said: «No person suffers any anxiety or grief, and says: ‘O Allah, I am Your slave, son of Your slave, son of Your female slave, my forelock is in Your Hand, Your command over me is forever executed and Your decree over me is just. I ask You by every name belonging to You with which You named Yourself, or revealed in Your Book, or You taught to any of Your creation, or You have preserved in the knowledge of the unseen with You, that You make the Quran the life and light of my heart, and a departure for my sorrow and a release for my anxiety’ but Allah will take away his sorrow and grief, and give him in their stead joy.» Narrated by Ahmad; its isnad is sahih.",
+              },
+              {
+                n: 9,
+                tone: "teal",
+                side: "start",
+                text: "It was narrated that Abu Hurayrah رضي الله عنه said: The Prophet ﷺ said: «O Allah, You are the First (al-Awwal) and there is nothing before You, You are the Last (al-Aakhir) and there is nothing after You, You are the Most High (az-Zaahir) and there is nothing above You, and You are the Most Near (al-Batin) and there is nothing closer than You.» Narrated by Muslim.",
+              },
+            ],
+          },
+        ],
       },
       {
         id: "asma-fruits",

@@ -61,6 +61,97 @@ function RichLine({ text }) {
   });
 }
 
+function PointText({ text }) {
+  const source = String(text);
+  let depth = 0;
+  let splitAt = -1;
+  let commaAt = -1;
+  for (let i = 0; i < source.length && i < 180; i += 1) {
+    const ch = source[i];
+    if (ch === "{" || ch === "«") depth += 1;
+    else if (ch === "}" || ch === "»") depth = Math.max(0, depth - 1);
+    else if (depth === 0 && ch === "." && source[i + 1] === " " && i >= 12 && i < 140) {
+      splitAt = i;
+      break;
+    } else if (commaAt === -1 && depth === 0 && ch === "," && source[i + 1] === " " && i >= 40) {
+      commaAt = i;
+    }
+  }
+  if (splitAt === -1 && source.length > 150) splitAt = commaAt;
+  if (splitAt !== -1) {
+    return (
+      <>
+        <strong className="aq2-point">
+          <RichLine text={source.slice(0, splitAt + 1)} />
+        </strong>{" "}
+        <RichLine text={source.slice(splitAt + 2)} />
+      </>
+    );
+  }
+  if (source.length <= 150) {
+    return (
+      <strong className="aq2-point">
+        <RichLine text={source} />
+      </strong>
+    );
+  }
+  return <RichLine text={source} />;
+}
+
+function StudyCopy({ text }) {
+  const bits = String(text).split(/(\{[^}]*\}|«[^»]*»)/g).filter((part) => part !== "");
+  const blocks = [];
+  let inline = "";
+  const pushInline = () => {
+    if (inline.trim()) {
+      blocks.push({ kind: "text", text: inline });
+    }
+    inline = "";
+  };
+  for (let i = 0; i < bits.length; i += 1) {
+    const part = bits[i];
+    const isQuote = part.startsWith("{") || part.startsWith("«");
+    if (isQuote && part.length > 80) {
+      pushInline();
+      let cite = "";
+      const next = bits[i + 1] ?? "";
+      const citeMatch = next.match(/^\s*(\[[^\]]+\])/);
+      if (citeMatch) {
+        cite = citeMatch[1];
+        let rest = next.slice(citeMatch[0].length);
+        const punct = rest.match(/^([.,;:]+)\s*/);
+        if (punct) {
+          cite += punct[1];
+          rest = rest.slice(punct[0].length);
+        }
+        bits[i + 1] = rest;
+      }
+      blocks.push({
+        kind: part.startsWith("{") ? "ayah" : "hadith",
+        text: part,
+        cite,
+      });
+    } else {
+      inline += part;
+    }
+  }
+  pushInline();
+  const claimIndex = blocks.findIndex((block) => block.kind === "text");
+  return blocks.map((block, index) => {
+    if (block.kind === "text") {
+      return index === claimIndex
+        ? <PointText key={index} text={block.text} />
+        : <RichLine key={index} text={block.text} />;
+    }
+    return (
+      <span key={index} className={`aq2-quote aq2-quote--${block.kind}`}>
+        {block.text}
+        {block.cite ? <cite>{block.cite}</cite> : null}
+      </span>
+    );
+  });
+}
+
 function SheetParts({ parts }) {
   return parts.map((part, index) => {
     if (typeof part === "string") return <span key={index}>{part}</span>;
@@ -169,7 +260,7 @@ function AqeedahSection({ section, onOpenLesson }) {
           return (
             <p key={index}>
               {block.lead && <strong className="aq2-lead">{block.lead}</strong>}
-              {block.parts ? <SheetParts parts={block.parts} /> : <RichLine text={block.text} />}
+              {block.parts ? <SheetParts parts={block.parts} /> : <StudyCopy text={block.text} />}
             </p>
           );
         })}
@@ -186,7 +277,7 @@ function AqeedahSection({ section, onOpenLesson }) {
       <div className={`aq2-prose${section.tone ? ` aq2-prose--${section.tone}` : ""}`}>
         {section.paras.map((para) => (
           <p key={para}>
-            <RichLine text={para} />
+            <StudyCopy text={para} />
           </p>
         ))}
       </div>
@@ -201,7 +292,9 @@ function AqeedahSection({ section, onOpenLesson }) {
           {section.items.map((item) => (
             <div key={item.n} className="aq2-prism-row">
               <span className={`aq2-prism-n aq2-reason--${item.tone}`}>{item.n}</span>
-              <p className={`aq2-face aq2-face--${item.n}`}>{item.text}</p>
+              <p className={`aq2-face aq2-face--${item.n}`}>
+                <StudyCopy text={item.text} />
+              </p>
             </div>
           ))}
         </div>
@@ -216,7 +309,7 @@ function AqeedahSection({ section, onOpenLesson }) {
           <li key={item.n} className={`aq2-band aq2-band--${item.tone} aq2-band--${item.side}`}>
             <span className="aq2-band-n">{item.n}</span>
             <p>
-              <RichLine text={item.text} />
+              <StudyCopy text={item.text} />
             </p>
           </li>
         ))}
@@ -229,7 +322,7 @@ function AqeedahSection({ section, onOpenLesson }) {
       <aside className="aq2-notch">
         {section.paras.map((para) => (
           <p key={para}>
-            <RichLine text={para} />
+            <StudyCopy text={para} />
           </p>
         ))}
       </aside>
@@ -248,7 +341,7 @@ function AqeedahSection({ section, onOpenLesson }) {
               <div>
                 {item.paras.map((para) => (
                   <p key={para}>
-                    <RichLine text={para} />
+                    <StudyCopy text={para} />
                   </p>
                 ))}
               </div>
@@ -263,7 +356,9 @@ function AqeedahSection({ section, onOpenLesson }) {
     return (
       <aside className="aq2-scroll">
         {section.paras.map((para) => (
-          <p key={para}>{para}</p>
+          <p key={para}>
+            <StudyCopy text={para} />
+          </p>
         ))}
       </aside>
     );
@@ -274,7 +369,7 @@ function AqeedahSection({ section, onOpenLesson }) {
       <div className="aq2-bubbles">
         {section.items.map((item) => (
           <p key={item.text} className={`aq2-bubble aq2-bubble--${item.tone}`}>
-            <RichLine text={item.text} />
+            <StudyCopy text={item.text} />
           </p>
         ))}
       </div>
@@ -288,7 +383,7 @@ function AqeedahSection({ section, onOpenLesson }) {
         <div>
           {section.paras.map((para) => (
             <p key={para}>
-              <RichLine text={para} />
+              <StudyCopy text={para} />
             </p>
           ))}
         </div>
@@ -305,7 +400,7 @@ function AqeedahSection({ section, onOpenLesson }) {
             <div>
               {item.paras.map((para) => (
                 <p key={para}>
-                  <RichLine text={para} />
+                  <StudyCopy text={para} />
                 </p>
               ))}
             </div>
@@ -320,7 +415,7 @@ function AqeedahSection({ section, onOpenLesson }) {
       <aside className="aq2-ask">
         {section.paras.map((para) => (
           <p key={para}>
-            <RichLine text={para} />
+            <StudyCopy text={para} />
           </p>
         ))}
       </aside>
