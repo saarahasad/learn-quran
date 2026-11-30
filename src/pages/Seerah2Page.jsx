@@ -41,6 +41,59 @@ function shuffleArray(items) {
   return arr;
 }
 
+const NOTE_TONE_LABEL = {
+  info: "Remember",
+  benefit: "Benefit",
+  warning: "Watch",
+  highlight: "Key",
+};
+
+const KEYWORD_PATTERN =
+  /\b(mustahabb|recommended|prohibited|not permissible|permissible|haram|makruh|Sunnah|obligatory|wudu|siwak|qurfasa|iqaa|ittika|isbal|right hand|left hand|right side|stomach|vinegar|olive oil|perfume|smiling|joking|three draughts|one third|Bismillah|Alhamdu Lillah|Tasbeeh|tahmeed|takbeer|adhkar|Surat al-Mulk|Surat al-Kafirun|Aal Imran|Shaytan|izar)\b/gi;
+
+/** Highlight quotes «...» and study keywords — wording unchanged. */
+function formatStudyText(text, extraKeys = []) {
+  if (!text) return null;
+
+  const escapeRe = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const splitter =
+    extraKeys?.length > 0
+      ? new RegExp(`(${extraKeys.map(escapeRe).join("|")})|${KEYWORD_PATTERN.source}`, "gi")
+      : KEYWORD_PATTERN;
+
+  const markKeywords = (chunk, keyPrefix) => {
+    const tokens = String(chunk).split(splitter);
+    const matches = String(chunk).match(splitter) ?? [];
+    const out = [];
+    tokens.forEach((token, i) => {
+      if (token) out.push(<span key={`${keyPrefix}-t-${i}`}>{token}</span>);
+      if (matches[i]) {
+        out.push(
+          <mark key={`${keyPrefix}-k-${i}`} className="sr-key">
+            {matches[i]}
+          </mark>,
+        );
+      }
+    });
+    return out;
+  };
+
+  return String(text)
+    .split(/(«[^»]+»)/g)
+    .flatMap((part, index) => {
+      if (part.startsWith("«") && part.endsWith("»")) {
+        const inner = part.slice(1, -1);
+        const isBlock = inner.length > 55;
+        return [
+          <q key={`q-${index}`} className={isBlock ? "sr-hadith sr-hadith--block" : "sr-hadith"}>
+            {inner}
+          </q>,
+        ];
+      }
+      return markKeywords(part, `p${index}`);
+    });
+}
+
 function TocRow({ entry, onSelectLesson }) {
   const clickable = Boolean(entry.lessonId && onSelectLesson);
   const Tag = clickable ? "button" : "div";
@@ -119,8 +172,8 @@ function AqeedahSection({ section, onSelectLesson }) {
 
   if (section.type === "heading") {
     return (
-      <header className="aq-heading">
-        {section.kicker && <p className="aq-kicker">{section.kicker}</p>}
+      <header className="aq-heading sr-section-head">
+        {section.kicker && <p className="aq-kicker sr-section-kicker">{section.kicker}</p>}
         <h3>{section.title}</h3>
       </header>
     );
@@ -200,10 +253,17 @@ function AqeedahSection({ section, onSelectLesson }) {
   }
 
   if (section.type === "note") {
+    const tone = section.tone ?? "info";
     return (
-      <aside className={`aq-note aq-note--${section.tone ?? "info"}`}>
-        {section.title && <strong>{section.title}</strong>}
-        <p>{section.body}</p>
+      <aside className={`sr-note sr-note--${tone}`}>
+        <div className="sr-note-mark" aria-hidden="true" />
+        <div className="sr-note-content">
+          <div className="sr-note-head">
+            <span className="sr-note-badge">{NOTE_TONE_LABEL[tone] ?? "Note"}</span>
+            {section.title && <strong className="sr-note-title">{section.title}</strong>}
+          </div>
+          <div className="sr-note-body">{formatStudyText(section.body)}</div>
+        </div>
       </aside>
     );
   }
@@ -267,16 +327,55 @@ function AqeedahSection({ section, onSelectLesson }) {
 
   if (section.type === "list") {
     const ListTag = section.ordered ? "ol" : "ul";
+    const structured = section.items.some((item) => typeof item === "object" && item?.title);
+    if (!structured) {
+      return (
+        <ListTag className={`aq-list${section.ordered ? " aq-list--ordered" : ""}`}>
+          {section.items.map((item) => (
+            <li key={item}>{formatStudyText(item)}</li>
+          ))}
+        </ListTag>
+      );
+    }
     return (
-      <ListTag className={`aq-list${section.ordered ? " aq-list--ordered" : ""}`}>
-        {section.items.map((item) => {
+      <ListTag className={`sr-folio-list${section.ordered ? " sr-folio-list--ordered" : ""}`}>
+        {section.items.map((item, index) => {
+          const tone = (index % 5) + 1;
           if (typeof item === "string") {
-            return <li key={item}>{item}</li>;
+            return (
+              <li key={item} className={`sr-folio sr-folio--${tone}`} style={{ "--sr-i": index }}>
+                <div className="sr-folio-rail" aria-hidden="true">
+                  <span className="sr-folio-seal">{String(index + 1).padStart(2, "0")}</span>
+                </div>
+                <div className="sr-folio-main">
+                  <div className="sr-folio-body">{formatStudyText(item)}</div>
+                </div>
+              </li>
+            );
           }
           return (
-            <li key={item.title}>
-              <strong>{item.title}</strong>
-              {item.body ? ` — ${item.body}` : null}
+            <li
+              key={`${item.title}-${index}`}
+              className={`sr-folio sr-folio--${tone}`}
+              style={{ "--sr-i": index }}
+            >
+              <div className="sr-folio-rail" aria-hidden="true">
+                <span className="sr-folio-seal">{String(index + 1).padStart(2, "0")}</span>
+              </div>
+              <div className="sr-folio-main">
+                <h4 className="sr-folio-title">{item.title}</h4>
+                {item.source && <p className="sr-folio-source">{item.source}</p>}
+                {item.keys?.length > 0 && (
+                  <ul className="sr-folio-keys">
+                    {item.keys.map((key) => (
+                      <li key={key}>{key}</li>
+                    ))}
+                  </ul>
+                )}
+                {item.body && (
+                  <div className="sr-folio-body">{formatStudyText(item.body, item.keys)}</div>
+                )}
+              </div>
             </li>
           );
         })}
@@ -455,14 +554,14 @@ function AqeedahSection({ section, onSelectLesson }) {
 
   if (section.type === "qa") {
     return (
-      <aside className="aq-qa">
-        <p className="aq-qa-q">
-          <strong>If someone were to ask: </strong>
+      <aside className="sr-qa">
+        <p className="sr-qa-q">
+          <span className="sr-qa-label">Ask</span>
           {section.question}
         </p>
-        <p className="aq-qa-a">
-          <strong>The answer is: </strong>
-          {section.answer}
+        <p className="sr-qa-a">
+          <span className="sr-qa-label sr-qa-label--a">Answer</span>
+          {formatStudyText(section.answer)}
         </p>
       </aside>
     );
@@ -507,7 +606,7 @@ function LessonPanel({
   const lessonNum = notesLessons.findIndex((item) => item.id === lesson.id) + 1;
 
   return (
-    <article className={`aq-lesson${isContents ? " aq-lesson--toc" : ""}`}>
+    <article className={`aq-lesson sr-lesson${isContents ? " aq-lesson--toc" : ""}`}>
       <CourseLessonKicker
         label={isContents ? "Zad Academy · Seerah (2)" : `Lesson ${lessonNum} of ${studyCount}`}
         titleAr={lesson.unitTitleAr}

@@ -6,7 +6,6 @@ import { courseThemeClass, courseThemeStyle, resolveCourseIdFromPath } from "../
 import AuthWidget from "./AuthWidget.jsx";
 import "../styles/course-theme.css";
 
-const NAV_ITEMS = [{ id: "home", label: "Study", path: "/" }];
 const SIDEBAR_COLLAPSED_KEY = "course_sidebar_collapsed_v1";
 const DRAWER_QUERY = "(max-width: 1023px)";
 
@@ -45,8 +44,6 @@ export function BrandMark({ size = 38 }) {
 }
 
 export function CourseHeader() {
-  const { pathname } = useLocation();
-
   return (
     <header className="site-header">
       <div className="site-header-inner">
@@ -59,18 +56,6 @@ export function CourseHeader() {
             <span className="site-header-brand-en">{LEARN_ISLAM.name}</span>
           </span>
         </Link>
-        <nav className="site-header-nav" aria-label="Main">
-          {pathname !== "/" && NAV_ITEMS.map((item) => {
-            const isActive = item.path === "/"
-              ? pathname === "/"
-              : pathname.startsWith(item.path);
-            return (
-              <Link key={item.id} to={item.path} className={isActive ? "active" : ""}>
-                {item.label}
-              </Link>
-            );
-          })}
-        </nav>
         <div className="site-header-actions">
           <AuthWidget />
         </div>

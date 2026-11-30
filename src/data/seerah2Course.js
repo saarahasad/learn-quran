@@ -431,15 +431,18 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Jabir ibn Samurah رضي الله عنه (at-Tirmidhi)",
+                title: "On a moonlit night he compared the Messenger of Allah to the moon and…",
+                source: "Jabir ibn Samurah رضي الله عنه (at-Tirmidhi)",
                 body: "On a moonlit night he compared the Messenger of Allah ﷺ to the moon and found him more beautiful than the moon.",
               },
               {
-                title: "Al-Bara رضي الله عنه (al-Bukhari)",
+                title: "When asked if the Prophet’s face shone like a sword, he replied: “No…",
+                source: "Al-Bara رضي الله عنه (al-Bukhari)",
                 body: "When asked if the Prophet’s face shone like a sword, he replied: “No, [it shone] like the moon.”",
               },
               {
-                title: "Ka‘b ibn Malik رضي الله عنه (al-Bukhari and Muslim)",
+                title: "“When the Messenger of Allah was happy, his face shone like a piece of…",
+                source: "Ka‘b ibn Malik رضي الله عنه (al-Bukhari and Muslim)",
                 body: "“When the Messenger of Allah ﷺ was happy, his face shone like a piece of the moon.”",
               },
             ],
@@ -458,11 +461,13 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Jabir ibn Samurah رضي الله عنه (Muslim)",
+                title: "His face was like the sun and moon, and it was round",
+                source: "Jabir ibn Samurah رضي الله عنه (Muslim)",
                 body: "His face was like the sun and moon, and it was round.",
               },
               {
-                title: "Ali رضي الله عنه (at-Tirmidhi)",
+                title: "His face was not plump or completely round; rather it was somewhat round",
+                source: "Ali رضي الله عنه (at-Tirmidhi)",
                 body: "His face was not plump or completely round; rather it was somewhat round.",
               },
             ],
@@ -523,11 +528,13 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Anas رضي الله عنه (al-Bukhari and Muslim)",
+                title: "The Messenger of Allah had hair that was not very curly and not very…",
+                source: "Anas رضي الله عنه (al-Bukhari and Muslim)",
                 body: "The Messenger of Allah ﷺ had hair that was not very curly and not very straight. By the time of his death, he had no more than twenty white hairs on his head and in his beard.",
               },
               {
-                title: "Aisha رضي الله عنها (Abu Dawud; sahih isnad)",
+                title: "The hair of the Messenger of Allah reached his earlobes but did not…",
+                source: "Aisha رضي الله عنها (Abu Dawud; sahih isnad)",
                 body: "The hair of the Messenger of Allah ﷺ reached his earlobes but did not reach his shoulders.",
               },
             ],
@@ -560,11 +567,13 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Jabir ibn Samurah رضي الله عنه (Muslim)",
+                title: "When the Prophet applied oil to his hair, no grey hairs could be seen…",
+                source: "Jabir ibn Samurah رضي الله عنه (Muslim)",
                 body: "When the Prophet ﷺ applied oil to his hair, no grey hairs could be seen; if he did not apply oil, they were visible.",
               },
               {
-                title: "Anas رضي الله عنه (al-Bukhari and Muslim)",
+                title: "He did not dye his hair because there were only a few grey hairs at his…",
+                source: "Anas رضي الله عنه (al-Bukhari and Muslim)",
                 body: "He did not dye his hair because there were only a few grey hairs at his temple.",
               },
             ],
@@ -577,11 +586,13 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Jabir ibn Samurah رضي الله عنه (Ahmad)",
+                title: "There were no grey hairs on the head of the Messenger of Allah except a…",
+                source: "Jabir ibn Samurah رضي الله عنه (Ahmad)",
                 body: "There were no grey hairs on the head of the Messenger of Allah ﷺ except a few hairs in his parting; if he applied oil to his hair, it would cover them.",
               },
               {
-                title: "Wahb ibn Abi Juhayfah as-Suwa’i رضي الله عنه (al-Bukhari and Muslim)",
+                title: "I saw the Prophet , and I saw whitish hairs below his lower lip, in his…",
+                source: "Wahb ibn Abi Juhayfah as-Suwa’i رضي الله عنه (al-Bukhari and Muslim)",
                 body: "I saw the Prophet ﷺ, and I saw whitish hairs below his lower lip, in his soul patch.",
               },
             ],
@@ -637,7 +648,8 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Ibn Abbas رضي الله عنهما (al-Bukhari and Muslim)",
+                title: "The Messenger of Allah used to let his hair hang down and the…",
+                source: "Ibn Abbas رضي الله عنهما (al-Bukhari and Muslim)",
                 body: "The Messenger of Allah ﷺ used to let his hair hang down (fringe) and the polytheists used to part their hair. The People of the Book used to let their hair hang down, and the Messenger of Allah ﷺ liked to go along with the People of the Book in matters concerning which he had received no instructions. Then [later] the Messenger of Allah ﷺ parted his hair.",
               },
             ],
@@ -726,15 +738,18 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Abu Hurayrah رضي الله عنه (at-Tirmidhi in ash-Shama’il; sahih — al-Albani)",
+                title: "When asked if the Prophet dyed his hair, he said: “Yes.”",
+                source: "Abu Hurayrah رضي الله عنه (at-Tirmidhi in ash-Shama’il; sahih — al-Albani)",
                 body: "When asked if the Prophet ﷺ dyed his hair, he said: “Yes.”",
               },
               {
-                title: "Abdullah ibn Mawhab via Umm Salamah رضي الله عنها (al-Bukhari)",
+                title: "He visited Umm Salamah, and she showed him one of the hairs of the…",
+                source: "Abdullah ibn Mawhab via Umm Salamah رضي الله عنها (al-Bukhari)",
                 body: "He visited Umm Salamah, and she showed him one of the hairs of the Prophet ﷺ that had been dyed.",
               },
               {
-                title: "Ibn Umar رضي الله عنهما (Abu Dawud and an-Nasai; sahih — al-Albani)",
+                title: "The Prophet used to wear sandals made of tanned leather, and he would…",
+                source: "Ibn Umar رضي الله عنهما (Abu Dawud and an-Nasai; sahih — al-Albani)",
                 body: "The Prophet ﷺ used to wear sandals made of tanned leather, and he would dye his beard with safflower and saffron. Ibn Umar also did this.",
               },
             ],
@@ -787,11 +802,13 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Abdullah ibn Umar رضي الله عنهما (al-Bukhari and Muslim)",
+                title: "Trim the moustache and let the beard grow",
+                source: "Abdullah ibn Umar رضي الله عنهما (al-Bukhari and Muslim)",
                 body: "The Messenger of Allah ﷺ said: «Trim the moustache and let the beard grow.»",
               },
               {
-                title: "Report in as-Sahihayn",
+                title: "Be different from the polytheists; trim the moustache and let the…",
+                source: "Report in as-Sahihayn",
                 body: "«Be different from the polytheists; trim the moustache and let the beard grow.»",
               },
             ],
@@ -821,11 +838,13 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Al-Bara رضي الله عنه (an-Nasai)",
+                title: "The Messenger of Allah was a man with a thick beard",
+                source: "Al-Bara رضي الله عنه (an-Nasai)",
                 body: "The Messenger of Allah ﷺ was a man with a thick beard.",
               },
               {
-                title: "Ali ibn Abi Talib رضي الله عنه (Ahmad; sahih — al-Albani)",
+                title: "The Prophet had a large beard",
+                source: "Ali ibn Abi Talib رضي الله عنه (Ahmad; sahih — al-Albani)",
                 body: "The Prophet ﷺ had a large beard.",
               },
             ],
@@ -867,27 +886,33 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Anas ibn Malik رضي الله عنه (at-Tirmidhi; sahih — al-Albani)",
+                title: "The Messenger of Allah ﷺ was well-built",
+                source: "Anas ibn Malik رضي الله عنه (at-Tirmidhi; sahih — al-Albani)",
                 body: "Spoke concisely about the physique of the Prophet ﷺ. He said: The Messenger of Allah ﷺ was well-built.",
               },
               {
-                title: "Al-Bara ibn Azib رضي الله عنه (al-Bukhari and Muslim)",
+                title: "“I have never seen anything more handsome than him.”",
+                source: "Al-Bara ibn Azib رضي الله عنه (al-Bukhari and Muslim)",
                 body: "“I have never seen anything more handsome than him.”",
               },
               {
-                title: "Ali ibn Abi Talib رضي الله عنه (at-Tirmidhi in ash-Shama’il)",
+                title: "The Prophet was neither tall nor short; his fingers and toes were…",
+                source: "Ali ibn Abi Talib رضي الله عنه (at-Tirmidhi in ash-Shama’il)",
                 body: "The Prophet ﷺ was neither tall nor short; his fingers and toes were thick; he had a large head and his joints were large; he had a line of hair that extended from his chest to his navel.",
               },
               {
-                title: "Anas ibn Malik رضي الله عنه (Agreed upon; version by al-Bukhari)",
+                title: "“He was of average height, neither tall nor short.”",
+                source: "Anas ibn Malik رضي الله عنه (Agreed upon; version by al-Bukhari)",
                 body: "“He was of average height, neither tall nor short.”",
               },
               {
-                title: "Al-Bara رضي الله عنه (Agreed upon)",
+                title: "The Messenger of Allah was a man of average height, and broad-shouldered",
+                source: "Al-Bara رضي الله عنه (Agreed upon)",
                 body: "The Messenger of Allah ﷺ was a man of average height, and broad-shouldered. The phrase translated here as broad-shouldered means that the top of his back was broad.",
               },
               {
-                title: "Abu’t-Tufayl رضي الله عنه (Muslim)",
+                title: "“There is no one left on the face of the earth who saw him except me",
+                source: "Abu’t-Tufayl رضي الله عنه (Muslim)",
                 body: "Narrated from al-Jareeri: Abu’t-Tufayl — the last person to have seen the Prophet ﷺ — said: “There is no one left on the face of the earth who saw him except me.” He was asked to describe him, and he said: “He was fair-skinned, good-looking, of average build.”",
               },
             ],
@@ -973,11 +998,13 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Anas ibn Malik رضي الله عنه (al-Bukhari and Muslim)",
+                title: "The Messenger of Allah was neither extremely fair nor dark-skinned",
+                source: "Anas ibn Malik رضي الله عنه (al-Bukhari and Muslim)",
                 body: "The Messenger of Allah ﷺ was neither extremely fair nor dark-skinned.",
               },
               {
-                title: "Another report (al-Bukhari and Muslim)",
+                title: "The Prophet was white with a reddish tint; he was neither extremely…",
+                source: "Another report (al-Bukhari and Muslim)",
                 body: "The Prophet ﷺ was white with a reddish tint; he was neither extremely fair nor very dark.",
               },
             ],
@@ -1031,19 +1058,23 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Salman al-Farisi رضي الله عنه and a monk (Ahmad; hasan — al-Albani)",
+                title: "A monk told Salman al-Farisi of signs: a prophet appearing in the land…",
+                source: "Salman al-Farisi رضي الله عنه and a monk (Ahmad; hasan — al-Albani)",
                 body: "A monk told Salman al-Farisi of signs: a prophet appearing in the land of the Arabs; migrating to a land with date palms between two lava fields; accepting gifts but not charity; and having the seal of prophethood between his shoulders.",
               },
               {
-                title: "Baheera the monk (at-Tirmidhi)",
+                title: "Baheera recognised the Prophet because trees and rocks prostrated to him",
+                source: "Baheera the monk (at-Tirmidhi)",
                 body: "Baheera recognised the Prophet ﷺ because trees and rocks prostrated to him. He described the seal as being lower than his shoulder blades, like an apple.",
               },
               {
-                title: "Jabir ibn Samurah رضي الله عنه (at-Tirmidhi)",
+                title: "Described the seal as a red lump of flesh like a pigeon’s egg, between…",
+                source: "Jabir ibn Samurah رضي الله عنه (at-Tirmidhi)",
                 body: "Described the seal as a red lump of flesh like a pigeon’s egg, between the shoulders.",
               },
               {
-                title: "Report in Muslim",
+                title: "At his shoulder, like a pigeon’s egg, the same colour as his body",
+                source: "Report in Muslim",
                 body: "At his shoulder, like a pigeon’s egg, the same colour as his body.",
               },
             ],
@@ -1119,19 +1150,23 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Umm Salamah رضي الله عنها (Abu Dawud, at-Tirmidhi and an-Nasai; sahih — al-Albani)",
+                title: "The garment that the Prophet ﷺ liked best was the chemise (qamees)",
+                source: "Umm Salamah رضي الله عنها (Abu Dawud, at-Tirmidhi and an-Nasai; sahih — al-Albani)",
                 body: "It was narrated that Umm Salamah (may Allah be pleased with her) said: The garment that the Prophet ﷺ liked best was the chemise (qamees).",
               },
               {
-                title: "Shaykh Ibn Uthaymeen رحمه الله",
+                title: "At the time of the Messenger of Allah , they used to wear the rida and…",
+                source: "Shaykh Ibn Uthaymeen رحمه الله",
                 body: "At the time of the Messenger of Allah ﷺ, they used to wear the rida (upper garment) and izar (lower garment) sometimes, and sometimes they would wear the chemise. The Prophet ﷺ liked the chemise, because it was more covering, and because it was a single piece of clothing that a person could put on in one go. Therefore it was easier than putting on the izar first, and then the rida.",
               },
               {
-                title: "Muawiyah ibn Qurrah from his father (Ahmad and Abu Dawud; sahih — al-Albani)",
+                title: "I came to the Messenger of Allah ﷺ with a group from Muzaynah, to…",
+                source: "Muawiyah ibn Qurrah from his father (Ahmad and Abu Dawud; sahih — al-Albani)",
                 body: "It was narrated from Muawiyah ibn Qurrah that his father said: I came to the Messenger of Allah ﷺ with a group from Muzaynah, to swear allegiance to him. His chemise was not buttoned up – meaning that the buttons were undone.",
               },
               {
-                title: "Anas ibn Malik رضي الله عنه (Ahmad; sahih — al-Arna’ut)",
+                title: "Came out leaning on Usamah, wearing a qitri garment, and led them in prayer",
+                source: "Anas ibn Malik رضي الله عنه (Ahmad; sahih — al-Arna’ut)",
                 body: "It was narrated from Anas ibn Malik (may Allah be pleased with him) that the Prophet ﷺ came out, leaning on Usamah ibn Zayd (may Allah be pleased with him), wearing a qitri garment that he had wrapped around himself, and he led them in prayer.",
               },
               {
@@ -1139,11 +1174,13 @@ export const SEERAH2_UNITS = [
                 body: "A qitiri garment is a type of Yemeni garment made of cotton, of a reddish colour and striped; its fabric is a little rough.",
               },
               {
-                title: "Anas ibn Malik رضي الله عنه (Agreed upon)",
+                title: "The garment that the Messenger of Allah ﷺ liked best was the hibarah…",
+                source: "Anas ibn Malik رضي الله عنه (Agreed upon)",
                 body: "It was narrated that Anas ibn Malik (may Allah be pleased with him) said: The garment that the Messenger of Allah ﷺ liked best was the hibarah – a Yemeni cloak.",
               },
               {
-                title: "Ibn Battal",
+                title: "It is a type of Yemeni cloak, made of cotton",
+                source: "Ibn Battal",
                 body: "It is a type of Yemeni cloak, made of cotton. It was regarded by them as the noblest and best of garments.",
               },
             ],
@@ -1155,7 +1192,8 @@ export const SEERAH2_UNITS = [
           {
             type: "note",
             tone: "benefit",
-            title: "Abu Saeed al-Khudri رضي الله عنه (at-Tirmidhi and Abu Dawud; sahih — al-Albani)",
+            title: "Dua when putting on a new garment",
+            source: "Abu Saeed al-Khudri رضي الله عنه (at-Tirmidhi and Abu Dawud; sahih — al-Albani)",
             body: "It was narrated that Abu Saeed al-Khudri (may Allah be pleased with him) said: When the Messenger of Allah ﷺ put on a new garment, he would mention it by name – whether it was a turban, a chemise or an upper garment – then he would say: «Allahumma laka’l-hamdu kama kasawtanihi, as’aluka khayrahu wa khayra ma suni’a lahu wa a’oodhu bika min sharrihi wa sharri ma suni’a lah (O Allah, to You be all praise for You have clothed me with it. I ask You for the good of it and the good for which it was made, and I seek refuge with You from the evil of it and the evil for which it was made).»",
           },
           {
@@ -1166,7 +1204,8 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Ibn Abbas رضي الله عنهما (at-Tirmidhi and Abu Dawud; sahih — al-Albani)",
+                title: "The Messenger of Allah ﷺ said: «You should wear white garments; let…",
+                source: "Ibn Abbas رضي الله عنهما (at-Tirmidhi and Abu Dawud; sahih — al-Albani)",
                 body: "The clothes that the Messenger of Allah ﷺ wore most often were white, as mentioned in a hadith of Ibn Abbas (may Allah be pleased with him), who said: The Messenger of Allah ﷺ said: «You should wear white garments; let your living wear them, and shroud your dead in them, for they are among the best of your garments.»",
               },
             ],
@@ -1183,11 +1222,13 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Sahih Muslim — Abu Juhayfah",
+                title: "It is as if I can see the whiteness of his shins",
+                source: "Sahih Muslim — Abu Juhayfah",
                 body: "In Sahih Muslim, it is narrated that the Prophet ﷺ came out wearing a red hullah (suit). Abu Juhayfah said: It is as if I can see the whiteness of his shins.",
               },
               {
-                title: "Asma bint Yazid ibn as-Sakan رضي الله عنها (at-Tirmidhi; hasan)",
+                title: "The sleeves of the Messenger of Allah ﷺ came to the wrist",
+                source: "Asma bint Yazid ibn as-Sakan رضي الله عنها (at-Tirmidhi; hasan)",
                 body: "It was narrated by at-Tirmidhi, who classed the report as hasan, that Asma bint Yazid ibn as-Sakan said: The sleeves of the Messenger of Allah ﷺ came to the wrist.",
               },
             ],
@@ -1206,7 +1247,8 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Awn ibn Abi Juhayfah from his father رضي الله عنه (Agreed upon)",
+                title: "I saw the Prophet ﷺ wearing a red hullah (suit), and it is as if I…",
+                source: "Awn ibn Abi Juhayfah from his father رضي الله عنه (Agreed upon)",
                 body: "It was narrated from Awn ibn Abi Juhayfah that his father (may Allah be pleased with him) said: I saw the Prophet ﷺ wearing a red hullah (suit), and it is as if I can see the whiteness of his shins. Sufyan said: I think it was striped.",
               },
               {
@@ -1264,7 +1306,8 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Al-Mugheerah ibn Shu‘bah رضي الله عنه (at-Tirmidhi; sahih — al-Albani)",
+                title: "Dihyah al-Kalbi gave the Messenger of Allah ﷺ a pair of khuffs as a…",
+                source: "Al-Mugheerah ibn Shu‘bah رضي الله عنه (at-Tirmidhi; sahih — al-Albani)",
                 body: "Al-Mugheerah ibn Shu‘bah (may Allah be pleased with him) said: Dihyah al-Kalbi gave the Messenger of Allah ﷺ a pair of khuffs as a gift, and he put them on.",
               },
             ],
@@ -1277,11 +1320,13 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Qatadah from Anas رضي الله عنه (al-Bukhari)",
+                title: "He said: They had two straps",
+                source: "Qatadah from Anas رضي الله عنه (al-Bukhari)",
                 body: "It was narrated that Qatadah said: I said to Anas ibn Malik (may Allah be pleased with him): What were the sandals of the Messenger of Allah ﷺ like? He said: They had two straps. The word translated here as strap refers to a strap that goes between the two toes.",
               },
               {
-                title: "Ubayd ibn Jurayj and Ibn Umar رضي الله عنهما (as-Sahihayn)",
+                title: "I saw the Messenger of Allah ﷺ wearing sandals on which there was no…",
+                source: "Ubayd ibn Jurayj and Ibn Umar رضي الله عنهما (as-Sahihayn)",
                 body: "In as-Sahihayn it is narrated from Ubayd ibn Jurayj that he said to Ibn Umar (may Allah be pleased with him): I saw you wearing sibti sandals! He said: I saw the Messenger of Allah ﷺ wearing sandals on which there was no hair, and doing wudu in them, and I like to wear them.",
               },
               {
@@ -1289,7 +1334,8 @@ export const SEERAH2_UNITS = [
                 body: "Sibti refers to that on which there is no hair. It comes from the word sibt, which refers to the tanned hide of cattle.",
               },
               {
-                title: "Amr ibn Hurayth رضي الله عنه (an-Nasai and Ahmad; sahih — al-Albani)",
+                title: "I saw the Messenger of Allah ﷺ praying in stitched sandals",
+                source: "Amr ibn Hurayth رضي الله عنه (an-Nasai and Ahmad; sahih — al-Albani)",
                 body: "It was narrated that Amr ibn Hurayth (may Allah be pleased with him) said: I saw the Messenger of Allah ﷺ praying in stitched sandals.",
               },
             ],
@@ -1308,11 +1354,13 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Abu Hurayrah رضي الله عنه (al-Bukhari and Muslim)",
+                title: "No one of you should walk in one sandal; let him put them both on or…",
+                source: "Abu Hurayrah رضي الله عنه (al-Bukhari and Muslim)",
                 body: "It was narrated from Abu Hurayrah (may Allah be pleased with him) that the Messenger of Allah ﷺ said: «No one of you should walk in one sandal; let him put them both on or take them both off.»",
               },
               {
-                title: "Jabir رضي الله عنه (Muslim)",
+                title: "Forbade eating with the left hand or walking in one sandal",
+                source: "Jabir رضي الله عنه (Muslim)",
                 body: "It was narrated from Jabir that the Prophet ﷺ forbade a man to eat with his left hand or to walk wearing one sandal.",
               },
             ],
@@ -1325,7 +1373,8 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Abu Hurayrah رضي الله عنه (al-Bukhari and Muslim; this version by al-Bukhari)",
+                title: "When one of you puts on his sandals, let him start on the right, and…",
+                source: "Abu Hurayrah رضي الله عنه (al-Bukhari and Muslim; this version by al-Bukhari)",
                 body: "It was narrated from Abu Hurayrah (may Allah be pleased with him) that the Prophet ﷺ said: «When one of you puts on his sandals, let him start on the right, and when he takes them off, let him start on the left, so that the right foot will be the first to be shod and the last to be unshod.»",
               },
             ],
@@ -1338,11 +1387,13 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Anas ibn Malik رضي الله عنه (as-Sahihayn)",
+                title: "He prayed in his sandals",
+                source: "Anas ibn Malik رضي الله عنه (as-Sahihayn)",
                 body: "In as-Sahihayn, it is narrated that Anas ibn Malik (may Allah be pleased with him) was asked: Did the Prophet ﷺ pray in his sandals? He said: Yes.",
               },
               {
-                title: "Shaddad ibn Aws رضي الله عنه (Abu Dawud; sahih — al-Albani)",
+                title: "Be different from the Jews, for they do not pray wearing their shoes…",
+                source: "Shaddad ibn Aws رضي الله عنه (Abu Dawud; sahih — al-Albani)",
                 body: "In Sunan Abi Dawud it is narrated from Shaddad ibn Aws (may Allah be pleased with him) that the Prophet ﷺ said: «Be different from the Jews, for they do not pray wearing their shoes or their khuffs.»",
               },
             ],
@@ -1350,7 +1401,8 @@ export const SEERAH2_UNITS = [
           {
             type: "note",
             tone: "info",
-            title: "Abdullah ibn Mas‘ud رضي الله عنه",
+            title: "Abdullah ibn Mas‘ud looked after his sandals, siwak, pillow and wudu water",
+            source: "Abdullah ibn Mas‘ud رضي الله عنه",
             body: "The biographers narrated that Abdullah ibn Mas‘ud (may Allah be pleased with him) was the one who took care of the Prophet’s sandals. When the Prophet ﷺ stood up, he would put them on him, and when he sat down, he would hold them in his arms. Abu’l-Abbas al-Maqqari said: It is proven that Abdullah ibn Mas‘ud (may Allah be pleased with him) was the one who looked after the Prophet’s sandals, siwak, pillow and wudu water, as is mentioned in as-Sahih.",
           },
         ],
@@ -1386,19 +1438,23 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Anas ibn Malik رضي الله عنه (Muslim)",
+                title: "The ring of the Prophet ﷺ was silver, and its stone was Ethiopian",
+                source: "Anas ibn Malik رضي الله عنه (Muslim)",
                 body: "It was narrated that Anas ibn Malik (may Allah be pleased with him) said: The ring of the Prophet ﷺ was silver, and its stone was Ethiopian.",
               },
               {
-                title: "An-Nawawi",
+                title: "The Muslims are unanimously agreed that it is permissible for men to…",
+                source: "An-Nawawi",
                 body: "An-Nawawi said: The Muslims are unanimously agreed that it is permissible for men to wear silver. Some of the earlier scholars of Syria regarded it as disliked (makruh) for anyone who is not in a position of authority, and they narrated a report concerning that, but this is an odd view and is to be rejected.",
               },
               {
-                title: "Al-Baji رحمه الله",
+                title: "With regard to wearing a ring of silver, this is what Saeed ibn…",
+                source: "Al-Baji رحمه الله",
                 body: "Al-Baji (may Allah have mercy on him) said: With regard to wearing a ring of silver, this is what Saeed ibn al-Musayab said concerning that to Sadaqah ibn Yasar: Wear it, and tell the people that I gave you a fatwa allowing you to do that.",
               },
               {
-                title: "Anas ibn Malik رضي الله عنه (Agreed upon)",
+                title: "When the Messenger of Allah ﷺ wanted to write to the non-Arabs, he…",
+                source: "Anas ibn Malik رضي الله عنه (Agreed upon)",
                 body: "It was narrated that Anas ibn Malik (may Allah be pleased with him) said: When the Messenger of Allah ﷺ wanted to write to the non-Arabs, he was told that the non-Arabs do not accept any letter except one that had a seal. So he had a ring made, and it is as if I can see it shining on his hand.",
               },
             ],
@@ -1411,15 +1467,18 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Anas ibn Malik رضي الله عنه (al-Bukhari)",
+                title: "The engraving on the ring of the Messenger of Allah ﷺ said: Muhammad…",
+                source: "Anas ibn Malik رضي الله عنه (al-Bukhari)",
                 body: "It was narrated that Anas ibn Malik (may Allah be pleased with him) said: The engraving on the ring of the Messenger of Allah ﷺ said: Muhammad on one line, Rasool on one line, and Allah on one line.",
               },
               {
-                title: "Ibn Umar رضي الله عنهما (Agreed upon)",
+                title: "The Messenger of Allah ﷺ acquired a ring made of silver and wore it…",
+                source: "Ibn Umar رضي الله عنهما (Agreed upon)",
                 body: "It was narrated that Ibn Umar (may Allah be pleased with him) said: The Messenger of Allah ﷺ acquired a ring made of silver and wore it on his hand. Then it was worn by Abu Bakr, then by Umar, then by Uthman, until it fell into the well of Aris later on. Its engraving said: Muhammad Rasoolallah (Muhammad the Messenger of Allah).",
               },
               {
-                title: "Ali ibn Abi Talib رضي الله عنه (an-Nasai and Ibn Majah; sahih — al-Albani)",
+                title: "He wore his ring on his right hand",
+                source: "Ali ibn Abi Talib رضي الله عنه (an-Nasai and Ibn Majah; sahih — al-Albani)",
                 body: "It was narrated from Ali ibn Abi Talib (may Allah be pleased with him) that the Prophet ﷺ used to wear his ring on his right hand.",
               },
             ],
@@ -1453,19 +1512,23 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Jabir رضي الله عنه (Muslim)",
+                title: "The Prophet ﷺ entered Makkah on the day of the conquest wearing a…",
+                source: "Jabir رضي الله عنه (Muslim)",
                 body: "It was narrated that Jabir (may Allah be pleased with him) said: The Prophet ﷺ entered Makkah on the day of the conquest wearing a black turban.",
               },
               {
-                title: "Ja‘far ibn Amr ibn Hurayth from his father (Muslim)",
+                title: "Addressed the people wearing a black turban",
+                source: "Ja‘far ibn Amr ibn Hurayth from his father (Muslim)",
                 body: "It was narrated from Ja’far ibn Amr ibn Hurayth, from his father, that the Prophet ﷺ addressed the people, wearing a black turban.",
               },
               {
-                title: "An-Nawawi رحمه الله",
+                title: "The best of your garments are those which are white",
+                source: "An-Nawawi رحمه الله",
                 body: "An-Nawawi (may Allah have mercy on him) said: This indicates that it is permissible to wear black clothes, and to wear them when delivering the khutbah, even though white garments are better, as is proven in the sahih hadith: «The best of your garments are those which are white.» Narrated by Abu Dawud and at-Tirmidhi; classed as sahih by al-Albani. End quote.",
               },
               {
-                title: "Ibn Umar رضي الله عنهما (hasan — al-Albani)",
+                title: "When the Prophet ﷺ wore a turban, he let the end of it hang down…",
+                source: "Ibn Umar رضي الله عنهما (hasan — al-Albani)",
                 body: "It was narrated that Ibn Umar (may Allah be pleased with him) said: When the Prophet ﷺ wore a turban, he let the end of it hang down between his shoulders.",
               },
             ],
@@ -1509,7 +1572,8 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Ubayd ibn Khalid al-Muharibi رضي الله عنه (an-Nasai; sahih — al-Albani)",
+                title: "Pull up your izar, for that is more pious and makes it last longer",
+                source: "Ubayd ibn Khalid al-Muharibi رضي الله عنه (an-Nasai; sahih — al-Albani)",
                 body: "It was narrated that Ubayd ibn Khalid al-Muharibi (may Allah be pleased with him) said: Whilst I was walking in Madinah, I heard someone behind me saying: «Pull up your izar, for that is more pious and makes it last longer.» Then I saw that it was the Messenger of Allah ﷺ. I said: O Messenger of Allah, it is no more than a striped malha cloak. He said: «Do you not have an example in me?» I looked, and I saw that his izar came to mid-calf.",
               },
               {
@@ -1521,7 +1585,8 @@ export const SEERAH2_UNITS = [
                 body: "“a striped malha cloak” means: it had black-and-white stripes. This was the clothing of the Bedouin, and was not a high-quality garment.",
               },
               {
-                title: "Hudhayfah ibn al-Yaman رضي الله عنه (at-Tirmidhi; sahih)",
+                title: "The Messenger of Allah ﷺ took hold of the muscle of my calf, or his…",
+                source: "Hudhayfah ibn al-Yaman رضي الله عنه (at-Tirmidhi; sahih)",
                 body: "It was narrated that Hudhayfah ibn al-Yaman (may Allah be pleased with him) said: The Messenger of Allah ﷺ took hold of the muscle of my calf, or his calf, and said: «This is how far the izar should reach, and if you insist, it may go lower, but if you insist, you should realize that it is not right for the izar to reach the ankles.»",
               },
             ],
@@ -1539,15 +1604,18 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Abu Dharr رضي الله عنه (Muslim)",
+                title: "There are three to whom Allah will not speak, or look at them or…",
+                source: "Abu Dharr رضي الله عنه (Muslim)",
                 body: "Muslim narrated from Abu Dharr that the Messenger of Allah ﷺ said: «There are three to whom Allah will not speak, or look at them or praise them, on the Day of Resurrection and theirs will be a painful punishment.» When asked who they are, he replied: «The one who lets his garment come lower than his ankles, the one who reminds others of his favours, and the one who sells his product by means of making false oaths.»",
               },
               {
-                title: "Abu Hurayrah رضي الله عنه (al-Bukhari)",
+                title: "Whatever of the izar is below the ankles will be in the Fire",
+                source: "Abu Hurayrah رضي الله عنه (al-Bukhari)",
                 body: "Al-Bukhari narrated from Abu Hurayrah that the Messenger of Allah ﷺ said: «Whatever of the izar is below the ankles will be in the Fire.»",
               },
               {
-                title: "Abu Saeed al-Khudri رضي الله عنه (Abu Dawud; sahih — al-Albani)",
+                title: "The Muslim’s izar should come to mid-calf, and there is nothing wrong…",
+                source: "Abu Saeed al-Khudri رضي الله عنه (Abu Dawud; sahih — al-Albani)",
                 body: "Abu Saeed al-Khudri narrated that the Messenger of Allah ﷺ said: «The Muslim’s izar should come to mid-calf, and there is nothing wrong with the area between that and the ankles, but anything lower than the ankles will be in the Fire.»",
               },
             ],
@@ -1591,15 +1659,18 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Anas رضي الله عنه (at-Tirmidhi; sahih — al-Albani)",
+                title: "The Messenger of Allah ﷺ was of average height, neither tall nor…",
+                source: "Anas رضي الله عنه (at-Tirmidhi; sahih — al-Albani)",
                 body: "It was narrated that Anas (may Allah be pleased with him) said: The Messenger of Allah ﷺ was of average height, neither tall nor short… When he walked, he would lean forward.",
               },
               {
-                title: "Ibn Abbas رضي الله عنهما (Ahmad; sahih — al-Arna’ut)",
+                title: "Walked with energy and speed, with no sign of laziness",
+                source: "Ibn Abbas رضي الله عنهما (Ahmad; sahih — al-Arna’ut)",
                 body: "It was narrated from Ibn Abbas (may Allah be pleased with him) that when the Messenger of Allah ﷺ walked, he walked with energy and speed, with no sign of laziness.",
               },
               {
-                title: "Ali رضي الله عنه (Ahmad; sahih — al-Arna’ut)",
+                title: "When the Messenger of Allah ﷺ walked, it was as if he were walking…",
+                source: "Ali رضي الله عنه (Ahmad; sahih — al-Arna’ut)",
                 body: "It was narrated by Ahmad that Ali (may Allah be pleased with him) said: When the Messenger of Allah ﷺ walked, it was as if he were walking downhill.",
               },
               {
@@ -1607,7 +1678,8 @@ export const SEERAH2_UNITS = [
                 body: "What is meant is that it was as if he was walking down a slope, which is indicative of how fast he walked.",
               },
               {
-                title: "Ibn al-Qayyim رحمه الله",
+                title: "Leave my back for the angels",
+                source: "Ibn al-Qayyim رحمه الله",
                 body: "Ibn al-Qayyim (may Allah have mercy on him) said: There are ten types of gait (manner of walking), the best and most dignified of which is the manner in which the Messenger of Allah ﷺ walked. And he (may Allah have mercy on him) said: When he walked with his Companions, they would walk in front of him, and he would walk behind them. He used to say: «Leave my back for the angels...» And he used to walk both barefoot and in shoes. End quote.",
               },
             ],
@@ -1620,7 +1692,8 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Qaylah bint Makhramah رضي الله عنها (Abu Dawud; hasan — al-Albani)",
+                title: "Sat in the mosque in the manner called qurfasa",
+                source: "Qaylah bint Makhramah رضي الله عنها (Abu Dawud; hasan — al-Albani)",
                 body: "It was narrated from Qaylah bint Makhramah (may Allah be pleased with her) that she saw the Messenger of Allah ﷺ in the mosque, sitting in the manner called qurfasa.",
               },
               {
@@ -1628,11 +1701,13 @@ export const SEERAH2_UNITS = [
                 body: "Qurfasa is the same as ihtiba; it means sitting on the buttocks, with the thighs drawn up to the stomach, and the arms wrapped around the shins.",
               },
               {
-                title: "Abbad ibn Tamim from his paternal uncle (Agreed upon)",
+                title: "Lying on his back with one leg on top of the other",
+                source: "Abbad ibn Tamim from his paternal uncle (Agreed upon)",
                 body: "It was narrated from Abbad ibn Tamim, from his paternal uncle, that he saw the Messenger of Allah ﷺ lying on his back in the mosque, placing one of his legs on top of the other.",
               },
               {
-                title: "Jabir ibn Abdullah رضي الله عنه (Muslim)",
+                title: "No one of you should lie on his back then put one leg on top of the…",
+                source: "Jabir ibn Abdullah رضي الله عنه (Muslim)",
                 body: "With regard to the report narrated by Muslim from Jabir ibn Abdullah, according to which the Prophet ﷺ said: «No one of you should lie on his back then put one leg on top of the other.»",
               },
             ],
@@ -1651,19 +1726,23 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Anas ibn Malik رضي الله عنه (Muslim)",
+                title: "I saw the Prophet ﷺ sitting in the manner called iqaa, eating dates",
+                source: "Anas ibn Malik رضي الله عنه (Muslim)",
                 body: "With regard to how one should sit when wanting to eat, Muslim narrated in his Sahih that Anas ibn Malik (may Allah be pleased with him) said: I saw the Prophet ﷺ sitting in the manner called iqaa, eating dates.",
               },
               {
-                title: "Shaykh Ibn Uthaymeen رحمه الله",
+                title: "Iqaa refers to kneeling with the feet held upright, sitting on the heels",
+                source: "Shaykh Ibn Uthaymeen رحمه الله",
                 body: "Iqaa refers to kneeling with the feet held upright, sitting on the heels. The Prophet ﷺ sat in this manner so that he would not settle into the seated posture and eat too much as a result, because usually when a person sits in this manner, he will not become comfortable, so he will not eat a great deal; if a person becomes too comfortable, he will eat too much; this is what usually happens.",
               },
               {
-                title: "Al-Hafiz رحمه الله",
+                title: "What is recommended when sitting to eat is to kneel on the ground…",
+                source: "Al-Hafiz رحمه الله",
                 body: "Al-Hafiz (may Allah have mercy on him) said: What is recommended when sitting to eat is to kneel on the ground, with the tops of the feet resting flat on the ground, or to kneel resting on the left leg, with the right leg held upright.",
               },
               {
-                title: "Abu Juhayfah رضي الله عنه (al-Bukhari)",
+                title: "I do not eat reclining",
+                source: "Abu Juhayfah رضي الله عنه (al-Bukhari)",
                 body: "It was narrated that Abu Juhayfah (may Allah be pleased with him) said: The Prophet ﷺ said: «I do not eat reclining.»",
               },
               {
@@ -1671,7 +1750,8 @@ export const SEERAH2_UNITS = [
                 body: "The word translated here as reclining refers to when a person sits with a cushion underneath him, and is comfortable and firm in his sitting. It was also said that it refers to leaning on one’s side.",
               },
               {
-                title: "An-Nawawi",
+                title: "What is meant is: I do not eat in the manner of one who wishes to eat…",
+                source: "An-Nawawi",
                 body: "An-Nawawi said: What is meant is: I do not eat in the manner of one who wishes to eat a great deal of food, and sits down comfortably for his meal; rather I sit like one who wants to get up soon, and I eat only a little.",
               },
             ],
@@ -1696,11 +1776,13 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Jabir ibn Samurah رضي الله عنه (Abu Dawud and at-Tirmidhi; sahih — al-Albani)",
+                title: "I saw the Prophet ﷺ leaning on a pillow on his left side",
+                source: "Jabir ibn Samurah رضي الله عنه (Abu Dawud and at-Tirmidhi; sahih — al-Albani)",
                 body: "It was narrated that Jabir ibn Samurah (may Allah be pleased with him) said: I saw the Prophet ﷺ leaning on a pillow on his left side.",
               },
               {
-                title: "Abd ar-Rahman ibn Abi Bakrah from his father (Agreed upon)",
+                title: "Shall I not tell you of the gravest of major sins?",
+                source: "Abd ar-Rahman ibn Abi Bakrah from his father (Agreed upon)",
                 body: "It was narrated from Abd ar-Rahman ibn Abi Bakrah, that his father said: The Messenger of Allah ﷺ said: «Shall I not tell you of the gravest of major sins?» They said: Yes, O Messenger of Allah. He said: «Associating others with Allah, and defiant disobedience of parents.» Then the Messenger of Allah ﷺ sat up, as he had been reclining, and said: «And bearing false witness – or false speech.» And the Messenger of Allah ﷺ kept repeating it until we thought: Would that he would stop (out of compassion towards him).",
               },
               {
@@ -1708,7 +1790,8 @@ export const SEERAH2_UNITS = [
                 body: "We have quoted above the hadith of Abu Juhayfah (may Allah be pleased with him), according to which the Prophet ﷺ said: «I do not eat reclining.»",
               },
               {
-                title: "Abdullah ibn Bisr رضي الله عنه (Abu Dawud and Ibn Majah; sahih — al-Albani)",
+                title: "Allah has made me a noble slave; He has not made me a stubborn tyrant",
+                source: "Abdullah ibn Bisr رضي الله عنه (Abu Dawud and Ibn Majah; sahih — al-Albani)",
                 body: "It was narrated that Abdullah ibn Bisr said: I gave the Prophet ﷺ a [roast] sheep, and the Messenger of Allah ﷺ knelt on his knees and ate. A Bedouin said: What is this manner of sitting? He said: «Allah has made me a noble slave; He has not made me a stubborn tyrant.»",
               },
             ],
@@ -1746,15 +1829,18 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Anas رضي الله عنه (al-Bukhari and Muslim)",
+                title: "I have never touched any silk or brocade that was softer than the…",
+                source: "Anas رضي الله عنه (al-Bukhari and Muslim)",
                 body: "Al-Bukhari and Muslim narrated that Anas (may Allah be pleased with him) said: I have never touched any silk or brocade that was softer than the hand of the Prophet ﷺ, and I have never smelled any fragrance or sweat that was better than the fragrance or sweat of the Prophet ﷺ.",
               },
               {
-                title: "Abu Juhayfah رضي الله عنه (al-Bukhari)",
+                title: "The Messenger of Allah ﷺ went out to al-Bat-ha at midday and did…",
+                source: "Abu Juhayfah رضي الله عنه (al-Bukhari)",
                 body: "Al-Bukhari narrated that Abu Juhayfah (may Allah be pleased with him) said: The Messenger of Allah ﷺ went out to al-Bat-ha at midday and did wudu, then he prayed Zuhr with two rakahs and Asr with two rakahs, with a stick in front of him and people passing beyond it. The people began to take hold of his hands and wipe their faces with them. I took hold of his hand and laid it against my face, and found it to be cooler than snow, and more fragrant than musk.",
               },
               {
-                title: "Jabir ibn Samurah رضي الله عنه (Muslim)",
+                title: "I prayed with the Messenger of Allah ﷺ, then he went out to his…",
+                source: "Jabir ibn Samurah رضي الله عنه (Muslim)",
                 body: "Muslim narrated that Jabir ibn Samurah (may Allah be pleased with him) said: I prayed with the Messenger of Allah ﷺ, then he went out to his family, and I went out with him. He was met by some boys, and he began to pat their cheeks, one by one. As for me, he patted my cheek, and I found his hand to be cool or fragrant, as if he had brought it out from the vessel of a perfume seller.",
               },
               {
@@ -1762,15 +1848,18 @@ export const SEERAH2_UNITS = [
                 body: "The phrase translated here as the vessel of a perfume seller refers to the container in which the perfume seller prepares his perfume.",
               },
               {
-                title: "Anas رضي الله عنه (Muslim)",
+                title: "The Messenger of Allah ﷺ was white with a reddish tint, as if his…",
+                source: "Anas رضي الله عنه (Muslim)",
                 body: "Muslim narrated that Anas said: The Messenger of Allah ﷺ was white with a reddish tint, as if his sweat was pearls… I have never smelled any musk or amber that was better than the fragrance of the Messenger of Allah ﷺ.",
               },
               {
-                title: "Jabir ibn Abdullah رضي الله عنه (ad-Darimi)",
+                title: "In fact, people could tell that the Prophet was approaching by his…",
+                source: "Jabir ibn Abdullah رضي الله عنه (ad-Darimi)",
                 body: "In fact, people could tell that the Prophet ﷺ was approaching by his fragrance which could be smelled from afar. Ad-Darimi narrated from Jabir ibn Abdillah (may Allah be pleased with him) that the Prophet ﷺ would not walk on any path and be followed by someone, but that person would know that he had passed that way because of the fragrance of his sweat.",
               },
               {
-                title: "Anas ibn Malik رضي الله عنه — Umm Sulaym (Muslim)",
+                title: "O Umm Sulaym, what are you doing?",
+                source: "Anas ibn Malik رضي الله عنه — Umm Sulaym (Muslim)",
                 body: "They used to collect his sweat and use it as a perfume. Muslim narrated that Anas ibn Malik (may Allah be pleased with him) said: The Prophet ﷺ came to visit us and took a siesta in our house. My mother came with a bottle, and started to collect his sweat in it. The Prophet ﷺ woke up and said: «O Umm Sulaym, what are you doing?» She said: [Collecting] your sweat; we put it in our perfume, for it is the most fragrant of perfumes.",
               },
             ],
@@ -1783,15 +1872,18 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Ahmad and Abu Dawud; sahih — al-Albani",
+                title: "Of worldly pleasures, women and perfume have been made dear to me…",
+                source: "Ahmad and Abu Dawud; sahih — al-Albani",
                 body: "The Prophet ﷺ loved perfume so much that he said: «Of worldly pleasures, women and perfume have been made dear to me, and my delight is in prayer.»",
               },
               {
-                title: "Anas ibn Malik رضي الله عنه",
+                title: "I have never touched any silk or brocade that was softer than the…",
+                source: "Anas ibn Malik رضي الله عنه",
                 body: "Having a pleasant fragrance was one of his characteristics, even if he had not put on perfume. It was narrated that Anas ibn Malik (may Allah be pleased with him) said: I have never touched any silk or brocade that was softer than the hand of the Prophet ﷺ, and I have never smelled any fragrance or sweat that was better than the fragrance or sweat of the Prophet ﷺ.",
               },
               {
-                title: "Anas — streets of Madinah (Abu Ya‘la and al-Bazzar; sahih isnad — Ibn Hajar)",
+                title: "If the Messenger of Allah ﷺ passed through one of the streets of…",
+                source: "Anas — streets of Madinah (Abu Ya‘la and al-Bazzar; sahih isnad — Ibn Hajar)",
                 body: "He could be recognized by his fragrant smell as he came and went. Abu Ya‘la and al-Bazzar narrated – and the isnad was classed as sahih by Ibn Hajar – that Anas said: If the Messenger of Allah ﷺ passed through one of the streets of Madinah, the fragrance of musk could be detected from him, and people would say: The Messenger of Allah ﷺ has passed by. Hence he disliked any unpleasant smell to be noticed from him, to the extent that he would refrain from eating many permissible things, such as garlic, onions, leeks and similar foods that have unpleasant smells.",
               },
             ],
@@ -1837,7 +1929,8 @@ export const SEERAH2_UNITS = [
             type: "list",
             items: [
               {
-                title: "Jubayr ibn Mut’im رضي الله عنه (Agreed upon)",
+                title: "The Messenger of Allah ﷺ said: «I have several names",
+                source: "Jubayr ibn Mut’im رضي الله عنه (Agreed upon)",
                 body: "It was narrated that Jubayr ibn Mut’im (may Allah be pleased with him) said: The Messenger of Allah ﷺ said: «I have several names. I am Muhammad, and I am Ahmad, and I am al-Mahi (the eraser) by means of whom Allah erases disbelief, and I am al-Hashir (the gatherer) at whose feet the people will be gathered, and I am al-Aqib (the last) after whom there will be no other.»",
               },
               {
@@ -1845,7 +1938,8 @@ export const SEERAH2_UNITS = [
                 body: "With regard to the name Muhammad (meaning praiseworthy), it is because he has many qualities for which he is praised, and this form is more emphatic than the form Mahmoud (also meaning praiseworthy), by way of emphasizing the meaning.",
               },
               {
-                title: "Ahmad",
+                title: "The name Ahmad is also derived from the root al-hamd",
+                source: "Ahmad",
                 body: "The name Ahmad is also derived from the root al-hamd (praise). Thus the first of these two names, Muhammad, indicates that he is praiseworthy, and the second name, Ahmad, indicates that he is the one who praises his Lord (Glorified and Exalted be He) more than anyone else.",
               },
               {
@@ -1861,7 +1955,8 @@ export const SEERAH2_UNITS = [
                 body: "Al-Aqib (the last) means the Prophet who came after all the other prophets. So he is the last, the final Prophet, and there will be no prophet after him.",
               },
               {
-                title: "Hudhayfah رضي الله عنه (at-Tirmidhi in ash-Shama’il; hasan — al-Albani)",
+                title: "I met the Prophet ﷺ in one of the streets of Madinah, and he said: «I…",
+                source: "Hudhayfah رضي الله عنه (at-Tirmidhi in ash-Shama’il; hasan — al-Albani)",
                 body: "It was narrated that Hudhayfah said: I met the Prophet ﷺ in one of the streets of Madinah, and he said: «I am Muhammad, and I am Ahmad, and I am the Prophet of Mercy and the Prophet of Repentance, and I am al-Muqaffi (the last in succession), and I am al-Hashir (the gatherer), the Prophet of Battles.»",
               },
               {
@@ -1894,39 +1989,782 @@ export const SEERAH2_UNITS = [
         id: "eating-drinking",
         title: "His manner of eating and drinking",
         icon: "20",
-        draft: true,
         sections: [
           {
-            type: "figure",
-            src: "seerah-food.jpg",
-            alt: "Illustration of dates and a cup of water",
-            title: "Eating & drinking",
-            caption: "Illustration placeholder — notes coming soon.",
+            type: "heading",
+            kicker: "Manners",
+            title: "How the Prophet ﷺ ate",
           },
-          ...comingSoon("His manner of eating and drinking"),
+          {
+            type: "figureRow",
+            items: [
+              {
+                src: "seerah-food.jpg",
+                alt: "Illustration of dates and a cup of water",
+                title: "Eating",
+                caption: "One third for food, one third for drink, and one third for breathing.",
+              },
+              {
+                src: "seerah-drink-vessel.jpg",
+                alt: "Illustration of a cup and waterskin",
+                title: "Drinking",
+                caption: "Three draughts; do not breathe into the vessel.",
+              },
+            ],
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "The Messenger of Allah set an important guideline with regard to…",
+                source: "Guideline for the stomach (Ahmad; at-Tirmidhi — sahih)",
+                body: "The Messenger of Allah ﷺ set an important guideline with regard to eating, which is his words: «The son of Adam fills no vessel worse than his stomach. Sufficient for the son of Adam is a few mouthfuls to keep him standing upright. But if he must do that, then one third for food, one third for drink, and one third for breathing.»",
+              },
+              {
+                title: "The Muslim eats in one stomach whereas the disbeliever eats in seven…",
+                source: "Abu Hurayrah رضي الله عنه (Agreed upon)",
+                body: "It was narrated that Abu Hurayrah رضي الله عنه said: The Messenger of Allah ﷺ said: «The Muslim eats in one stomach whereas the disbeliever eats in seven stomachs.»",
+              },
+            ],
+          },
+          {
+            type: "heading",
+            title: "Saying Bismillah when beginning to eat and saying Alhamdu Lillah after eating",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "When one of you eats, let him mention the name of Allah, and if he…",
+                source: "Aisha رضي الله عنها (Abu Dawud; sahih — al-Albani)",
+                body: "It was narrated from Aisha رضي الله عنها that the Messenger of Allah ﷺ said: «When one of you eats, let him mention the name of Allah, and if he forgets to mention the name of Allah in the beginning, then let him say, Bismillahi awwalahu wa aakhirahu (In the name of Allah at the beginning and the end).»",
+              },
+              {
+                title: "Say Bismillah, eat with your right hand, and eat from what is…",
+                source: "Umar ibn Abi Salamah رضي الله عنه (Agreed upon)",
+                body: "It was narrated that Umar ibn Abi Salamah رضي الله عنه said: I ate with the Prophet ﷺ and he said: «Say Bismillah, eat with your right hand, and eat from what is directly in front of you.»",
+              },
+              {
+                title: "When finishing eating, he would say: «Alhamdu Lillahi katheeran…",
+                source: "After eating (al-Bukhari)",
+                body: "When finishing eating, he would say: «Alhamdu Lillahi katheeran tayyiban mubarakan fihi ghayra makfiyyin wa laa muwadda‘in wa laa mustaghnan anhu rabbana (Praise be to Allah, much good and blessed praise; no one can do without [His blessings], O our Lord).» Narrated by al-Bukhari. Or he would say: «Alhamdu Lillah alladhi kafana wa arwana ghayra makfiyyin wa laa makfur (Praise be to Allah Who has sufficed us and quenched our thirst. no one can do without [His blessings] or be ungrateful for them).» Narrated by al-Bukhari.",
+              },
+              {
+                title: "Allah is pleased with a slave who eats food then praises Him for it…",
+                source: "Anas رضي الله عنه (Muslim)",
+                body: "It was narrated from Anas رضي الله عنه that the Prophet ﷺ said: «Allah is pleased with a slave who eats food then praises Him for it, or drinks a drink and praises Him for it.»",
+              },
+              {
+                title: "Right hand",
+                body: "It is Sunnah to eat with the right hand, and to eat from what is directly in front of one. It is narrated from the Prophet ﷺ that he said: «When one of you eats, let him eat with his right hand, and when he drinks, let him drink with his right hand, for the Shaytan eats with his left hand and drinks with his left hand.» Narrated by Muslim.",
+              },
+              {
+                title: "When the Prophet ﷺ ate food, he would lick his three fingers",
+                source: "Anas ibn Malik رضي الله عنه (Muslim)",
+                body: "It was narrated that Anas ibn Malik رضي الله عنه said: When the Prophet ﷺ ate food, he would lick his three fingers. Narrated by Muslim. We have noted above how the Prophet ﷺ sat whilst eating.",
+              },
+            ],
+          },
+          {
+            type: "heading",
+            title: "The Prophet ﷺ refrained from eating some foods",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "… but it is not found in the land of my people, and I find it…",
+                source: "Lizard (Agreed upon)",
+                body: "The Prophet ﷺ did not eat lizard, and he gave us the reason for that: «… but it is not found in the land of my people, and I find it off-putting.»",
+              },
+              {
+                title: "No, but I dislike its smell",
+                source: "Garlic — Abu Ayub al-Ansari رضي الله عنه (Ahmad; sahih — al-Arna’ut)",
+                body: "He ﷺ did not like to eat garlic, because of its smell. It was narrated from Abu Ayub al-Ansari رضي الله عنه that when the Messenger of Allah ﷺ ate food, he would send the leftovers to Abu Ayub. One day, a pot in which there was garlic was brought to him, and he sent it [to Abu Ayub]. Abu Ayub said: O Messenger of Allah, is it haram? He said to him: «No, but I dislike its smell.»",
+              },
+            ],
+          },
+          {
+            type: "heading",
+            title: "What the Prophet ﷺ would do when food was offered to him",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "Did not reject food",
+                body: "The Prophet ﷺ did not reject any food that was offered to him. He was not offered any food but he would eat it, unless he found it off-putting, in which case he would refrain from eating it.",
+              },
+              {
+                title: "“The Prophet ﷺ never criticized any food",
+                source: "Abu Hurayrah رضي الله عنه (al-Bukhari and Muslim)",
+                body: "It was narrated from Abu Hurayrah رضي الله عنه that he said: “The Prophet ﷺ never criticized any food. If he liked it, he would eat it, and if he did not like it, he would leave it.”",
+              },
+            ],
+          },
+          {
+            type: "heading",
+            title: "How the Messenger of Allah ﷺ drank",
+          },
+          {
+            type: "figure",
+            src: "seerah-drink-vessel.jpg",
+            alt: "Illustration of a drinking cup and waterskin",
+            title: "How he drank",
+            caption: "Drink in three draughts; do not drink from the mouth of the waterskin.",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "It is more quenching, more healthy and more enjoyable",
+                source: "Three draughts — Anas ibn Malik رضي الله عنه (al-Bukhari and Muslim)",
+                body: "He ﷺ used to drink in three draughts. It was narrated from Anas ibn Malik (may Allah be pleased with him) that the Messenger of Allah ﷺ used to breathe three times whilst drinking. Narrated by al-Bukhari and Muslim. According to a report in Muslim, he said: «It is more quenching, more healthy and more enjoyable.»",
+              },
+              {
+                title: "When one of you drinks, let him not breathe into the vessel",
+                source: "Not breathing into the vessel (Agreed upon)",
+                body: "He forbade breathing into the vessel, as he said: «When one of you drinks, let him not breathe into the vessel.»",
+              },
+              {
+                title: "What is meant by not breathing into the vessel is moving the cup away…",
+                source: "Ibn al-Qayyim رحمه الله",
+                body: "Ibn al-Qayyim (may Allah have mercy on him) said: What is meant by not breathing into the vessel is moving the cup away from the mouth, breathing outside the cup, then resuming drinking.",
+              },
+              {
+                title: "The scholars",
+                body: "The scholars said: The prohibition on breathing into the vessel is for the sake of good manners, to avoid making the vessel dirty or giving it a bad smell, and to prevent anything falling into it from the mouth or nose, and so on.",
+              },
+              {
+                title: "One of the issues with drinking in one draught is the fear that it…",
+                source: "Ibn al-Qayyim — one draught",
+                body: "Ibn al-Qayyim said: One of the issues with drinking in one draught is the fear that it may cause choking, if the oesophagus becomes blocked because of too much water coming to it, thus causing the person to choke on it. But if he takes the time to breathe, then drink, he will be safe from that.",
+              },
+              {
+                title: "This is the best and safest way, and is the least likely to cause any…",
+                source: "Ibn Hajar",
+                body: "Ibn Hajar said: This is the best and safest way, and is the least likely to cause any trouble.",
+              },
+            ],
+          },
+          {
+            type: "heading",
+            title: "Drinking from the mouth of the waterskin",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "Many hadiths forbid it",
+                body: "There are also many hadiths which forbid drinking from the mouth of the waterskin; these include the following:",
+              },
+              {
+                title: "The Messenger of Allah ﷺ forbade drinking from the mouth of the…",
+                source: "Abu Hurayrah رضي الله عنه (al-Bukhari)",
+                body: "The report narrated by al-Bukhari from Abu Hurayrah (may Allah be pleased with him), who said: The Messenger of Allah ﷺ forbade drinking from the mouth of the waterskin.",
+              },
+              {
+                title: "The Messenger of Allah ﷺ forbade drinking from the mouths of…",
+                source: "Abu Saeed al-Khudri رضي الله عنه (as-Sahihayn)",
+                body: "In as-Sahihayn it is narrated that Abu Saeed al-Khudri (may Allah be pleased with him) said: The Messenger of Allah ﷺ forbade drinking from the mouths of waterskins.",
+              },
+              {
+                title: "What may be a valid excuse for doing that is if the waterskin is…",
+                source: "Al-Iraqi — excuse",
+                body: "Al-Iraqi said: What may be a valid excuse for doing that is if the waterskin is hanging up, and the one who needs to drink cannot find a vessel easily, and it is not possible for him to take the water in his cupped hand. In that case, it is not disliked (makruh). We may interpret the hadiths mentioned in this way.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "Drinking whilst standing",
+            body: "The Prophet ﷺ forbade drinking whilst standing, as he said: «No one of you should drink whilst standing.» Narrated by Muslim. But it is also proven that he drank whilst standing. It was narrated that Ibn Abbas (may Allah be pleased with him) said: I brought water to the Messenger of Allah ﷺ and he drank Zamzam whilst standing. The scholars reconciled these reports by noting that the prohibition may be understood as meaning that it is disliked (makruh), and the Prophet ﷺ drank whilst standing to show that it is permissible.",
+          },
+          {
+            type: "qa",
+            question:
+              "Does this hadith apply to drinking from cans and small bottles that contain juices and various kinds of drinks, or must they be emptied into another vessel?",
+            answer:
+              "if we look at the reason why drinking from the mouth of the waterskin is not allowed, we will see that this reason is not applicable to these modern containers, because only one person drinks from them, and no one else will drink from the container after him, such that it could be off-putting. The matter of choking, or spilling some of it onto his clothes, is also not applicable in this case, and neither is the issue of finding insects or dirt in the container.",
+          },
+          {
+            type: "heading",
+            title: "The reasons for the prohibition on drinking from the mouth of the vessel include the following:",
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "There is no guarantee that vermin did not enter the waterskin with the water, and may enter the drinker’s mouth without him realizing.",
+              "The one who drinks from the mouth of the waterskin may find that too much water comes out at once, more than he needs, and there is no guarantee that he will not choke.",
+            ],
+          },
+          {
+            type: "heading",
+            title: "The condiment of the Prophet ﷺ",
+          },
+          {
+            type: "figure",
+            src: "seerah-vinegar-oil.jpg",
+            alt: "Illustration of vinegar, olive oil and bread",
+            title: "Condiment",
+            caption: "«What a good condiment vinegar is.» Olive oil from a blessed tree.",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "Idam",
+                body: "The Arabic word idam (translated here as condiment) refers to anything that is eaten with bread, no matter what it is.",
+              },
+              {
+                title: "What a good condiment vinegar is",
+                source: "Aisha رضي الله عنها (Muslim)",
+                body: "It was narrated that Aisha (may Allah be pleased with her) said: The Messenger of Allah ﷺ said: «What a good condiment vinegar is.»",
+              },
+              {
+                title: "Do you have anything to eat?",
+                source: "Umm Hani bint Abi Talib رضي الله عنها (at-Tirmidhi — hasan)",
+                body: "It was narrated that Umm Hani bint Abi Talib (may Allah be pleased with her) said: The Messenger of Allah ﷺ came in and said: «Do you have anything to eat?» I said: No, except some dry bread and vinegar. The Prophet ﷺ said: «Bring it, for a house in which there is vinegar is not lacking in condiments.»",
+              },
+              {
+                title: "What good condiment vinegar is, what a good condiment vinegar is",
+                source: "Jabir رضي الله عنه (Muslim)",
+                body: "Muslim narrated from Jabir (may Allah be pleased with him) that the Messenger of Allah ﷺ asked his family for some condiment (to eat with bread), and they said: We have nothing but vinegar. So he called for it, and began to eat it, and said: «What good condiment vinegar is, what a good condiment vinegar is.» Jabir said: I have always liked vinegar since I heard that from the Prophet of Allah ﷺ.",
+              },
+              {
+                title: "Eat olive oil and apply it to your skin and hair, for it comes from a…",
+                source: "Abu Usayd رضي الله عنه (at-Tirmidhi; hasan — al-Albani)",
+                body: "It was narrated that Abu Usayd (may Allah be pleased with him) said: The Prophet ﷺ said: «Eat olive oil and apply it to your skin and hair, for it comes from a blessed tree.»",
+              },
+              {
+                title: "A tailor invited the Messenger of Allah ﷺ to a meal that he had made",
+                source: "Anas ibn Malik رضي الله عنه — squash (Agreed upon)",
+                body: "It was narrated that Anas ibn Malik (may Allah be pleased with him) said: A tailor invited the Messenger of Allah ﷺ to a meal that he had made. Anas said: I went with the Messenger of Allah ﷺ to that meal, and the man offered the Messenger of Allah ﷺ barley bread and a broth in which there was squash and dried, salted meat. Anas said: I saw the Prophet ﷺ seeking out the pieces of squash in the dish, and I have always liked squash since that day.",
+              },
+            ],
+          },
+          {
+            type: "heading",
+            title: "Fruit eaten by the Prophet ﷺ",
+          },
+          {
+            type: "figureRow",
+            items: [
+              {
+                src: "seerah-dates-fruit.jpg",
+                alt: "Illustration of dates, cucumber and melon",
+                title: "Fruit",
+                caption: "Cucumber and melon with fresh dates.",
+              },
+              {
+                src: "seerah-date-palms.jpg",
+                alt: "Illustration of date palms",
+                title: "Dates",
+                caption: "Fresh dates balanced with cool fruits.",
+              },
+            ],
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "The Prophet ﷺ used to eat cucumber with fresh dates",
+                source: "Abdullah ibn Ja’far رضي الله عنه (Agreed upon)",
+                body: "It was narrated that Abdullah ibn Ja’far رضي الله عنه said: The Prophet ﷺ used to eat cucumber with fresh dates.",
+              },
+              {
+                title: "What is meant",
+                body: "What is meant by his eating cucumber with fresh dates is that he used to eat them together, at the same time.",
+              },
+              {
+                title: "Used to eat melon with fresh dates",
+                source: "Aisha رضي الله عنها (Abu Dawud and at-Tirmidhi; sahih — al-Albani)",
+                body: "It was narrated from Aisha رضي الله عنها that the Prophet ﷺ used to eat melon with fresh dates.",
+              },
+              {
+                title: "We balance the heat of this with the cold of this, and we balance the…",
+                source: "Balancing heat and cold (Abu Dawud; sahih — al-Albani)",
+                body: "A report narrated by Abu Dawud explains that by noting that the Prophet ﷺ said: «We balance the heat of this with the cold of this, and we balance the cold of this with the heat of this.»",
+              },
+            ],
+          },
+          {
+            type: "heading",
+            title: "The drink of the Prophet ﷺ",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "The drinks that the Messenger of Allah ﷺ liked best were those that…",
+                source: "Aisha رضي الله عنها (Ahmad and an-Nasai in al-Kubra; sahih — al-Albani)",
+                body: "It was narrated that Aisha رضي الله عنها said: The drinks that the Messenger of Allah ﷺ liked best were those that were sweet and cold.",
+              },
+              {
+                title: "Sweet",
+                body: "“Sweet” refers to water mixed with something else, such as raisins and honey.",
+              },
+              {
+                title: "As for the drink that combines two characteristics, sweetness and…",
+                source: "Ibn al-Qayyim رحمه الله",
+                body: "Ibn al-Qayyim رحمه الله said: As for the drink that combines two characteristics, sweetness and coolness, that is the most beneficial for the body and is one of the main ways of maintaining good health. It is good for well-being and physical strength, and for the liver and the heart. If it combines these two characteristics, it will provide nourishment and will reach everywhere in the body.",
+              },
+            ],
+          },
         ],
       },
       {
         id: "speaking",
         title: "Speaking, laughing, smiling and joking",
         icon: "21",
-        draft: true,
-        sections: comingSoon("His manner of speaking, laughing, smiling and joking"),
+        sections: [
+          {
+            type: "heading",
+            kicker: "Manners",
+            title: "The speech of the Prophet ﷺ",
+          },
+          {
+            type: "figure",
+            src: "seerah-book.jpg",
+            alt: "Illustration of an open book",
+            title: "Speech & poetry",
+            caption: "He spoke clearly, making each word distinct.",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "The Messenger of Allah ﷺ did not speak as fast as you do; rather he…",
+                source: "Aisha رضي الله عنها (at-Tirmidhi — sahih)",
+                body: "It was narrated that Aisha رضي الله عنها said: The Messenger of Allah ﷺ did not speak as fast as you do; rather he would speak clearly, making each word so distinct that the one who was sitting with him would be able to memorize his words.",
+              },
+              {
+                title: "What is meant",
+                body: "He did not speak quickly, meaning that he did not speak hastily, with one word running into another, as many people do. The purpose behind that was to be deliberate in speech and ensure that others understood; because he spoke so slowly, the one who sat with him or listened to him could memorize what he said, because his words were so few and so clear.",
+              },
+              {
+                title: "The Messenger of Allah ﷺ would repeat his words three times, so that…",
+                source: "Anas ibn Malik رضي الله عنه (at-Tirmidhi; sahih — al-Albani)",
+                body: "It was narrated that Anas ibn Malik رضي الله عنه said: The Messenger of Allah ﷺ would repeat his words three times, so that they would be understood. This was his way when greeting people, seeking permission to enter, and in other situations.",
+              },
+            ],
+          },
+          {
+            type: "heading",
+            title: "What the Prophet ﷺ quoted of poetry",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "The one you did not ask for news will bring you news",
+                source: "Aisha رضي الله عنها — Ibn Rawahah (at-Tirmidhi — sahih)",
+                body: "It was narrated from al-Miqdam ibn Shurayh, from his father, from Aisha رضي الله عنها: It was said to her: Did the Messenger of Allah ﷺ quote any poetry? She said: He used to quote the poetry of Ibn Rawahah; he quoted his words: «The one you did not ask for news will bring you news.»",
+              },
+              {
+                title: "It – meaning poetry – was not in his nature, and he was not good at it",
+                source: "Ibn Katheer رحمه الله — Ya-Seen 36:69",
+                body: "With regard to the verse, {And We did not give Prophet Muhammad, knowledge of poetry, nor is it befitting for him} [Ya-Seen 36:69], Ibn Katheer رحمه الله said: It – meaning poetry – was not in his nature, and he was not good at it.",
+              },
+              {
+                title: "The truest word ever spoken by a poet is the words of Labeed…",
+                source: "Abu Hurayrah رضي الله عنه — Labeed (Agreed upon)",
+                body: "It was narrated that Abu Hurayrah رضي الله عنه said: The Messenger of Allah ﷺ said: «The truest word ever spoken by a poet is the words of Labeed: ‘Everything except Allah is false.’»",
+              },
+              {
+                title: "Labeed",
+                body: "Labeed was Labeed ibn Rabeeah al-Aamiri. He came to the Prophet ﷺ with the delegation of his people. He was a man of dignity and prominence during the Jahiliyyah and after Islam came. He settled in Kufah and died in 41 AH. He was one of the most eloquent of the Arabs, and one of their poets.",
+              },
+              {
+                title: "Tell me more,",
+                source: "Umayyah ibn Abi’s-Salt (Muslim)",
+                body: "It was narrated from Amr ibn ash-Shareed that his father said: I was riding behind the Prophet ﷺ and I recited for him one hundred lines of the poetry of Umayyah ibn Abi’s-Salt ath-Thaqafi. Every time I recited a line, the Prophet ﷺ said: «Tell me more,» until I recited one hundred lines for him. And the Prophet ﷺ said: «He was almost a Muslim.»",
+              },
+              {
+                title: "Umayyah",
+                body: "The poet Umayyah lived to see the battle of Badr, and he eulogized those of the disbelievers who were killed in that battle. Later on, he died in 9 AH. He did not become Muslim.",
+              },
+              {
+                title: "You are no more than a finger that bled; it was in Allah’s cause that…",
+                source: "Jundub ibn Sufyan al-Bajali رضي الله عنه (al-Bukhari and Muslim)",
+                body: "Al-Bukhari and Muslim narrated that Jundub ibn Sufyan al-Bajali رضي الله عنه said: A stone struck the finger of the Messenger of Allah ﷺ and it bled, then he said [in verse]: «You are no more than a finger that bled; it was in Allah’s cause that you suffered what you suffered.»",
+              },
+              {
+                title: "I am the Prophet and no lie; I am the son of Abd al-Muttalib",
+                source: "Al-Bara ibn Azib رضي الله عنه (as-Sahihayn)",
+                body: "In as-Sahihayn it is narrated that al-Bara ibn Azib رضي الله عنه said: A man said to him: Did you flee from around the Messenger of Allah ﷺ, O Abu Umarah? He said: No, by Allah, the Messenger of Allah ﷺ never fled; rather the vanguard fled. Hawazin shot arrows at them when the Messenger of Allah ﷺ was on his mule, and Abu Sufyan ibn al-Harith ibn Abd al-Muttalib was holding onto its reins, whilst the Messenger of Allah ﷺ was saying (in verse): «I am the Prophet and no lie; I am the son of Abd al-Muttalib.»",
+              },
+              {
+                title: "With regard to the Prophet describing himself as the son of Abd…",
+                source: "Son of Abd al-Muttalib",
+                body: "With regard to the Prophet ﷺ describing himself as the son of Abd al-Muttalib in this line of verse, that was because prior to that, it was widely known among the people that there would emerge from the progeny of Abd al-Muttalib a man who would call the people to Allah; Allah would guide people at his hands, and he would be the last of the prophets. Therefore he described himself as the son of Abd al-Muttalib so that those who were aware of the matter would remember it, as it was so well known among them.",
+              },
+              {
+                title: "Let him be, O Umar, for these words will have a greater and swifter…",
+                source: "Ibn Rawahah — Umrat al-Qada (at-Tirmidhi — sahih)",
+                body: "It was narrated from Anas رضي الله عنه that the Prophet ﷺ entered Makkah during the made-up umrah (Umrat al-Qada), with Ibn Rawahah رضي الله عنه walking ahead of him, saying: “Get out of his way, O tribe of disbelievers! Today we fight you in defence of His revelation, Striking blows that will separate heads from bodies And make a friend forget about his close friend.” Umar said to him: O Ibn Rawahah, are you saying poetry in front of the Messenger of Allah ﷺ and in the sanctuary of Allah?! But the Prophet ﷺ said: «Let him be, O Umar, for these words will have a greater and swifter impact on them than shooting arrows.»",
+              },
+              {
+                title: "Poetry as a weapon",
+                body: "This story demonstrates that poetry is a powerful weapon in calling people to Allah, if it is used properly.",
+              },
+              {
+                title: "I was present in a gathering with the Prophet ﷺ more than one hundred…",
+                source: "Jabir ibn Samurah رضي الله عنه (at-Tirmidhi — sahih)",
+                body: "It was narrated that Jabir ibn Samurah رضي الله عنه said: I was present in a gathering with the Prophet ﷺ more than one hundred times; his Companions would quote poetry, reminiscing about things that happened during the Jahiliyyah, whilst he remained silent, and sometimes he would smile with them.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "benefit",
+            title: "Kinds of jihad in the modern era",
+            body: "Kinds of jihad in the modern era include jihad in the form of words, articles, fatwas, spreading knowledge, spreading Tawhid (affirmation of Allah’s oneness), spreading sound understanding of Islam, defending the Messenger of Allah ﷺ, and telling people about him and about the Book of Allah.",
+          },
+          {
+            type: "heading",
+            title: "The laughter and smile of the Prophet ﷺ",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "Smiling at your brother is an act of charity",
+                source: "Smiling is charity (at-Tirmidhi — hasan)",
+                body: "The Prophet ﷺ enjoined smiling, and described it as one of the means of increasing reward. He ﷺ said: «Smiling at your brother is an act of charity.»",
+              },
+              {
+                title: "Do not think little of any act of kindness, even if it is meeting…",
+                source: "Abu Dharr رضي الله عنه (Muslim)",
+                body: "It was narrated that Abu Dharr رضي الله عنه said: The Prophet ﷺ said: «Do not think little of any act of kindness, even if it is meeting your brother with a cheerful face.»",
+              },
+              {
+                title: "I have never seen anyone who smiled more than the Messenger of Allah ﷺ",
+                source: "Abdullah ibn al-Harith ibn Jaz رضي الله عنه (Ahmad and at-Tirmidhi; sahih — al-Albani)",
+                body: "It was narrated from Abdullah ibn al-Harith ibn Jaz رضي الله عنه that he said: I have never seen anyone who smiled more than the Messenger of Allah ﷺ.",
+              },
+              {
+                title: "The laugh of the Messenger of Allah ﷺ was no more than a smile",
+                source: "Abdullah ibn al-Harith رضي الله عنه (Ahmad and at-Tirmidhi — sahih)",
+                body: "It was narrated that Abdullah ibn al-Harith رضي الله عنه said: The laugh of the Messenger of Allah ﷺ was no more than a smile.",
+              },
+              {
+                title: "The Messenger of Allah ﷺ never prevented me from entering, when I…",
+                source: "Jareer رضي الله عنه (Agreed upon)",
+                body: "It was narrated that Jareer said: The Messenger of Allah ﷺ never prevented me from entering, when I asked permission to enter, and every time he saw me, from the time I became Muslim, he smiled.",
+              },
+              {
+                title: "Yes, he would remain silent for a long time, and his Companions would…",
+                source: "Jabir ibn Samurah رضي الله عنه (Ahmad; sahih — al-Albani)",
+                body: "Ahmad narrated from Jabir ibn Samurah رضي الله عنه that he was asked: Did you sit with the Messenger of Allah ﷺ? He said: Yes, he would remain silent for a long time, and his Companions would be quoting poetry and reminiscing about things that happened during the Jahiliyyah. They would laugh, and the Messenger of Allah ﷺ would smile when they laughed.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "Ibn Hajar",
+            body: "Ibn Hajar said: What appears to be the case from many hadiths is that in most cases, the Prophet ﷺ would do no more than smile, but sometimes he would do more than that and laugh. What is disliked in terms of laughing is to do it a great deal or to go to extremes in laughing, because that detracts from dignity.",
+          },
+          {
+            type: "heading",
+            title: "The Prophet ﷺ would smile even at those who behaved badly with him",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "I was walking with the Messenger of Allah ﷺ and he was wearing a…",
+                source: "Anas ibn Malik رضي الله عنه (al-Bukhari and Muslim)",
+                body: "Al-Bukhari and Muslim narrated that Anas ibn Malik (may Allah be pleased with him) said: I was walking with the Messenger of Allah ﷺ and he was wearing a Najrani cloak with a thick border. A Bedouin caught up with him and grabbed him roughly by his cloak, and I could see the marks left on the neck of the Messenger of Allah ﷺ by the border of his cloak, because of the rough manner in which he grabbed him. Then he said: O Muhammad! Order that I be given some of the wealth of Allah that is with you! The Messenger of Allah ﷺ turned to him and smiled, then he ordered that he be given something.",
+              },
+            ],
+          },
+          {
+            type: "heading",
+            title: "The joking of the Prophet ﷺ",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "Joking",
+                body: "The word translated here as joking refers to saying lighthearted things to someone else, without offending him.",
+              },
+              {
+                title: "Yes, but I only say that which is true",
+                source: "Abu Hurayrah رضي الله عنه (at-Tirmidhi in ash-Shama’il — sahih)",
+                body: "The Prophet ﷺ used to joke with his Companions, but he would never say anything except the truth. It was narrated that Abu Hurayrah (may Allah be pleased with him) said: They said: O Messenger of Allah, you joke with us! He said: «Yes, but I only say that which is true.»",
+              },
+              {
+                title: "O Abu Umayr, what happened to the nughayr?",
+                source: "Anas ibn Malik رضي الله عنه — Abu Umayr (Agreed upon)",
+                body: "It was narrated that Anas ibn Malik (may Allah be pleased with him) said: The Messenger of Allah ﷺ used to joke with us and say lighthearted things, to the extent that he would say to a little brother of mine: «O Abu Umayr, what happened to the nughayr?» The nughayr was a small bird like a sparrow [that the child kept as a pet].",
+              },
+              {
+                title: "Zahir is our man in the desert, and we are his people in the city",
+                source: "Zahir (Ahmad; isnad sahih — al-Arna’ut)",
+                body: "It was also narrated from Anas (may Allah be pleased with him) that there was a man from the desert, whose name was Zahir; he used to bring gifts from the desert to the Prophet ﷺ, and the Prophet ﷺ would equip him if he wanted to go out on a campaign. The Prophet ﷺ said: «Zahir is our man in the desert, and we are his people in the city.» The Prophet ﷺ loved him, and he was an ugly man. One day the Prophet ﷺ came to him when he was selling his wares. He embraced him from behind, and he could not see him, so he said Who is this? Let me go! Then he turned around and recognized the Prophet ﷺ and he did not mind that his back was touching the Prophet’s chest, once he recognized him. The Prophet ﷺ started saying [jokingly]: «Who will buy this slave?» Zahir said: O Messenger of Allah, then by Allah you will find me unsellable! But the Prophet ﷺ said: «But with Allah you are not unsellable.» or he said: «With Allah you are valuable.»",
+              },
+              {
+                title: "O Mother of So-and-so, no old woman will enter Paradise",
+                source: "Old woman — al-Hasan (hasan — al-Albani in Mukhtasar ash-Shama’il)",
+                body: "It was narrated that al-Hasan said: An old woman came to the Prophet ﷺ and said: O Messenger of Allah, pray to Allah to admit me to Paradise. He said: «O Mother of So-and-so, no old woman will enter Paradise.» She turned away weeping, so he said: «Tell her that she will not enter it as an old woman, for Allah (The Exalted) says: {Indeed, We have produced the women of Paradise in a [new] creation, And made them virgins, Devoted [to their husbands] and of equal age} [al-Waqi‘ah 56:35-37].»",
+              },
+              {
+                title: "Urub",
+                body: "The word urub (translated here as devoted to their husbands) refers to one who endears herself to her husband.",
+              },
+              {
+                title: "Atrab",
+                body: "The word atrab (translated here as of equal age) refers to those who are of the same age, namely thirty-three years.",
+              },
+              {
+                title: "The Companions of the Messenger of Allah ﷺ were not idle or lazy",
+                source: "Boundaries of joking — Abu Salamah (al-Bukhari in al-Adab al-Mufrad; hasan — al-Albani)",
+                body: "Joking and lightheartedness are important, because they offer a kind of relaxation that reduces the pressures of life, but that is subject to the condition that this joking does not involve lying, scaring people or mocking religion, as Abu Salamah ibn Abd ar-Rahman said: The Companions of the Messenger of Allah ﷺ were not idle or lazy. They used to quote poetry and reminisce about things that happened during the Jahiliyyah, but if one of them was challenged or forced to compromise about some matter of his religion, his eyes would grow round and he would stare in anger.",
+              },
+              {
+                title: "Yes, and the faith in their hearts was greater than a mountain",
+                source: "Ibn Umar رضي الله عنه (Abd ar-Razzaq in al-Musannaf)",
+                body: "Ibn Umar (may Allah be pleased with him) was asked: Did the Companions of the Messenger of Allah ﷺ laugh? He said: Yes, and the faith in their hearts was greater than a mountain.",
+              },
+              {
+                title: "I saw them laughing together, but when night came they were like monks",
+                source: "Bilal ibn Sa’d (Ibn Abi Shaybah in his Musannaf)",
+                body: "Bilal ibn Sa’d said: I saw them laughing together, but when night came they were like monks.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "warning",
+            title: "Lying in order to make people laugh",
+            body: "It is not permissible to tell lies for the purpose of making people laugh, as is very common nowadays. The Prophet ﷺ said: «Woe to the one who speaks and lies in order to make people laugh; woe to him, woe to him, woe to him.» Narrated by Ahmad and Abu Dawud; classed as hasan by al-Albani.",
+          },
+        ],
       },
       {
         id: "sleeping",
         title: "Sleeping and waking up",
         icon: "22",
-        draft: true,
         sections: [
+          {
+            type: "heading",
+            kicker: "Manners",
+            title: "How the Prophet ﷺ slept",
+          },
           {
             type: "figure",
             src: "seerah-sleep.jpg",
             alt: "Illustration of a pillow and blanket",
             title: "Sleeping & waking",
-            caption: "Illustration placeholder — notes coming soon.",
+            caption: "Right side; adhkar; siwak when waking.",
           },
-          ...comingSoon("His manner of sleeping and waking up"),
+          {
+            type: "list",
+            items: [
+              {
+                title: "What he slept on",
+                keys: ["leather mat", "palm fibres"],
+                body: "The Prophet ﷺ used to sleep on a leather mat sometimes, and sometimes on a mattress, or on a reed mat, or on the ground, or on a bed. His mattress was made of leather – which is tanned hide – stuffed with palm fibres. His pillow was also made of leather stuffed with palm fibres.",
+              },
+              {
+                title: "As much sleep as he needed — no more",
+                body: "He did not sleep more than he needed to, but he did not prevent himself from sleeping as much as he needed.",
+              },
+              {
+                title: "They would not wake him",
+                body: "When he slept, they would not wake him up until he was the one who woke up himself.",
+              },
+              {
+                title: "Right hand under right cheek — bedtime dua",
+                source: "Al-Bara ibn Azib رضي الله عنه (at-Tirmidhi — sahih)",
+                keys: ["right hand", "right cheek"],
+                body: "It was narrated from al-Bara ibn Azib رضي الله عنه that when the Prophet ﷺ went to bed, he would place his right hand under his right cheek and say: «Rabbiy qini adhaabaka yawma tab’athu ibadaka (My Lord, protect me from Your punishment on the Day You resurrect Your slaves).» According to another report: «… yawma tajma’u ibadaka (… On the Day You gather Your slaves).»",
+              },
+              {
+                title: "At night vs just before dawn",
+                source: "Abu Qatadah رضي الله عنه (Muslim)",
+                keys: ["right side", "halted"],
+                body: "It was narrated from Abu Qatadah رضي الله عنه that when the Prophet ﷺ halted at night, he would lie down on his right side, and when he halted just before dawn, he would set up his arm and rest his head on his hand.",
+              },
+              {
+                title: "What “halted” means",
+                keys: ["halted"],
+                body: "The word translated above as halted refers to when one who is travelling by night stops to rest.",
+              },
+              {
+                title: "Dua when going to bed and when waking",
+                source: "Hudhayfah رضي الله عنه (Agreed upon)",
+                body: "It was narrated that Hudhayfah رضي الله عنه said: When the Prophet ﷺ went to bed, he said: «Allahumma bismika amootu wa ahya (O Allah, in Your name I die and I live).» And when he woke up, he said: «Alhamdu Lillah alladhi ahyaanaa ba’da ma amaatanaa wa ilayhi in-nushur (Praise be to Allah who has brought us back to life after causing us to die, and to Him is the resurrection).»",
+              },
+              {
+                title: "Praise for food, drink, sufficiency and shelter",
+                source: "Anas ibn Malik رضي الله عنه",
+                body: "It was narrated from Anas ibn Malik رضي الله عنه that when the Messenger of Allah ﷺ went to bed, he said: «Alhamdu Lillah alladhi at’amana wa saqaana wa kafana wa aawaana fakam mimman laa kafiya lahu wa laa mu’wi (Praise be to Allah, Who fed us and gave us to drink, and Who has sufficed us and has sheltered us, for how many have none to suffice them or shelter them).»",
+              },
+              {
+                title: "The last three surahs before sleep",
+                source: "Aisha رضي الله عنها (al-Bukhari)",
+                keys: ["three times"],
+                body: "It was narrated that Aisha رضي الله عنها said: When the Messenger of Allah ﷺ went to bed every night, he would put his cupped hands together, then blow into them, then recite into them Qul Huwa Allahu ahad, Qul a’oodhu bi Rabb il-Falaq and Qul a’oodhu bi Rabb in-Nas [i.e., the last three surahs of the Quran], then he would wipe his hands over as much of his body as he could, starting with his head and face, and the front part of his body. He would do that three times.",
+              },
+              {
+                title: "Slept so soundly that he breathed deeply — then prayed without wudu",
+                source: "Ibn Abbas رضي الله عنهما (Agreed upon)",
+                keys: ["wudu"],
+                body: "It was narrated from Ibn Abbas رضي الله عنهما that the Messenger of Allah ﷺ slept so soundly that he began to breathe deeply – and when he slept, he would breathe deeply. Then Bilal came to him and told him it was time to pray, so he got up and prayed, and did not do wudu.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "An-Nawawi رحمه الله",
+            body: "An-Nawawi (may Allah have mercy on him) said: This was one of the characteristics of the Prophet ﷺ: when he slept lying down, that did not invalidate his wudu, because although his eyes slept, his heart did not sleep, so if his wudu had been invalidated, he would have felt it, unlike other people.",
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "Sufyan ibn Uyaynah رحمه الله",
+            body: "Sufyan ibn Uyaynah (may Allah have mercy on him) said: This was only for the Prophet ﷺ, because it was narrated to us that his eyes slept, but his heart did not sleep.",
+          },
+          {
+            type: "heading",
+            title: "Sleeping on one’s right side",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "Modern medicine and the right side",
+                keys: ["right side"],
+                body: "Modern medicine has proven that sleeping on the right side is best, because it is healthier and more comfortable, and enables the sleeper to rest properly.",
+              },
+              {
+                title: "Why the right side is the correct position",
+                keys: ["right side", "heart", "liver", "stomach"],
+                body: "Sleeping on the right side is the correct position for sleep, because the left lung is smaller than the right, so [sleeping on the right side] is lighter for the heart, and the liver will be resting on something and will not be suspended, and the stomach will be resting comfortably on the liver. This makes it easier for the stomach to be emptied of digested food. Sleeping on the right side is also regarded as one of the most brilliant of medical procedures which makes the bronchial tubes more able to quickly expel mucous.",
+              },
+              {
+                title: "Easier on the heart and blood flow",
+                keys: ["right side", "heart"],
+                body: "Sleeping on the right side also helps the blood to flow from the left ventricle of the heart to all parts of the body via the aorta in a manner that is easier on the heart, because all parts of the body will be lower than the heart or level with it.",
+              },
+            ],
+          },
+          {
+            type: "heading",
+            title: "The etiquette of sleep",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "Brushing off the bed before sleeping",
+                source: "Abu Hurayrah رضي الله عنه (al-Bukhari and Muslim)",
+                keys: ["izar", "Bismika Rabbiy"],
+                body: "Brushing off the bed before sleeping, because of the hadith of Abu Hurayrah رضي الله عنه, who said: The Prophet ﷺ said: «When one of you goes to his bed, let him brush off his bed with the inside of his izar (lower garment), for he does not know what came onto it after he left it. Then let him say: ‘Bismika Rabbiy wada’tu janbi wa bika arfa’uhu, in amsakta nafsi farhamha wa in arsaltaha fahfazha bima tahfazu bihi ibadaka as-saliheen (In Your name, my Lord, I lie down, and in Your name I rise. If You should take my soul then have mercy on it, and if You should return my soul then protect it as You protect Your righteous slaves)’.»",
+              },
+              {
+                title: "At-Teebi — what may have fallen onto the bed",
+                source: "At-Teebi",
+                body: "At-Teebi said: He does not know what may have fallen onto his bed after he left it, such as dust, dirt or vermin.",
+              },
+              {
+                title: "Doing wudu before sleeping is recommended (mustahabb)",
+                source: "Al-Bara ibn Azib رضي الله عنه (al-Bukhari and Muslim)",
+                keys: ["mustahabb", "wudu"],
+                body: "Doing wudu before sleeping is recommended (mustahabb) because the Messenger ﷺ said to al-Bara ibn Azib (may Allah be pleased with him): «When you go to your bed, do wudu as you do for prayer.»",
+              },
+              {
+                title: "Sleeping on one’s right side, using the right arm as a pillow",
+                keys: ["right side"],
+                body: "Sleeping on one’s right side, using the right arm as a pillow, as mentioned above.",
+              },
+              {
+                title: "Not lying on one’s stomach whilst sleeping",
+                source: "Ibn Majah; sahih — al-Albani / Ahmad; hasan — al-Arna’ut",
+                keys: ["stomach"],
+                body: "Not lying on one’s stomach whilst sleeping, by night or by day, because of the report that the Prophet ﷺ said: «It is how the people of Hell lie down.» Narrated by Ibn Majah; classed as sahih by al-Albani. And he said: «It is a manner of lying down that Allah (Glorified and Exalted be He) despises.» Narrated by Ahmad. Al-Arna’ut said: It is hasan because of corroborating evidence.",
+              },
+              {
+                title: "Reciting the adhkar for sleep before going to sleep",
+                keys: ["adhkar"],
+                body: "Reciting the adhkar for sleep before going to sleep. Some of them have been mentioned above; other adhkar that may be said when going to sleep include the following:",
+              },
+              {
+                title: "Tasbeeh, tahmeed and takbeer — better than a servant",
+                source: "Ali and Fatima رضي الله عنهما (Muslim)",
+                keys: ["Tasbeeh", "tahmeed", "takbeer"],
+                body: "Tasbeeh (saying SubhanAllah [Glory be to Allah]), tahmeed (saying Alhamdulillah [praise be to Allah]) and takbeer (saying Allahu akbar [Allah is Most Great]). The Prophet ﷺ said: to Ali and Fatima (may Allah be pleased with them), when they asked him for a servant to help them in the house: «Shall I not tell you of something that is better than what you asked for? When you go to your bed, then glorify Allah thirty-three times, praise Allah thirty-three times, and magnify Allah thirty-four times. That is better for you than a servant.»",
+              },
+              {
+                title: "Surat al-Kafirun before sleep — a disavowal of shirk",
+                source: "Farwah ibn Nawfal (Ahmad and at-Tirmidhi; sahih — al-Albani)",
+                keys: ["Surat al-Kafirun", "shirk"],
+                body: "It is also narrated that one should recite Surat al-Kafirun before going to sleep. It was narrated from Farwah ibn Nawfal that he came to the Prophet ﷺ and said: O Messenger of Allah, teach me something that I can say when I go to my bed. He said: «Recite {Qul yaa ayyuha’l-kaafiroon} [i.e., Surat al-Kafirun], for it is a disavowal of shirk.»",
+              },
+              {
+                title: "As-Sajdah and al-Mulk before sleep",
+                source: "Jabir (Ahmad and at-Tirmidhi; sahih — al-Albani)",
+                keys: ["Surat al-Mulk"],
+                body: "It was narrated from Jabir that the Prophet ﷺ would not sleep until he had recited {Alif-Laam-Meem tanzeel} [Surat as-Sajdah] and {Tabaarak alladhi bi yadihi’l-mulk} [Surat al-Mulk].",
+              },
+              {
+                title: "If one wakes up in a state of alarm",
+                source: "Ahmad and at-Tirmidhi — hasan",
+                body: "If one wakes up in a state of alarm, the Sunnah is to say «A’oodhu bi kalimaat-illah il-taammati min ghadabihi wa iqabihi wa sharri ibadihi wa min hamazaat al-shayateeni wa an yahdurun (I seek refuge in the perfect words of Allah from His wrath and punishment, and the evil of His slaves and from the evil promptings of the devils and from their presence).»",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "benefit",
+            title: "The virtue of Surat al-Mulk",
+            body: "At-Tirmidhi narrated, and classed the report as hasan, from Abu Hurayrah (may Allah be pleased with him) that the Prophet ﷺ said: «There is a surah in the Quran, thirty verses, which interceded for a man until he was forgiven. It is the surah {Tabaarak alladhi bi yadihi’l-mulk (Blessed is He in Whose Hand is dominion)} [i.e., Surat al-Mulk].»",
+          },
+          {
+            type: "heading",
+            title: "How the Prophet ﷺ woke up",
+          },
+          {
+            type: "list",
+            items: [
+              {
+                title: "Ibn al-Qayyim — the best of sleep and waking",
+                source: "Ibn al-Qayyim رحمه الله",
+                keys: ["siwak", "wudu"],
+                body: "Ibn al-Qayyim رحمه الله said: The one who reflects on how the Prophet ﷺ slept and woke up will find that it is the best of sleep and the most beneficial for the body, limbs and faculties, for he used to sleep at the beginning of the night, then wake up at the beginning of the second half of the night. He would get up, clean his teeth with the siwak, do wudu and pray as much as Allah decreed for him. Thus his body, limbs and faculties would have their share of sleep and rest, and their share of physical exercise, in addition to abundant reward. This is in the best interests of both the heart and the body, in this world and the Hereafter. End quote.",
+              },
+              {
+                title: "Dua when one wakes up",
+                source: "Abu Hurayrah رضي الله عنه (at-Tirmidhi — hasan)",
+                body: "It was narrated by at-Tirmidhi, who classed it as hasan, from Abu Hurayrah رضي الله عنه: «When one wakes up, let him say: ‘Alhamdu Lillah alladhi aafani fi jasadi wa radda alayya ruhi, wa adhina li bi dhikrihi (Praise be to Allah Who has granted me physical well-being, restored my soul to me, and permitted me to remember Him).’»",
+              },
+              {
+                title: "Cleaning the teeth with the siwak",
+                source: "Hudhayfah رضي الله عنه (al-Bukhari and Muslim)",
+                keys: ["siwak"],
+                body: "Cleaning the teeth with the siwak. It was narrated that Hudhayfah رضي الله عنه said: When the Prophet ﷺ got up during the night, he would clean his mouth with the siwak.",
+              },
+              {
+                title: "Washing the hands and rinsing the nose three times",
+                source: "Abu Hurayrah رضي الله عنه (Agreed upon)",
+                keys: ["wudu", "Shaytan"],
+                body: "Washing the hands and rinsing the nose three times. It was narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said: «When one of you wakes up from his sleep, let him wash his hand before putting it into his wudu water, for one of you does not know where his hand spent the night.» Agreed upon. And he ﷺ said: «When one of you wakes up from his sleep, let him rinse his nose three times, for the Shaytan spends the night on his nose.» Agreed upon.",
+              },
+              {
+                title: "Wiping the traces of sleep and the last ten verses of Aal Imran",
+                source: "Ibn Abbas رضي الله عنهما (al-Bukhari and Muslim)",
+                keys: ["Aal Imran"],
+                body: "Wiping the traces of sleep from the face with one’s hand and reciting the last ten verses of Aal Imran, especially for one who wakes up during the night. That is because of the hadith of Ibn Abbas رضي الله عنهما who said: He – meaning the Prophet ﷺ – woke up, then he wiped the [traces of] sleep from his face, then he recited ten verses from Aal Imran – meaning the last ten verses of it.",
+              },
+            ],
+          },
         ],
       },
       {
@@ -2039,6 +2877,61 @@ export const SEERAH2_UNITS = [
               "What is meant by ittika? Give a description of this manner of sitting, with evidence.",
               "Write an essay about seeking blessing (barakah) from the grave of the Prophet ﷺ that is prohibited, and the ruling on seeking blessing (barakah) from the righteous, with evidence.",
               "Mention five of the names of the Prophet ﷺ with an explanation of their meanings. What is the mistake that many ordinary Muslims fall into in this regard?",
+            ],
+          },
+        ],
+      },
+      {
+        id: "activities-eating-speech",
+        title: "Activities — Eating, drinking & speech",
+        icon: "✎",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Check your understanding",
+            title: "Activities",
+          },
+          {
+            type: "intro",
+            text: "Cover eating, drinking, condiments, fruit, drinks, speech and poetry. Write first, then check against the notes.",
+          },
+          {
+            type: "activities",
+            title: "Write your answers",
+            items: [
+              "Write briefly about the etiquette and sunnahs of eating and drinking.",
+              "What is the ruling on eating with the left hand? Quote evidence for what you say.",
+              "What is the ruling on eating lizard? What is the Sunnah if you do not want to eat a certain type of food?",
+              "What is the ruling on drinking from the mouth of the vessel? Does this apply to drinking from cans and bottles that are filled mechanically?",
+              "Write briefly about the condiments, fruits and drinks of the Messenger of Allah ﷺ.",
+              "What was the Prophet’s attitude regarding poetry?",
+              "With the prevalence of the Internet, computers and satellite channels, how can these kinds of media be used to call people to Allah in the modern age?",
+            ],
+          },
+        ],
+      },
+      {
+        id: "activities-speech-sleep",
+        title: "Activities — Speech, joking & sleep",
+        icon: "✎",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Check your understanding",
+            title: "Activities",
+          },
+          {
+            type: "intro",
+            text: "Cover laughing, smiling, joking, and the etiquette of sleeping and waking up. Write first, then check against the notes.",
+          },
+          {
+            type: "activities",
+            title: "Write your answers",
+            items: [
+              "What is the Islamic ruling on laughing? What is the impact of smiling at your brother?",
+              "Give examples of the Prophet’s joking. How was that in harmony with what is right and proper?",
+              "There are some groups of Muslims who go out to make jokes and entertain people. What is the ruling on that? What advice can you give them?",
+              "Write briefly about the etiquette of sleeping and waking up, and explain the ruling on sleeping on one’s stomach.",
             ],
           },
         ],

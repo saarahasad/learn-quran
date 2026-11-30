@@ -285,13 +285,13 @@ export const LANDING_FORMATS = [
     id: "notes",
     title: "Notes",
     titleAr: "المذكرات",
-    blurb: "Class notes, with flashcards and a quiz.",
+    blurb: "",
   },
   {
     id: "course",
     title: "Courses",
     titleAr: "الدورات",
-    blurb: "Work through it from the beginning.",
+    blurb: "",
   },
 ];
 

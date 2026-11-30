@@ -87,9 +87,6 @@ export default function LandingPage() {
   return (
     <CourseLayout activeTab="home" wide>
       <div className="li-page">
-        <header className="li-hero">
-          <h1>Study</h1>
-        </header>
         <div className="li-groups">
           {formats.map((format) => {
             const groupId = `catalog-${format.id}`;
