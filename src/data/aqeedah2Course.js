@@ -481,121 +481,93 @@ export const AQEEDAH2_UNITS = [
         icon: "5",
         sections: [
           {
-            type: "heading",
-            title: "The meaning of the word of Tawhid “Laa ilaaha illa Allah”",
-          },
-          {
-            type: "intro",
-            text: "Laa ilaaha illa Allah is the word of pure Tawhid. It is the greatest obligation that Allah has enjoined upon His slaves, and its relation to faith is like that of the head to the body.",
-          },
-          {
-            type: "heading",
-            title: "Texts which speak of its virtue",
-          },
-          {
-            type: "note",
-            tone: "benefit",
-            title: "Islam is built upon five pillars",
-            body: "The Messenger of Allah ﷺ said: “Islam is built upon five [pillars]: the testimony that there is no god worthy of worship except Allah and that Muhammad is the Messenger of Allah; establishing regular prayer (salat); paying zakat; Hajj (pilgrimage) and fasting Ramadan.” — Abdullah ibn Umar رضي الله عنهما, al-Bukhari and Muslim.",
-          },
-          {
-            type: "note",
-            tone: "benefit",
-            title: "The best word of the prophets",
-            body: "The Prophet ﷺ said: “The best word that I and the Prophets before me said is: ‘Laa ilaaha illa Allah wahdahu laa shareeka lah, lahu’l-mulk wa lahu’l-hamd wa huwa ala kulli shay’in qadeer (there is no god worthy of worship except Allah Alone, with no partner or associate. His is the Dominion and to Him be praise, and He is able to do all things).’” — at-Tirmidhi; classed as hasan by al-Albani.",
-          },
-          {
-            type: "definition",
-            label: "What is meant by Laa ilaaha illa Allah",
-            body: "It means that none is rightfully worshipped except Allah. This phrase is composed of two main principles — the pillars of Tawhid — namely negation and affirmation.",
-          },
-          {
-            type: "pair",
-            items: [
+            type: "lessonSheet",
+            badge: "The meaning of the word of Tawhid",
+            badgeNote: "“Laa ilaaha illa Allah”",
+            blocks: [
               {
-                tone: "negation",
-                title: "What is meant by negation",
-                body: "Shunning every type of object of worship except Allah ﷻ.",
+                text: "Laa ilaaha illa Allah is the word of pure Tawhid. It is the greatest obligation that Allah has enjoined upon His slaves, and its relation to faith is like that of the head to the body.",
               },
               {
-                tone: "affirmation",
-                title: "What is meant by affirmation",
-                body: "Devoting all types of worship solely to Allah ﷻ Alone, in the manner that He has prescribed on the lips of His messengers عليهم السلام.",
+                text: "There are many texts which speak of its virtue, including the following:",
+              },
+              {
+                text: "The report narrated by al-Bukhari and Muslim from Abdullah ibn Umar رضي الله عنهما, who said:",
+              },
+              {
+                text: "The Messenger of Allah ﷺ said: «Islam is built upon five [pillars]: the testimony that there is no god worthy of worship except Allah and that Muhammad is the Messenger of Allah; establishing regular prayer (salat); paying zakat; Hajj (pilgrimage) and fasting Ramadan.»",
+              },
+              {
+                text: "The Prophet ﷺ said: «The best word that I and the Prophets before me said is: “Laa ilaaha illa Allah wahdahu laa shareeka lah, lahu’l-mulk wa lahu’l-hamd wa huwa ala kulli shay’in qadeer (there is no god worthy of worship except Allah Alone, with no partner or associate. His is the Dominion and to Him be praise, and He is able to do all things).”» Narrated by at-Tirmidhi; classed as hasan by al-Albani.",
+              },
+              {
+                text: "With regard to what is meant by Laa ilaaha illa Allah, it means that none is rightfully worshipped except Allah.",
+              },
+              {
+                text: "This phrase is composed of two main principles, as noted above in the pillars of Tawhid, namely negation and affirmation.",
               },
             ],
           },
           {
-            type: "note",
-            tone: "highlight",
-            title: "Both elements are essential",
-            body: "The one who merely affirms that Allah is deserving of worship, without believing firmly that worship of any other objects of worship is false, has not complied fully with the word of Tawhid which brings salvation on the Day of Resurrection. Likewise, if someone denies that anything is to be worshipped, and goes no further than that, this is negation only — he has not affirmed the oneness of Allah.",
+            type: "ribbon",
+            tone: "green",
+            paras: [
+              "What is meant by negation is shunning every type of object of worship except Allah ﷻ.",
+              "What is meant by affirmation is devoting all types of worship solely to Allah ﷻ Alone, in the manner that He has prescribed on the lips of His messengers عليهم السلام.",
+            ],
           },
           {
-            type: "intro",
-            text: "The one who has any knowledge of the Arabic language will realize that the way in which the word of Tawhid — Laa ilaaha illa Allah — is expressed includes both negation and affirmation, and both of them are required. This is affirmed in several other places.",
+            type: "ribbon",
+            tone: "crimson",
+            paras: [
+              "The one who merely affirms that Allah is deserving of worship, without believing firmly that worship of any other objects of worship is false, or regarding those objects of worship as false, has not complied fully with the word of Tawhid which brings salvation on the Day of Resurrection.",
+              "Similarly, if someone denies that anything is to be worshipped, and goes no further than that, then this is negation only, and he has not affirmed the oneness of Allah.",
+              "Rather both elements, negation and affirmation, are essential.",
+            ],
           },
           {
-            type: "ayah",
-            text: "And We certainly sent into every nation a messenger, [saying], “Worship Allah and avoid Taghut.”",
-            ref: "an-Nahl 16:36",
+            type: "prose",
+            paras: [
+              "The one who has any knowledge of the Arabic language will realize that the way in which the word of Tawhid – Laa ilaaha illa Allah – is expressed includes both negation and affirmation, and both of them are required.",
+              "This is affirmed in several other places. Allah ﷻ says: {And We certainly sent into every nation a messenger, [saying], “Worship Allah and avoid Taghut”} [an-Nahl 16:36].",
+            ],
           },
           {
-            type: "pair",
+            type: "bubbles",
             items: [
               {
-                tone: "affirmation",
-                title: "The affirmation",
-                body: "Seen in the phrase {Worship Allah}.",
+                tone: "purple",
+                text: "The affirmation is seen in the phrase {Worship Allah}.",
               },
               {
-                tone: "negation",
-                title: "The negation",
-                body: "Seen in the phrase {and avoid Taghut}.",
+                tone: "teal",
+                text: "The negation is seen in the phrase {and avoid Taghut}.",
               },
             ],
           },
           {
-            type: "ayah",
-            text: "Worship Allah and associate nothing with Him.",
-            ref: "an-Nisa 4:36",
-          },
-          {
-            type: "intro",
-            text: "This is a command to worship Allah and a prohibition on directing worship to anyone or anything other than Him. Thus it combines the negation and the affirmation.",
-          },
-          {
-            type: "ayah",
-            text: "That you not worship except Allah.",
-            ref: "Hud 11:26",
-          },
-          {
-            type: "intro",
-            text: "Here we see the prohibition on worshipping anything or anyone other than Allah, and the command to worship Him Alone, associating nothing with Him.",
-          },
-          {
-            type: "ayah",
-            text: "Indeed, I am disassociated from that which you worship, except for He who created me.",
-            ref: "az-Zukhruf 43:26–27",
-          },
-          {
-            type: "split",
-            items: [
-              {
-                label: "Negation",
-                title: "I am disassociated from that which you worship",
-                body: "This is the negation of worship in general terms.",
-              },
-              {
-                label: "Affirmation",
-                title: "Except for He who created me",
-                body: "This is an affirmation of worship for Allah ﷻ Alone.",
-              },
+            type: "prose",
+            paras: [
+              "This is similar to the verse in which Allah ﷻ says: {Worship Allah and associate nothing with Him} [an-Nisa 4:36]. This is a command to worship Allah and a prohibition on directing worship to anyone or anything other than Him. Thus it combines the negation and the affirmation.",
+              "In the verse {That you not worship except Allah} [Hud 11:26], we see the prohibition on worshipping anything or anyone other than Allah, and the command to worship Him Alone, associating nothing with Him.",
+              "In the words of Ibrahim ﷺ, {Indeed, I am disassociated from that which you worship, Except for He who created me} [az-Zukhruf 43:26-27], we also see the negation and the affirmation.",
             ],
           },
           {
-            type: "definition",
-            label: "Therefore",
-            body: "It is essential for the one who wants to truly believe in the oneness of Allah (Tawhid) to combine both pillars: negation of all false objects of worship, and affirmation of worship of the One Who is deserving of worship — Allah ﷻ — to the exclusion of all others.",
+            type: "ribbon",
+            tone: "green",
+            label: "Negation and Affirmation",
+            paras: [
+              "The phrase {I am disassociated from that which you worship} is the negation of worship in general terms.",
+              "The phrase {Except for He who created me} is an affirmation of worship for Allah ﷻ Alone.",
+            ],
+          },
+          {
+            type: "prose",
+            paras: [
+              "Thus it is essential for the one who wants to truly believe in the oneness of Allah (Tawhid) to combine both pillars, or essential parts, thereof, namely negation and affirmation.",
+              "That is negation of all false objects of worship, and affirmation of worship of the One Who is deserving of worship, who is Allah ﷻ, to the exclusion of all others.",
+            ],
           },
         ],
       },
@@ -605,131 +577,107 @@ export const AQEEDAH2_UNITS = [
         icon: "6",
         sections: [
           {
-            type: "heading",
-            title: "Conditions of the word of Tawhid, Laa ilaaha illa Allah",
-          },
-          {
-            type: "intro",
-            text: "It is not sufficient merely to utter the phrase Laa ilaaha illa Allah, paying lip service to it; rather it has conditions that must be fulfilled.",
-          },
-          {
             type: "conditionMap",
-            title: "The seven conditions",
+            title: "The conditions of the word of Tawhid “Laa ilaaha illa Allah”:",
             items: [
               "Sincerity",
               "Understanding its meaning",
-              "Certainty",
               "Accepting what it implies and requires",
+              "Certainty",
               "Submission",
               "Being truthful",
               "Love",
             ],
           },
           {
-            type: "conditions",
+            type: "mark",
+            text: "Conditions of the word of Tawhid, Laa ilaaha illa Allah.",
+          },
+          {
+            type: "prose",
+            paras: [
+              "It is not sufficient merely to utter the phrase Laa ilaaha illa Allah, paying lip service to it; rather it has conditions that must be fulfilled, which are as follows:",
+            ],
+          },
+          {
+            type: "pills",
             items: [
               {
                 n: 1,
-                title: "Sincerity",
-                body: "Seeking the pleasure of Allah ﷻ by means of this word (kalimah).",
-                blocks: [
-                  {
-                    kind: "ayah",
-                    text: "And they were not commanded except to worship Allah, [being] sincere to Him in religion, inclining to truth, and to establish prayer and to give zakah. And that is the correct religion.",
-                    ref: "al-Bayyinah 98:5",
-                  },
+                tone: "green",
+                side: "end",
+                paras: [
+                  "Sincerity, which means seeking the pleasure of Allah ﷻ by means of this word (kalimah).",
+                  "Allah ﷻ says: {And they were not commanded except to worship Allah, [being] sincere to Him in religion, inclining to truth, and to establish prayer and to give zakah. And that is the correct religion} [al-Bayyinah 98:5].",
                 ],
               },
               {
                 n: 2,
-                title: "Knowing what it means",
-                body: "Understanding the meaning of this word and what it implies of negation and affirmation.",
-                blocks: [
-                  {
-                    kind: "ayah",
-                    text: "So know, [O Muhammad], that there is no god worthy of worship except Allah and ask forgiveness for your sin.",
-                    ref: "Muhammad 47:19",
-                  },
+                tone: "crimson",
+                side: "start",
+                paras: [
+                  "Knowing what it means, which is understanding the meaning of this word and what it implies of negation and affirmation. Allah ﷻ says: {So know, [O Muhammad], that there is no god worthy of worship except Allah and ask forgiveness for your sin} [Muhammad 47:19].",
                 ],
               },
               {
                 n: 3,
-                title: "Certainty",
-                body: "No doubt concerning this word or what it implies should occur to the one who says it.",
-                blocks: [
-                  {
-                    kind: "ayah",
-                    text: "The believers are only the ones who have believed in Allah and His Messenger and then doubt not.",
-                    ref: "al-Hujurat 49:15",
-                  },
-                  {
-                    kind: "hadith",
-                    text: "I bear witness that there is no god worthy of worship except Allah and that I am the Messenger of Allah. No one meets Allah believing in that, not doubting it, but he will enter Paradise.",
-                    ref: "Muslim",
-                  },
+                tone: "purple",
+                side: "end",
+                paras: [
+                  "Certainty, so no doubt concerning this word or what it implies should occur to the one who says it.",
+                  "That is because Allah ﷻ says: {The believers are only the ones who have believed in Allah and His Messenger and then doubt not} [al-Hujurat 49:15].",
+                  "The Prophet ﷺ said: «I bear witness that there is no god worthy of worship except Allah and that I am the Messenger of Allah. No one meets Allah believing in that, not doubting it, but he will enter Paradise.» Narrated by Muslim.",
                 ],
               },
               {
                 n: 4,
-                title: "Accepting what it implies",
-                body: "Accepting what this word implies wholeheartedly and affirming it verbally.",
-                blocks: [
-                  {
-                    kind: "ayah",
-                    text: "Indeed they, when it was said to them, “There is no god worthy of worship but Allah” were arrogant.",
-                    ref: "as-Saffat 37:35",
-                  },
+                tone: "orange",
+                side: "start",
+                paras: [
+                  "Accepting what this word implies wholeheartedly and affirming it verbally.",
+                  "Allah ﷻ says: {Indeed they, when it was said to them, “There is no god worthy of worship but Allah” were arrogant} [as-Saffat 37:35].",
                 ],
               },
               {
                 n: 5,
-                title: "Submission (complying)",
-                body: "Doing what Allah commands and refraining from what Allah forbids — complying with what this word indicates.",
-                blocks: [
-                  {
-                    kind: "ayah",
-                    text: "And whoever submits his face to Allah while he is a doer of good — then he has grasped the most trustworthy handhold. And to Allah will be the outcome of [all] matters.",
-                    ref: "Luqman 31:22",
-                  },
+                tone: "purple",
+                side: "end",
+                paras: [
+                  "Complying with what this word indicates, that the individual should do what Allah commands him to do, and refrain from what Allah forbids him to do. Allah ﷻ says: {And whoever submits his face to Allah while he is a doer of good - then he has grasped the most trustworthy handhold. And to Allah will be the outcome of [all] matters} [Luqman 31:22].",
                 ],
               },
               {
                 n: 6,
-                title: "Being truthful (sidq)",
-                body: "Saying this word sincerely, from the heart.",
-                blocks: [
-                  {
-                    kind: "ayah",
-                    text: "And of the people are some who say, “We believe in Allah and the Last Day,” but they are not believers. They [think to] deceive Allah and those who believe, but they deceive not except themselves and perceive [it] not.",
-                    ref: "al-Baqarah 2:8–9",
-                  },
+                tone: "gold",
+                side: "start",
+                paras: [
+                  "Being truthful (sidq), saying this word sincerely, from the heart.",
+                  "Allah ﷻ says: {And of the people are some who say, “We believe in Allah and the Last Day,” but they are not believers. They [think to] deceive Allah and those who believe, but they deceive not except themselves and perceive [it] not} [al-Baqarah 2:8-9].",
                 ],
               },
               {
                 n: 7,
-                title: "Love",
-                body: "Loving the word of Tawhid and what it means, loving those who believe in it, and hating its opposite, namely shirk.",
-                blocks: [
-                  {
-                    kind: "ayah",
-                    text: "And [yet], among the people are those who take other than Allah as equals [to Him]. They love them as they [should] love Allah.",
-                    ref: "al-Baqarah 2:165",
-                  },
+                tone: "purple",
+                side: "end",
+                paras: [
+                  "Loving the word of Tawhid and what it means, loving those who believe in it, and hating its opposite, namely shirk.",
+                  "Allah ﷻ says: {And [yet], among the people are those who take other than Allah as equals [to Him]. They love them as they [should] love Allah} [al-Baqarah 2:165].",
                 ],
               },
             ],
           },
           {
-            type: "note",
-            tone: "info",
-            title: "Al-Hasan on entering Paradise",
-            body: "It was said to al-Hasan: Some people say that whoever says Laa ilaaha illa Allah will enter Paradise. He said: Whoever says Laa ilaaha illa Allah and complies with its requirements and fulfils the obligations that result from saying it will enter Paradise.",
+            type: "prose",
+            paras: [
+              "It was said to al-Hasan: Some people say that whoever says Laa ilaaha illa Allah will enter Paradise. He said: Whoever says Laa ilaaha illa Allah and complies with its requirements and fulfils the obligations that result from saying it will enter Paradise.",
+            ],
           },
           {
-            type: "note",
-            tone: "highlight",
-            title: "Uttering it is not enough on its own",
-            body: "Saying Laa ilaaha illa Allah will not benefit the one who says it unless he acts in accordance with it and fulfils its conditions.",
+            type: "ribbon",
+            tone: "crimson",
+            paras: [
+              "Saying Laa ilaaha illa Allah will not benefit the one who says it unless he acts in accordance with it and fulfils its conditions.",
+            ],
           },
         ],
       },
@@ -739,99 +687,67 @@ export const AQEEDAH2_UNITS = [
         icon: "7",
         sections: [
           {
-            type: "heading",
-            title: "The one who thinks that Tawhid ar-rububiyah is the ultimate aim of the messengers is mistaken",
+            type: "ribbon",
+            tone: "yellow",
+            paras: [
+              "The one who thinks that Tawhid ar-rububiyah (affirming the oneness of divine Lordship) is the ultimate aim of the message of the messengers is mistaken.",
+            ],
           },
           {
-            type: "note",
-            tone: "warning",
-            title: "Tawhid ar-rububiyah is not the ultimate aim of the message of the messengers.",
-            body: "The one who thinks that Tawhid ar-rububiyah (affirming the oneness of divine Lordship) is the ultimate aim of the message of the messengers is mistaken.",
+            type: "prose",
+            paras: [
+              "One of the mistaken notions that are widespread among large numbers of Muslims is the belief that Tawhid ar-rububiyah (affirming the oneness of divine Lordship) – which means affirming that Allah Alone is the Creator, Controller, Provider and so on – is the purpose for which the messengers were sent, and that it is what Allah asks of His slaves. But that is not the case. We have noted above that this type of Tawhid was affirmed by the polytheists, but it is not the purpose for which Allah sent the messengers or revealed the Books.",
+              "Allah ﷻ said, commanding His Prophet to ask them who grants them provision, controls their affairs and created them: {Say, “Who provides for you from the heaven and the earth? Or who controls hearing and sight and who brings the living out of the dead and brings the dead out of the living and who arranges [every] matter?” They will say, “Allah,” so say, “Then will you not fear Him?”} [Yunus 10:31].",
+              "And Allah ﷻ says: {And if you asked them, “Who created the heavens and earth?” they would surely say, “Allah”} [Luqman 31:25].",
+              "{Say, “In whose hand is the realm of all things - and He protects while none can protect against Him - if you should know?” They will say, “[All belongs] to Allah.” Say, “Then how are you deluded?”} [al-Mu’minun 23:88-89].",
+              "And there are many texts which affirm that.",
+            ],
           },
           {
-            type: "intro",
-            text: "One of the mistaken notions that are widespread among large numbers of Muslims is the belief that Tawhid ar-rububiyah (affirming the oneness of divine Lordship) — which means affirming that Allah Alone is the Creator, Controller, Provider and so on — is the purpose for which the messengers were sent, and that it is what Allah asks of His slaves. But that is not the case. We have noted above that this type of Tawhid was affirmed by the polytheists, but it is not the purpose for which Allah sent the messengers or revealed the Books.",
+            type: "notch",
+            paras: [
+              "Thus they affirmed this concept, and had no problem with it, and they had no objection to it.",
+              "Rather what they objected to was worshipping Allah ﷻ Alone and devoting all acts of worship to Him Alone. Therefore this is the true Tawhid concerning which the Books were revealed and the prophets ﷺ were sent.",
+            ],
           },
           {
-            type: "intro",
-            text: "Allah ﷻ said, commanding His Prophet to ask them who grants them provision, controls their affairs and created them:",
+            type: "prose",
+            paras: [
+              "Ibn al-Qayyim said: Hence Laa ilaaha illa Allah is the best of good deeds, and Tawhid al-uluhiyah, which is the word Laa ilaaha illa Allah, is the heart of the matter. As for Tawhid ar-rububiyah (oneness of divine Lordship), which all creatures affirm, it is not sufficient on its own, even though it is essential and it is a proof against the one who denies Tawhid al-uluhiyah (worshipping Allah Alone). End quote.",
+              "Ibn al-Qayyim ﷺ also said: The highest level that one should attain with regard to Tawhid ar-rububiyah is that he should not believe in anyone as Lord, Creator and controller except Allah, and that is the truth. But Tawhid ar-rububiyah on its own is not sufficient to attain salvation, and believing in it and attaining a state where you see nothing but Allah is not the ultimate aim and goal of those who believe in the oneness of Allah. Rather the supreme goal, after which there is no other goal, is to be completely focused on worshipping Allah Alone (Tawhid al-uluhiyah). End quote.",
+              "Thus we may understand that the shirk of the disbelievers was not because of any belief that there was someone else with Allah in control of the universe in terms of creation, command, giving life, causing death, granting provision or any other aspect of Lordship. Rather their shirk was because they devoted worship to entities other than Allah ﷻ.",
+            ],
           },
           {
-            type: "ayah",
-            text: "Say, “Who provides for you from the heaven and the earth? Or who controls hearing and sight and who brings the living out of the dead and brings the dead out of the living and who arranges [every] matter?” They will say, “Allah,” so say, “Then will you not fear Him?”",
-            ref: "Yunus 10:31",
+            type: "prose",
+            tone: "red",
+            paras: [
+              "To help us understand this matter more, and to realize that the main goal is to worship Allah Alone, we may note the following:",
+            ],
           },
           {
-            type: "intro",
-            text: "And Allah ﷻ says:",
-          },
-          {
-            type: "ayah",
-            text: "And if you asked them, “Who created the heavens and earth?” they would surely say, “Allah.”",
-            ref: "Luqman 31:25",
-          },
-          {
-            type: "ayah",
-            text: "Say, “In whose hand is the realm of all things — and He protects while none can protect against Him — if you should know?” They will say, “[All belongs] to Allah.” Say, “Then how are you deluded?”",
-            ref: "al-Mu’minun 23:88–89",
-          },
-          {
-            type: "intro",
-            text: "And there are many texts which affirm that.",
-          },
-          {
-            type: "note",
-            tone: "highlight",
-            title: "They affirmed Lordship, and had no problem with it.",
-            body: "Thus they affirmed this concept, and had no objection to it. Rather what they objected to was worshipping Allah ﷻ Alone and devoting all acts of worship to Him Alone. Therefore this is the true Tawhid concerning which the Books were revealed and the prophets عليهم السلام were sent.",
-          },
-          {
-            type: "note",
-            tone: "info",
-            title: "Ibn al-Qayyim said",
-            body: "Hence Laa ilaaha illa Allah is the best of good deeds, and Tawhid al-uluhiyah, which is the word Laa ilaaha illa Allah, is the heart of the matter. As for Tawhid ar-rububiyah (oneness of divine Lordship), which all creatures affirm, it is not sufficient on its own, even though it is essential and it is a proof against the one who denies Tawhid al-uluhiyah (worshipping Allah Alone).",
-          },
-          {
-            type: "note",
-            tone: "info",
-            title: "Ibn al-Qayyim رحمه الله also said",
-            body: "The highest level that one should attain with regard to Tawhid ar-rububiyah is that he should not believe in anyone as Lord, Creator and controller except Allah, and that is the truth. But Tawhid ar-rububiyah on its own is not sufficient to attain salvation, and believing in it and attaining a state where you see nothing but Allah is not the ultimate aim and goal of those who believe in the oneness of Allah. Rather the supreme goal, after which there is no other goal, is to be completely focused on worshipping Allah Alone (Tawhid al-uluhiyah).",
-          },
-          {
-            type: "intro",
-            text: "Thus we may understand that the shirk of the disbelievers was not because of any belief that there was someone else with Allah in control of the universe in terms of creation, command, giving life, causing death, granting provision or any other aspect of Lordship. Rather their shirk was because they devoted worship to entities other than Allah ﷻ.",
-          },
-          {
-            type: "note",
-            tone: "warning",
-            title: "The main goal is to worship Allah Alone",
-            body: "To help us understand this matter more, and to realize that the main goal is to worship Allah Alone, we may note the following:",
-          },
-          {
-            type: "evidence",
+            type: "bands",
             items: [
               {
                 n: 1,
-                body: "We find that the Quranic message focuses on calling people to worship Allah Alone, and this is the main idea behind most of the Quranic texts. This is in contrast to the issue of the oneness of divine Lordship, which is mentioned in the Quran as if it is a given concerning which there is no dispute or argument.",
+                tone: "rose",
+                side: "end",
+                text: "We find that the Quranic message focuses on calling people to worship Allah Alone, and this is the main idea behind most of the Quranic texts. This is in contrast to the issue of the oneness of divine Lordship, which is mentioned in the Quran as if it is a given concerning which there is no dispute or argument.",
               },
               {
                 n: 2,
-                body: "The fighting that took place between the Prophet ﷺ and the polytheists had nothing to do with the oneness of divine Lordship (Tawhid ar-rububiyah), because they believed in it. Rather it had to do with worshipping Allah Alone (Tawhid al-uluhiyah). Hence the Messenger of Allah ﷺ said:",
-                blocks: [
-                  {
-                    kind: "hadith",
-                    text: "I have been commanded to fight the people until they say Laa ilaaha illa Allah. Whoever says Laa ilaaha illa Allah has protected his life and his wealth from me, except in cases dictated by Islamic law, and his reckoning will be with Allah.",
-                    ref: "al-Bukhari and Muslim",
-                  },
-                ],
+                tone: "ice",
+                side: "end",
+                text: "The fighting that took place between the Prophet ﷺ and the polytheists had nothing to do with the oneness of divine Lordship (Tawhid ar-rububiyah), because they believed in it. Rather it had to do with worshipping Allah Alone (Tawhid al-uluhiyah). Hence the Messenger of Allah ﷺ said: «I have been commanded to fight the people until they say Laa ilaaha illa Allah. Whoever says Laa ilaaha illa Allah has protected his life and his wealth from me, except in cases dictated by Islamic law, and his reckoning will be with Allah.» Narrated by al-Bukhari and Muslim.",
               },
             ],
           },
           {
-            type: "qa",
-            question: "But don’t we worship Allah ﷻ Alone and worship none besides Allah? So what is the problem?",
-            answer:
-              "This is true, and many Muslims devote their worship to Allah ﷻ Alone, and their aim and goal is to please Him Alone, in addition to their affirmation that He Alone is the Creator, the Provider, the One Who gives life and causes death, and so on. But they fall into some practices of shirk, such as offering sacrifices to someone other than Allah, making vows to someone other than Allah, swearing oaths by someone or something other than Allah, travelling for the purpose of visiting mosques where the awliya (saints) are buried, addressing supplications (dua) and requests for help to them, and building mosques over the graves of the righteous. These, unfortunately, are manifestations of shirk that are found in many Muslim lands, which we will discuss in detail below.",
+            type: "ask",
+            paras: [
+              "If someone were to ask: But don’t we worship Allah ﷻ Alone and worship none besides Allah? So what is the problem?",
+              "The answer is: This is true, and many Muslims devote their worship to Allah ﷻ Alone, and their aim and goal is to please Him Alone, in addition to their affirmation that He Alone is the Creator, the Provider, the One Who gives life and causes death, and so on. But they fall into some practices of shirk, such as offering sacrifices to someone other than Allah, making vows to someone other than Allah, swearing oaths by someone or something other than Allah, travelling for the purpose of visiting mosques where the awliya (saints) are buried, addressing supplications (dua) and requests for help to them, and building mosques over the graves of the righteous. These, unfortunately, are manifestations of shirk that are found in many Muslim lands, which we will discuss in detail below.",
+            ],
           },
           {
             type: "activities",
@@ -857,7 +773,7 @@ export const AQEEDAH2_UNITS = [
               },
               {
                 letter: "b",
-                text: "The evidence for devoting worship to Allah Alone includes the verse in which Allah ﷻ says: {And We certainly sent into every nation a messenger, [saying], “Worship Allah and avoid Taghut.”} [an-Nahl 16:36].",
+                text: "The evidence for devoting worship to Allah Alone includes the verse in which Allah ﷻ says: {And We certainly sent into every nation a messenger, [saying], “Worship Allah and avoid Taghut”} [an-Nahl 16:36].",
               },
               {
                 letter: "c",
@@ -888,16 +804,17 @@ export const AQEEDAH2_UNITS = [
         icon: "8",
         sections: [
           {
-            type: "intro",
-            text: "This unit studies worship (ibadah): its meaning, types, pillars, and conditions.",
+            type: "chapterPlate",
+            n: "2",
+            title: "Worship (ibadah)",
           },
           {
-            type: "roadmap",
+            type: "studyIndex",
+            label: "In this unit we will study",
             items: [
-              { title: "Worship (ibadah)", subtitle: "Its meaning and why Allah enjoined it" },
-              { title: "Types of worship", subtitle: "Universal (kawniyyah) and religious (shar‘iyyah)" },
-              { title: "Pillars of worship", subtitle: "Utmost humility and utmost love" },
-              { title: "Conditions of worship", subtitle: "What makes worship valid and accepted" },
+              { title: "Worship (ibadah)", tone: "crimson" },
+              { title: "Types of worship", tone: "blue" },
+              { title: "Conditions of worship", tone: "gold" },
             ],
           },
         ],
@@ -908,133 +825,57 @@ export const AQEEDAH2_UNITS = [
         icon: "9",
         sections: [
           {
-            type: "heading",
-            kicker: "Worship (ibadah)",
-            title: "Definition of ibadah (worship)",
-          },
-          {
-            type: "split",
-            items: [
+            type: "lessonSheet",
+            badge: "Worship (ibadah)",
+            blocks: [
+              { kind: "mark", text: "Definition of ibadah (worship):" },
               {
-                label: "In linguistic terms",
-                body: "The Arabic word ibadah refers to obeying with complete submission and humility.",
+                lead: "In linguistic terms, ",
+                text: "the Arabic word ibadah refers to obeying with complete submission and humility.",
               },
               {
-                label: "In Islamic terminology",
-                body: "Ibadah refers to submission and humbling oneself before Allah ﷻ for the purpose of drawing closer to Him in the ways that He has prescribed, accompanied with love and veneration.",
+                lead: "In Islamic terminology, ",
+                text: "ibadah refers to submission and humbling oneself before Allah ﷻ for the purpose of drawing closer to Him in the ways that He has prescribed, accompanied with love and veneration.",
+              },
+              {
+                text: "Or, as it was defined by Ibn Taymiyyah رحمه الله, ibadah is “a concise and comprehensive term that includes everything that Allah loves and is pleased with of words and deeds, both hidden and visible.”",
+              },
+              {
+                text: "It is the ultimate purpose of creation, and it is the noble and high rank that is attained by the elite of creation, hence Allah ﷻ has enjoined it (ibadah) in more than one place in His holy Book.",
+              },
+              {
+                text: "Allah ﷻ says: {And I did not create the jinn and mankind except to worship Me} [adh-Dhariyat 51:56].",
+              },
+              {
+                text: "{And We certainly sent into every nation a messenger, [saying], “Worship Allah and avoid Taghut”} [an-Nahl 16:36].",
+              },
+              {
+                text: "{And We sent not before you any messenger except that We revealed to him that, “There is no god worthy of worship except Me, so worship Me”} [al-Anbiya 21:25].",
               },
             ],
           },
           {
-            type: "definition",
-            label: "Ibn Taymiyyah رحمه الله defined ibadah as",
-            body: "A concise and comprehensive term that includes everything that Allah loves and is pleased with of words and deeds, both hidden and visible.",
+            type: "ribbon",
+            tone: "yellow",
+            paras: [
+              "It is important to understand that the way in which the verse {And worship your Lord until there comes to you the certainty (yaqeen)} [al-Hijr 15:99] is interpreted by some heretics who claim to be Sufis – that what is meant by “certainty (yaqeen)” is attaining a high level of knowledge about Allah ﷻ, and that this verse means that when someone attains such knowledge of Allah, a state that is known as certainty (yaqeen), acts of worship and obligatory duties are waived in his case, because attaining that level of certainty (yaqeen) is the ultimate purpose of worship (ibadah) – is wrong.",
+              "Ash-Shinqeti said: Interpreting the verse in this manner is tantamount to disbelief in Allah and is heresy that puts one beyond the bounds of Islam, according to scholarly consensus. This type of interpretation of the verse is false; rather it is toying with the text. End quote.",
+              "The Prophet ﷺ, who is the leader of mankind and the leader of the devoted worshippers, persisted in worship until the last moment of his life. If religious duties are waived when one attains a certain rank, then the Prophet ﷺ would be the most entitled of all people to that!",
+            ],
           },
           {
-            type: "intro",
-            text: "It is the ultimate purpose of creation, and it is the noble and high rank that is attained by the elite of creation, hence Allah ﷻ has enjoined it (ibadah) in more than one place in His holy Book.",
-          },
-          {
-            type: "ayah",
-            text: "And I did not create the jinn and mankind except to worship Me.",
-            ref: "adh-Dhariyat 51:56",
-          },
-          {
-            type: "ayah",
-            text: "And We certainly sent into every nation a messenger, [saying], “Worship Allah and avoid Taghut.”",
-            ref: "an-Nahl 16:36",
-          },
-          {
-            type: "ayah",
-            text: "And We sent not before you any messenger except that We revealed to him that, “There is no god worthy of worship except Me, so worship Me.”",
-            ref: "al-Anbiya 21:25",
-          },
-          {
-            type: "note",
-            tone: "warning",
-            title: "A false interpretation of al-Hijr 15:99",
-            body: "It is important to understand that the way in which the verse {And worship your Lord until there comes to you the certainty (yaqeen)} [al-Hijr 15:99] is interpreted by some heretics who claim to be Sufis — that what is meant by “certainty (yaqeen)” is attaining a high level of knowledge about Allah ﷻ, and that this verse means that when someone attains such knowledge of Allah, a state that is known as certainty (yaqeen), acts of worship and obligatory duties are waived in his case, because attaining that level of certainty (yaqeen) is the ultimate purpose of worship (ibadah) — is wrong.",
-          },
-          {
-            type: "note",
-            tone: "highlight",
-            title: "Ash-Shinqeeti said",
-            body: "Interpreting the verse in this manner is tantamount to disbelief in Allah and is heresy that puts one beyond the bounds of Islam, according to scholarly consensus. This type of interpretation of the verse is false; rather it is toying with the text.",
-          },
-          {
-            type: "note",
-            tone: "info",
-            title: "The Prophet ﷺ worshipped until the last moment of his life",
-            body: "The Prophet ﷺ, who is the leader of mankind and the leader of the devoted worshippers, persisted in worship until the last moment of his life. If religious duties are waived when one attains a certain rank, then the Prophet ﷺ would be the most entitled of all people to that!",
-          },
-          {
-            type: "ayah",
-            text: "Indeed this, your religion, is one religion, and I am your Lord, so worship Me.",
-            ref: "al-Anbiya 21:92",
-          },
-          {
-            type: "intro",
-            text: "Allah ﷻ commanded His Prophet ﷺ to continue worshipping Him until he died, as He said:",
-          },
-          {
-            type: "ayah",
-            text: "And worship your Lord until there comes to you the certainty (death).",
-            ref: "al-Hijr 15:99",
-          },
-          {
-            type: "intro",
-            text: "Allah warns against being too arrogant to worship Him, as He says:",
-          },
-          {
-            type: "ayah",
-            text: "And your Lord says, “Call upon Me; I will respond to you.” Indeed, those who disdain My worship will enter Hell [rendered] contemptible.",
-            ref: "Ghafir 40:60",
-          },
-          {
-            type: "intro",
-            text: "Worship is the characteristic practice of the noble angels. Allah ﷻ says:",
-          },
-          {
-            type: "ayah",
-            text: "Indeed, those who are near your Lord are not prevented by arrogance from His worship, and they exalt Him, and to Him they prostrate.",
-            ref: "al-A‘raf 7:206",
-          },
-          {
-            type: "intro",
-            text: "Allah ﷻ describes the elite of His creation as His servants or slaves (ibad — which comes from the same root as ibadah), as He ﷻ says:",
-          },
-          {
-            type: "ayah",
-            text: "A spring of which the [righteous] servants of Allah will drink; they will make it gush forth in force [and abundance].",
-            ref: "al-Insan 76:6",
-          },
-          {
-            type: "ayah",
-            text: "And the servants of the Most Merciful are those who walk upon the earth easily.",
-            ref: "al-Furqan 25:63",
-          },
-          {
-            type: "intro",
-            text: "And Allah ﷻ says concerning the Messiah, whom the Christians regard as divine:",
-          },
-          {
-            type: "ayah",
-            text: "Jesus was not but a servant upon whom We bestowed favor.",
-            ref: "az-Zukhruf 43:59",
-          },
-          {
-            type: "intro",
-            text: "This is how our Prophet Muhammad ﷺ was described in the most sublime of situations. Allah ﷻ says:",
-          },
-          {
-            type: "ayah",
-            text: "Exalted is He who took His Servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa.",
-            ref: "al-Isra 17:1",
-          },
-          {
-            type: "ayah",
-            text: "[All] praise is [due] to Allah, who has sent down upon His Servant the Book and has not made therein any deviance.",
-            ref: "al-Kahf 18:1",
+            type: "prose",
+            paras: [
+              "Allah ﷻ says: {Indeed this, your religion, is one religion, and I am your Lord, so worship Me} [al-Anbiya 21:92].",
+              "Allah ﷻ commanded His Prophet ﷺ to continue worshipping Him until he died, as He said: {And worship your Lord until there comes to you the certainty (death)} [al-Hijr 15:99].",
+              "Allah warns against being too arrogant to worship Him, as He says: {And your Lord says, “Call upon Me; I will respond to you.” Indeed, those who disdain My worship will enter Hell [rendered] contemptible} [Ghafir 40:60].",
+              "Worship is the characteristic practice of the noble angels. Allah ﷻ says: {Indeed, those who are near your Lord are not prevented by arrogance from His worship, and they exalt Him, and to Him they prostrate} [al-A‘raf 7:206].",
+              "Allah ﷻ describes the elite of His creation as His servants or slaves (ibad – which comes from the same root as ibadah), as He ﷻ says: {A spring of which the [righteous] servants of Allah will drink; they will make it gush forth in force [and abundance]} [al-Insan 76:6].",
+              "{And the servants of the Most Merciful are those who walk upon the earth easily} [al-Furqan 25:63].",
+              "And Allah ﷻ says concerning the Messiah, whom the Christians regard as divine: {Jesus was not but a servant upon whom We bestowed favor} [az-Zukhruf 43:59].",
+              "This is how our Prophet Muhammad ﷺ was described in the most sublime of situations. Allah ﷻ says: {Exalted is He who took His Servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa} [al-Isra 17:1].",
+              "And Allah ﷻ says: {[All] praise is [due] to Allah, who has sent down upon His Servant the Book and has not made therein any deviance} [al-Kahf 18:1].",
+            ],
           },
         ],
       },
@@ -1043,49 +884,37 @@ export const AQEEDAH2_UNITS = [
         title: "Types of worship",
         icon: "10",
         sections: [
+          { type: "mark", text: "Types of worship (ibadah):" },
           {
-            type: "heading",
-            title: "Types of worship (ibadah)",
+            type: "prose",
+            paras: ["Worship of Allah ﷻ may be divided into two types:"],
           },
           {
-            type: "intro",
-            text: "Worship of Allah ﷻ may be divided into two types:",
+            type: "ribbon",
+            tone: "yellow",
+            paras: [
+              "The first type is universal submission and servitude (ibadah kawniyyah). This is submission to the universal decree of Allah ﷻ, and this includes all of creation; no one is exempt from it. Allah ﷻ says: {There is no one in the heavens and earth but that he comes to the Most Merciful as a servant} [Maryam 19:93]. This includes both believers and disbelievers.",
+            ],
           },
           {
-            type: "note",
-            tone: "warning",
-            title: "1. Universal submission and servitude (ibadah kawniyyah)",
-            body: "This is submission to the universal decree of Allah ﷻ, and this includes all of creation; no one is exempt from it. This includes both believers and disbelievers.",
+            type: "ribbon",
+            tone: "sky",
+            paras: [
+              "The second type is submission and servitude in a religious sense (ibadah shar‘iyah), which is submission to the command of Allah ﷻ as mentioned in the religious texts. This applies only to those who obey Allah and follow what the messengers brought, as is mentioned in the verse: {And the servants of the Most Merciful are those who walk upon the earth easily} [al-Furqan 25:63].",
+            ],
           },
           {
-            type: "ayah",
-            text: "There is no one in the heavens and earth but that he comes to the Most Merciful as a servant.",
-            ref: "Maryam 19:93",
+            type: "ribbon",
+            tone: "crimson",
+            paras: [
+              "The first category is not something praiseworthy, because it is not done by a person’s action or choice.",
+            ],
           },
           {
-            type: "note",
-            tone: "info",
-            title: "2. Submission and servitude in a religious sense (ibadah shar‘iyyah)",
-            body: "This is submission to the command of Allah ﷻ as mentioned in the religious texts. This applies only to those who obey Allah and follow what the messengers brought.",
-          },
-          {
-            type: "ayah",
-            text: "And the servants of the Most Merciful are those who walk upon the earth easily.",
-            ref: "al-Furqan 25:63",
-          },
-          {
-            type: "pair",
-            items: [
-              {
-                tone: "a",
-                title: "The first category is not praiseworthy",
-                body: "Universal servitude is not something praiseworthy, because it is not done by a person’s action or choice.",
-              },
-              {
-                tone: "affirmation",
-                title: "The second category is praiseworthy",
-                body: "Religious servitude is something praiseworthy, because it is done by a person’s choice and action.",
-              },
+            type: "ribbon",
+            tone: "crimson",
+            paras: [
+              "The second category is something praiseworthy, because it is done by a person’s choice and action.",
             ],
           },
         ],
@@ -1095,115 +924,114 @@ export const AQEEDAH2_UNITS = [
         title: "Pillars of worship",
         icon: "11",
         sections: [
+          { type: "mark", text: "The pillars or essential parts of worship:" },
           {
-            type: "heading",
-            title: "The pillars or essential parts of worship",
+            type: "prose",
+            paras: ["Worship has two pillars or essential parts:"],
           },
           {
-            type: "intro",
-            text: "Worship has two pillars or essential parts.",
+            type: "ribbon",
+            tone: "sky",
+            label: "The first pillar is:",
+            paras: ["Perfect submission and humility before Allah ﷻ."],
           },
           {
-            type: "definition",
-            label: "The first pillar is",
-            title: "Perfect submission and humility before Allah ﷻ",
-            body: "What is meant is that the individual humbles himself before Allah ﷻ, submits to Him and shows humility before Him.",
+            type: "prose",
+            paras: [
+              "What is meant is that the individual humbles himself before Allah ﷻ, submits to Him and shows humility before Him.",
+            ],
           },
           {
-            type: "heading",
-            title: "Four categories of humility before Allah, as stated by Ibn al-Qayyim",
-          },
-          {
-            type: "conditions",
+            type: "reasons",
+            title: "There are four categories of humility before Allah, as stated by Ibn al-Qayyim:",
             items: [
               {
                 n: 1,
-                title: "Humility based on need",
-                body: "This is common to all people. All the inhabitants of the heavens and the earth need Him, and He is the only One Who has no need of them. All the inhabitants of the heavens and the earth ask of Him, and He does not ask of anyone.",
+                tone: "green",
+                paras: [
+                  "The first is common to all people; it is humility based on need for Allah. All the inhabitants of the heavens and the earth need Him, and He is the only One Who has no need of them. All the inhabitants of the heavens and the earth ask of Him, and He does not ask of anyone.",
+                ],
               },
               {
                 n: 2,
-                title: "Humility of obedience and servitude",
-                body: "This is humility by choice. It is only for those who obey Allah, and it is the essence of servitude (ubudiyah).",
+                tone: "orange",
+                paras: [
+                  "The second is the humility of obedience and servitude, which is humility by choice. This is only for those who obey Allah, and it is the essence of servitude (ubudiyah).",
+                ],
               },
               {
                 n: 3,
-                title: "Humility based on love",
-                body: "The more a person loves Him, the more he shows humility towards Him.",
+                tone: "teal",
+                paras: [
+                  "The third is humility based on love. The more a person loves Him, the more he shows humility towards Him.",
+                ],
               },
               {
                 n: 4,
-                title: "Humility that results from sin and transgression",
-                body: "This is the humility that comes after falling into sin.",
+                tone: "gold",
+                paras: ["The fourth is the humility that results from sin and transgression."],
               },
             ],
           },
           {
-            type: "note",
-            tone: "benefit",
-            title: "When all four are combined",
-            body: "If someone attains all of these four categories, then his humility and submission to Allah will be more perfect and complete. That is when he submits to Him out of fear, awe, love, longing, obedience and need.",
+            type: "prose",
+            paras: [
+              "If someone attains all of these four categories, then his humility and submission to Allah will be more perfect and complete. That is when he submits to Him out of fear, awe, love, longing, obedience and need. End quote.",
+            ],
           },
           {
-            type: "definition",
-            label: "The second pillar is",
-            title: "Perfect love",
-            body: "Ibn al-Qayyim said: Worship (ibadah) is the highest level of love. In Arabic, it is said abbadahu al-hubb (lit. “love has enslaved him”) when love has full control over a person.",
+            type: "ribbon",
+            tone: "yellow",
+            label: "The second pillar is:",
+            paras: [
+              "perfect love.",
+              "Ibn al-Qayyim said: Worship (ibadah) is the highest level of love. In Arabic, it is said abbadahu al-hubb (lit. “love has enslaved him”) when love has full control over a person. End quote.",
+              "Shaykh al-Islam Ibn Taymiyyah said: Worship (ibadah) combines the utmost love and the utmost humility. So the devoted worshipper is loving and obedient.",
+            ],
           },
           {
-            type: "note",
-            tone: "info",
-            title: "Ibn Taymiyyah said",
-            body: "Worship (ibadah) combines the utmost love and the utmost humility. So the devoted worshipper is loving and obedient.",
+            type: "prose",
+            paras: [
+              "The evidence for that is the verse in which Allah ﷻ says: {Say, [O Muhammad], “If you should love Allah, then follow me, [so] Allah will love you and forgive you your sins. And Allah is Forgiving and Merciful”} [Aal Imran 3:31]. Thus Allah ﷻ has made following His Messenger ﷺ a sign of the sincerity of a person’s love for Him. This indicates that love requires following the beloved.",
+              "If there is no following of the beloved and no obedience, then the one who claims to love is lying.",
+            ],
           },
           {
-            type: "intro",
-            text: "The evidence for that is the verse in which Allah ﷻ says:",
+            type: "prose",
+            tone: "red",
+            paras: [
+              "Thus servitude to Allah rests on these two pillars: utmost love and utmost humility.",
+              "And their foundation is:",
+            ],
           },
           {
-            type: "ayah",
-            text: "Say, [O Muhammad], “If you should love Allah, then follow me, [so] Allah will love you and forgive you your sins. And Allah is Forgiving and Merciful.”",
-            ref: "Aal ‘Imran 3:31",
-          },
-          {
-            type: "note",
-            tone: "highlight",
-            title: "Love requires following the beloved",
-            body: "Thus Allah ﷻ has made following His Messenger ﷺ a sign of the sincerity of a person’s love for Him. If there is no following of the beloved and no obedience, then the one who claims to love is lying.",
-          },
-          {
-            type: "note",
-            tone: "warning",
-            title: "Servitude to Allah rests on these two pillars: utmost love and utmost humility.",
-            body: "And their foundation is:",
-          },
-          {
-            type: "evidence",
+            type: "pills",
             items: [
               {
                 n: 1,
-                body: "Realizing the blessings and favours that Allah ﷻ bestows on His slave, for this will generate love for Allah ﷻ.",
+                tone: "orange",
+                side: "end",
+                paras: [
+                  "Realizing the blessings and favours that Allah ﷻ bestows on His slave, for this will generate love for Allah ﷻ.",
+                ],
               },
               {
                 n: 2,
-                body: "Realizing one’s own faults and many sins and shortcomings. This will generate a sense of utmost humility before Allah ﷻ.",
+                tone: "blue",
+                side: "start",
+                paras: [
+                  "Realizing one’s own faults and many sins and shortcomings. This will generate a sense of utmost humility before Allah ﷻ.",
+                ],
               },
             ],
           },
           {
-            type: "intro",
-            text: "If a person bears these two things in mind in his journey to Allah ﷻ, his enemy will never gain the upper hand over him, except when he slips and is unaware, and even then, Allah ﷻ will quickly save him and bestow His mercy upon him. The evidence for that is the verse in which Allah ﷻ says:",
-          },
-          {
-            type: "ayah",
-            text: "So We responded to him, and We gave to him John, and amended for him his wife. Indeed, they used to hasten to good deeds and supplicate Us in hope and fear.",
-            ref: "al-Anbiya 21:90",
-          },
-          {
-            type: "note",
-            tone: "benefit",
-            title: "Love creates motive",
-            body: "Thus love creates motive, and veneration of Allah creates submission, humility and fear of Him.",
+            type: "prose",
+            paras: [
+              "If a person bears these two things in mind in his journey to Allah ﷻ, his enemy will never gain the upper hand over him, except when he slips and is unaware, and even then, Allah ﷻ will quickly save him and bestow His mercy upon him.",
+              "The evidence for that is the verse in which Allah ﷻ says: {So We responded to him, and We gave to him John, and amended for him his wife. Indeed, they used to hasten to good deeds and supplicate Us in hope and fear} [al-Anbiya 21:90].",
+              "Thus love creates motive, and veneration of Allah creates submission, humility and fear of Him.",
+            ],
           },
         ],
       },
@@ -1212,84 +1040,67 @@ export const AQEEDAH2_UNITS = [
         title: "Conditions of worship",
         icon: "12",
         sections: [
+          { type: "mark", text: "Conditions of worship:" },
           {
-            type: "heading",
-            title: "Conditions of worship",
+            type: "prose",
+            paras: ["There are two conditions of worship, without which it is not valid:"],
           },
           {
-            type: "intro",
-            text: "There are two conditions of worship, without which it is not valid:",
+            type: "ribbon",
+            tone: "yellow",
+            paras: [
+              "The first is knowing the One Whom you worship, namely Allah ﷻ. You cannot develop proper humility and submission to the One Whom you worship except by knowing Him ﷻ, and learning what He possesses of names and attributes, and what is meant by His divinity (and worshipping Him Alone) and His Lordship.",
+            ],
           },
           {
-            type: "note",
-            tone: "warning",
-            title: "The first is knowing the One Whom you worship, namely Allah ﷻ",
-            body: "You cannot develop proper humility and submission to the One Whom you worship except by knowing Him ﷻ, and learning what He possesses of names and attributes, and what is meant by His divinity (and worshipping Him Alone) and His Lordship.",
+            type: "ribbon",
+            tone: "yellow",
+            paras: [
+              "The second is knowing His religion, because it is not possible to worship Allah except by complying with the commands of the One Whom you are worshipping and heeding His prohibitions, and His commands and prohibitions are His religion. So it is essential to learn about His religion first, so that you can worship Allah in the correct manner, otherwise you may fall into error and innovation.",
+            ],
           },
           {
-            type: "note",
-            tone: "warning",
-            title: "The second is knowing His religion",
-            body: "It is not possible to worship Allah except by complying with the commands of the One Whom you are worshipping and heeding His prohibitions, and His commands and prohibitions are His religion. So it is essential to learn about His religion first, so that you can worship Allah in the correct manner, otherwise you may fall into error and innovation.",
-          },
-          {
-            type: "heading",
-            title: "Worship (ibadah) at a glance",
-          },
-          {
-            type: "cards",
-            items: [
+            type: "worshipWeb",
+            core: "Worship (ibadah)",
+            groups: [
               {
+                tone: "purple",
                 title: "Types of worship",
-                body: "Kawniyyah and shar‘iyyah",
+                items: ["universal (kawniyyah)", "Religious (shar‘iyah)"],
               },
               {
-                title: "Pillars of worship",
-                body: "Utmost love and utmost submission",
-              },
-              {
+                tone: "green",
                 title: "Conditions of worship",
-                body: "Knowing Allah and knowing His religion",
+                items: ["Knowing the One Whom you worship", "Knowing His religion"],
+              },
+              {
+                tone: "gold",
+                title: "Pillars or essential parts of worship (ibadah)",
+                items: ["Utmost love", "Utmost submission"],
               },
             ],
           },
           {
-            type: "heading",
-            title: "There are two conditions for worship to be accepted",
+            type: "mark",
+            text: "There are two conditions for worship to be accepted:",
           },
           {
-            type: "pair",
-            items: [
-              {
-                tone: "a",
-                title: "The first: sincerity",
-                body: "Sincerely devoting worship to Allah ﷻ Alone.",
-              },
-              {
-                tone: "affirmation",
-                title: "The second: following the Prophet ﷺ",
-                body: "Doing the deed in accordance with his Sunnah.",
-              },
+            type: "ribbon",
+            tone: "crimson",
+            paras: ["The first: sincerely devoting worship to Allah ﷻ Alone."],
+          },
+          {
+            type: "ribbon",
+            tone: "sky",
+            paras: ["The second: following the Prophet ﷺ."],
+          },
+          {
+            type: "prose",
+            paras: [
+              "The evidence for that is the verse in which Allah ﷻ says: {So whoever would hope for the meeting with his Lord - let him do righteous work and not associate in the worship of his Lord anyone} [al-Kahf 18:110].",
+              "Sincere devotion means doing an action for the sake of Allah Alone, and the righteous deed is that which is done in accordance with the teachings of the Prophet ﷺ.",
+              "Al-Fudayl ibn Iyad رحمه الله said, concerning the verse {that He might test you as to which of you is best in deed} [Hud 11:7]: “[That is,] the most sincere and the most correct. They said: O Abu Ali, what is the most sincere and the most correct? He said: If the deed is sincere but not correct, it will not be accepted, and if it is correct but not sincere, it will not be accepted, unless it is both sincere and correct. That which is sincere is that which is for Allah Alone, and that which is correct is that which is in accordance with the Sunnah of the Messenger of Allah ﷺ.”",
             ],
-          },
-          {
-            type: "intro",
-            text: "The evidence for that is the verse in which Allah ﷻ says:",
-          },
-          {
-            type: "ayah",
-            text: "So whoever would hope for the meeting with his Lord — let him do righteous work and not associate in the worship of his Lord anyone.",
-            ref: "al-Kahf 18:110",
-          },
-          {
-            type: "intro",
-            text: "Sincere devotion means doing an action for the sake of Allah Alone, and the righteous deed is that which is done in accordance with the teachings of the Prophet ﷺ.",
-          },
-          {
-            type: "note",
-            tone: "info",
-            title: "Al-Fudayl ibn Iyad رحمه الله on Hud 11:7",
-            body: "Concerning the verse {that He might test you as to which of you is best in deed}: [That is,] the most sincere and the most correct. They said: O Abu Ali, what is the most sincere and the most correct? He said: If the deed is sincere but not correct, it will not be accepted, and if it is correct but not sincere, it will not be accepted, unless it is both sincere and correct. That which is sincere is that which is for Allah Alone, and that which is correct is that which is in accordance with the Sunnah of the Messenger of Allah ﷺ.",
           },
           {
             type: "activities",

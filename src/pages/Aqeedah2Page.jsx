@@ -269,6 +269,84 @@ function AqeedahSection({ section, onOpenLesson }) {
     );
   }
 
+  if (section.type === "bubbles") {
+    return (
+      <div className="aq2-bubbles">
+        {section.items.map((item) => (
+          <p key={item.text} className={`aq2-bubble aq2-bubble--${item.tone}`}>
+            <RichLine text={item.text} />
+          </p>
+        ))}
+      </div>
+    );
+  }
+
+  if (section.type === "ribbon") {
+    return (
+      <aside className={`aq2-ribbon aq2-ribbon--${section.tone ?? "green"}`}>
+        {section.label && <strong className="aq2-ribbon-label">{section.label}</strong>}
+        <div>
+          {section.paras.map((para) => (
+            <p key={para}>
+              <RichLine text={para} />
+            </p>
+          ))}
+        </div>
+      </aside>
+    );
+  }
+
+  if (section.type === "pills") {
+    return (
+      <ol className="aq2-pills">
+        {section.items.map((item) => (
+          <li key={item.n} className={`aq2-pill aq2-pill--${item.tone} aq2-pill--${item.side}`}>
+            <span className="aq2-pill-n">{item.n}</span>
+            <div>
+              {item.paras.map((para) => (
+                <p key={para}>
+                  <RichLine text={para} />
+                </p>
+              ))}
+            </div>
+          </li>
+        ))}
+      </ol>
+    );
+  }
+
+  if (section.type === "ask") {
+    return (
+      <aside className="aq2-ask">
+        {section.paras.map((para) => (
+          <p key={para}>
+            <RichLine text={para} />
+          </p>
+        ))}
+      </aside>
+    );
+  }
+
+  if (section.type === "worshipWeb") {
+    return (
+      <section className="aq2-web">
+        <p className="aq2-web-core">{section.core}</p>
+        <div className="aq2-web-cols">
+          {section.groups.map((group) => (
+            <div key={group.title} className={`aq2-web-col aq2-web-col--${group.tone}`}>
+              <h3>{group.title}</h3>
+              <ul>
+                {group.items.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+    );
+  }
+
   if (section.type === "heading") {
     return (
       <header className="aq-heading">
@@ -456,7 +534,7 @@ function AqeedahSection({ section, onOpenLesson }) {
 
   if (section.type === "conditionMap") {
     return (
-      <section className="aq-cmap">
+      <section className="aq-cmap aq2-cmap">
         {section.title && <h3>{section.title}</h3>}
         <ul className="aq-cmap-grid">
           {section.items.map((item, index) => (
