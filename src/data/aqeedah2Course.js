@@ -25,6 +25,17 @@
  *   qa           { type, question, answer }
  *   trueFalse    { type, n?, prompt, items: [{ letter, text }] }
  *   comingSoon   { type, title?, body? }
+ *   creedMap     { type, title, foot?, stacks, branches }
+ *   chapterPlate { type, n, title, subtitle? }
+ *   studyIndex   { type, label, items: [{ tone, title, detail? }] }
+ *   lessonSheet  { type, badge?, badgeNote?, blocks }
+ *   mark         { type, text }
+ *   prose        { type, tone?, paras }
+ *   bases        { type, title, items: [{ n, tone, text }] }
+ *   bands        { type, items: [{ n, tone, side, text }] }
+ *   notch        { type, paras }
+ *   reasons      { type, title?, lead?, items: [{ n, tone, paras }] }
+ *   scroll       { type, paras }
  */
 
 export const AQEEDAH2_META = {
@@ -61,44 +72,141 @@ export const AQEEDAH2_UNITS = [
     titleAr: "توحيد الألوهية",
     lessons: [
       {
+        id: "contents",
+        title: "Contents",
+        icon: "✦",
+        sections: [
+          {
+            type: "creedMap",
+            title: "Contents",
+            foot: "Islamic Creed",
+            stacks: [
+              {
+                id: "worship",
+                align: "end",
+                items: [
+                  {
+                    tone: "sky",
+                    lessonId: "meaning",
+                    text: "Tawhid al-uluhiyah (oneness of divinity, or worshipping Allah Alone): the evidence for it and its importance",
+                  },
+                  {
+                    tone: "crimson",
+                    lessonId: "kalimah-meaning",
+                    text: "The meaning and conditions of Laa ilaaha illa Allah (there is no god worthy of worship except Allah)",
+                  },
+                  {
+                    tone: "gold",
+                    lessonId: "worship-pillars",
+                    text: "Worship, with its essential parts and conditions",
+                  },
+                  {
+                    tone: "navy",
+                    lessonId: "asma-overview",
+                    text: "Tawhid al-asma wa’s-sifat (the oneness of the divine names and attributes): the evidence for it and its importance",
+                  },
+                ],
+              },
+              {
+                id: "names",
+                align: "start",
+                items: [
+                  {
+                    tone: "sky",
+                    lessonId: "asma-categories",
+                    text: "Discussion of the distortion of the divine names and attributes, denial thereof, asking how they are, and likening them to human attributes",
+                  },
+                  {
+                    tone: "orange",
+                    lessonId: "asma-transgression",
+                    text: "Profaning of the names of Allah ﷻ",
+                  },
+                  {
+                    tone: "gold",
+                    lessonId: "asma-overview",
+                    text: "What is meant by learning all the names of Allah ﷻ",
+                  },
+                  {
+                    tone: "navy",
+                    lessonId: "asma-principles",
+                    text: "Guidelines concerning the names and attributes of Allah ﷻ",
+                  },
+                ],
+              },
+            ],
+            branches: [
+              {
+                tone: "gold",
+                dir: "out",
+                lessonId: "asma-categories",
+                text: "Categories of divine attributes",
+              },
+              {
+                tone: "teal",
+                dir: "in",
+                lessonId: "asma-principles",
+                text: "Guideline on how to discuss the nature of the proven attributes of Allah ﷻ",
+              },
+              {
+                tone: "green",
+                dir: "in",
+                impact: true,
+                lessonId: "asma-fruits",
+                text: "Impact of believing in Tawhid al-asma wa’s-sifat (the oneness of the divine names and attributes)",
+              },
+            ],
+          },
+        ],
+      },
+      {
         id: "unit-map",
         title: "In this unit we will study",
         icon: "1",
         sections: [
           {
-            type: "intro",
-            text: "Tawhid al-uluhiyah is oneness of divinity — worshipping Allah Alone. This unit walks through its meaning, evidences, importance, the word of Tawhid, and a common mistake about Tawhid ar-rububiyah.",
+            type: "chapterPlate",
+            n: "1",
+            title: "Tawhid al-uluhiyah",
+            subtitle: "(oneness of divinity, or worshipping Allah Alone)",
           },
           {
-            type: "roadmap",
+            type: "studyIndex",
+            label: "In this unit we will study",
             items: [
               {
+                tone: "navy",
                 title: "Tawhid al-uluhiyah",
-                subtitle: "Oneness of divinity, or worshipping Allah Alone",
+                detail: "(oneness of divinity, or worshipping Allah Alone)",
               },
               {
+                tone: "green",
                 title: "The meaning of Tawhid al-uluhiyah",
-                subtitle: "Oneness of divinity, or worshipping Allah Alone",
+                detail: "(oneness of divinity, or worshipping Allah Alone)",
               },
               {
+                tone: "blue",
                 title: "The evidences for Tawhid al-uluhiyah",
-                subtitle: "Oneness of divinity, or worshipping Allah Alone",
+                detail: "(oneness of divinity, or worshipping Allah Alone)",
               },
               {
+                tone: "brown",
                 title: "The importance of Tawhid al-uluhiyah",
-                subtitle: "Oneness of divinity, or worshipping Allah Alone",
+                detail: "(oneness of divinity, or worshipping Allah Alone)",
               },
               {
+                tone: "gold",
                 title: "The meaning of the word of Tawhid",
-                subtitle: "“Laa ilaaha illa Allah”",
+                detail: "“Laa ilaaha illa Allah”",
               },
               {
+                tone: "purple",
                 title: "The conditions of the word of Tawhid",
-                subtitle: "“Laa ilaaha illa Allah”",
+                detail: "“Laa ilaaha illa Allah”",
               },
               {
+                tone: "crimson",
                 title: "A common mistake about Tawhid ar-rububiyah",
-                subtitle: "Rububiyah is not the ultimate aim of the messengers",
+                detail: "Rububiyah is not the ultimate aim of the messengers",
               },
             ],
           },
@@ -110,105 +218,69 @@ export const AQEEDAH2_UNITS = [
         icon: "2",
         sections: [
           {
-            type: "heading",
-            kicker: "Tawhid al-uluhiyah",
-            title: "The meaning of Tawhid al-uluhiyah (oneness of divinity, or worshipping Allah Alone)",
-          },
-          {
-            type: "split",
-            items: [
+            type: "lessonSheet",
+            badge: "Tawhid al-uluhiyah",
+            badgeNote: "(oneness of divinity, or worshipping Allah Alone)",
+            blocks: [
               {
-                label: "In linguistic terms",
-                body: "Uluhiyah comes from the root aliha, meaning worship. From that stems the [variant] recitation of Ibn Abbas رضي الله عنهما of the verse {and abandon you and your gods [wa yadharaka wa ilaahataka]} [al-A‘raf 7:127]. Ibn Abbas recited the word aalihataka (“your gods”) as ilaahataka, meaning “your worship”.",
+                kind: "mark",
+                text: "The meaning of Tawhid al-uluhiyah (oneness of divinity, or worshipping Allah Alone)",
               },
               {
-                label: "From the same root",
-                body: "From the same root comes the divine name Allah, and its root ilaah, which refers to one who is worshipped, as well as the word uluhiyah, which refers to worship.",
-              },
-            ],
-          },
-          {
-            type: "definition",
-            label: "In Islamic terminology",
-            body: "Uluhiyah means directing to Allah Alone all the acts of worship that His slaves perform. In other words: directing and devoting worship only to Allah ﷻ.",
-          },
-          {
-            type: "heading",
-            title: "Acts of worship that belong to Allah Alone",
-          },
-          {
-            type: "cards",
-            items: [
-              { title: "Supplication", body: "Du‘a — calling upon Allah." },
-              { title: "Vows", body: "Nadhr — making a vow to Allah." },
-              { title: "Sacrifices", body: "Offering sacrifice for Allah Alone." },
-              { title: "Hope", body: "Hoping in Allah, not in creation." },
-              { title: "Love", body: "Loving Allah with the love of worship." },
-              { title: "Fear", body: "Fearing Allah as an act of worship." },
-              { title: "Trust & reliance", body: "Tawakkul — relying on Allah." },
-              { title: "Seeking refuge", body: "Turning to Allah for protection." },
-              { title: "Seeking help", body: "In desperate need and in daily life." },
-            ],
-          },
-          {
-            type: "note",
-            tone: "warning",
-            title: "Worship is not directed to creation",
-            body: "The individual should not direct his worship to anyone other than Allah ﷻ — whether an angel, a prophet, a wali (“saint”), a shaykh, an idol, a statue, or any creature created by Allah ﷻ.",
-          },
-          {
-            type: "heading",
-            title: "Other names for this type of Tawhid",
-          },
-          {
-            type: "cards",
-            items: [
-              {
-                title: "Tawhid al-amal",
-                body: "Oneness of action — devoting one’s actions solely to Allah.",
+                lead: "In linguistic terms, ",
+                text: "uluhiyah comes from the root aliha, meaning worship. From that stems the [variant] recitation of Ibn Abbas رضي الله عنهما of the verse {and abandon you and your gods [wa yadharaka wa ilaahataka]} [al-A‘raf 7:127]. Ibn Abbas رضي الله عنهما recited the word aalihataka (translated here as “your gods”) as ilaahataka, meaning “your worship”.",
               },
               {
-                title: "Tawhid al-qasd",
-                body: "Oneness of aims and goals.",
+                text: "From the same root comes the divine name Allah, and its root ilaah, which refers to one who is worshipped, as well as the word uluhiyah, which refers to worship.",
               },
               {
-                title: "Tawhid al-iradah wa’t-talab",
-                body: "Oneness of will and purpose.",
+                lead: "In Islamic terminology, ",
+                text: "uluhiyah means directing to Allah Alone all the acts of worship that His slaves perform.",
+              },
+              {
+                text: "In other words: it means directing and devoting worship only to Allah ﷻ, such as supplication (dua), vows (nadhr), sacrifices, hope, love, fear, trust, reliance, seeking refuge, and seeking help both at times of desperate need and in daily life.",
+              },
+              {
+                text: "Thus Allah Alone is the One to Whom all types of worship should be directed, so the individual should not direct his worship to anyone other than Allah ﷻ, whether it be an angel, a prophet, a wali (“saint”), a shaykh, an idol, a statue or any creature created by Allah ﷻ.",
+              },
+              {
+                parts: [
+                  "Tawhid al-uluhiyah is also called ",
+                  { em: "Tawhid al-amal" },
+                  " (oneness of action, or devoting one’s actions solely to Allah), ",
+                  { em: "Tawhid al-qasd" },
+                  " (oneness of aims and goals), and ",
+                  { em: "Tawhid al-iradah wa’t-talab" },
+                  " (oneness of will and purpose), because it is based on having a sincere aim in all that one does, which is to seek the pleasure of Allah ﷻ Alone, with no partner or associate.",
+                ],
+              },
+              {
+                kind: "mark",
+                text: "Therefore, what is meant by Tawhid al-uluhiyah is:",
+              },
+              {
+                text: "To direct to Allah ﷻ Alone all types of worship, both inward acts of worship such as supplication, seeking (help), fear, love, hope, trust, vows, obedience and so on, and seeking Him and worshipping Him Alone when doing visible acts of worship, such as prayer, giving zakat, fasting, Hajj, upholding ties of kinship, enjoining what is right and forbidding what is wrong, and so on.",
               },
             ],
           },
           {
-            type: "note",
-            tone: "benefit",
-            title: "The sincere aim",
-            body: "It is based on having a sincere aim in all that one does: to seek the pleasure of Allah ﷻ Alone, with no partner or associate.",
-          },
-          {
-            type: "definition",
-            label: "Therefore, what is meant by Tawhid al-uluhiyah is",
-            body: "To direct to Allah ﷻ Alone all types of worship — both inward acts of worship such as supplication, seeking help, fear, love, hope, trust, vows, obedience and so on, and seeking Him and worshipping Him Alone when doing visible acts of worship, such as prayer, giving zakat, fasting, Hajj, upholding ties of kinship, enjoining what is right and forbidding what is wrong, and so on.",
-          },
-          {
-            type: "heading",
-            title: "Therefore, Tawhid al-uluhiyah is based on",
-          },
-          {
-            type: "pillars",
+            type: "bases",
+            title: "Therefore, Tawhid al-uluhiyah is based on:",
             items: [
               {
                 n: 1,
-                title: "Sincerity (ikhlaas)",
-                body: "Directing one’s intention, aim and goal solely to Allah. This is called ikhlaas or sincerity.",
+                tone: "orange",
+                text: "Directing one’s intention, aim and goal solely to Allah (this is called ikhlas or sincerity).",
               },
               {
                 n: 2,
-                title: "Calling upon Allah Alone",
-                body: "Calling upon Allah Alone and asking of Him Alone.",
+                tone: "crimson",
+                text: "Calling upon Allah Alone and asking of Him Alone.",
               },
               {
                 n: 3,
-                title: "Loving Allah Alone",
-                body: "Loving Allah Alone and taking Him Alone as an ally and close friend.",
+                tone: "teal",
+                text: "Loving Allah Alone and taking Him Alone as an ally and close friend.",
               },
             ],
           },
@@ -220,95 +292,87 @@ export const AQEEDAH2_UNITS = [
         icon: "3",
         sections: [
           {
-            type: "heading",
-            title: "Evidence for Tawhid al-uluhiyah (worshipping Allah Alone)",
+            type: "mark",
+            text: "Evidence for Tawhid al-uluhiyah (worshipping Allah Alone)",
           },
           {
-            type: "intro",
-            text: "There is a great deal of evidence for Tawhid al-uluhiyah (worshipping Allah Alone), including the following:",
+            type: "prose",
+            tone: "red",
+            paras: [
+              "There is a great deal of evidence for Tawhid al-uluhiyah (worshipping Allah Alone), including the following:",
+            ],
           },
           {
-            type: "evidence",
+            type: "bands",
             items: [
               {
                 n: 1,
-                lead: "The verse in which Allah ﷻ says:",
-                text: "And We sent not before you any messenger except that We revealed to him that, “There is no god worthy of worship except Me, so worship Me.”",
-                ref: "al-Anbiya 21:25",
+                tone: "teal",
+                side: "start",
+                text: "The verse in which Allah ﷻ says: {And We sent not before you any messenger except that We revealed to him that, “There is no god worthy of worship except Me, so worship Me”} [al-Anbiya 21:25].",
               },
               {
                 n: 2,
-                lead: "The verse in which Allah ﷻ says:",
-                text: "And We certainly sent into every nation a messenger, [saying], “Worship Allah and avoid Taghut.”",
-                ref: "an-Nahl 16:36",
+                tone: "gold",
+                side: "start",
+                text: "The verse in which Allah ﷻ says: {And We certainly sent into every nation a messenger, [saying], “Worship Allah and avoid Taghut”} [an-Nahl 16:36].",
               },
               {
                 n: 3,
-                lead: "The verse in which Allah ﷻ says:",
-                text: "And We had certainly sent Noah to his people, and he said, “O my people, worship Allah; you have no god other than Him; then will you not fear Him?”",
-                ref: "al-Mu’minun 23:23",
+                tone: "coral",
+                side: "end",
+                text: "The verse in which Allah ﷻ says: {And We had certainly sent Noah to his people, and he said, “O my people, worship Allah; you have no god other than Him; then will you not fear Him?”} [al-Mu’minun 23:23].",
               },
               {
                 n: 4,
-                lead: "The verse in which Allah ﷻ says concerning Hud عليه السلام:",
-                text: "And We sent among them a messenger from themselves, [saying], “Worship Allah; you have no god other than Him; then will you not fear Him?”",
-                ref: "al-Mu’minun 23:32",
+                tone: "teal",
+                side: "end",
+                text: "The verse in which Allah ﷻ says concerning Hud ﷺ: {And We sent among them a messenger from themselves, [saying], “Worship Allah; you have no god other than Him; then will you not fear Him?”} [al-Mu’minun 23:32].",
               },
               {
                 n: 5,
-                lead: "The verse in which Allah ﷻ says:",
-                text: "Allah witnesses that there is no god worthy of worship except Him, and [so do] the angels and those of knowledge — [that He is] maintaining [creation] in justice. There is no god worthy of worship except Him, the Exalted in Might, the Wise.",
-                ref: "Aal ‘Imran 3:18",
+                tone: "yellow",
+                side: "end",
+                text: "The verse in which Allah ﷻ says: {Allah witnesses that there is no god worthy of worship except Him, and [so do] the angels and those of knowledge - [that He is] maintaining [creation] in justice. There is no god worthy of worship except Him, the Exalted in Might, the Wise} [Aal Imran 3:18].",
               },
               {
                 n: 6,
-                lead: "The verse in which Allah ﷻ says:",
-                text: "And, [O mankind], do not make [as equal] with Allah another god, lest you be thrown into Hell, blamed and banished.",
-                ref: "al-Isra 17:39",
+                tone: "ice",
+                side: "end",
+                text: "The verse in which Allah ﷻ says: {And, [O mankind], do not make [as equal] with Allah another god, lest you be thrown into Hell, blamed and banished} [al-Isra 17:39].",
               },
               {
                 n: 7,
-                lead: "The verse in which Allah ﷻ says:",
-                text: "And do not invoke with Allah another god. There is no god worthy of worship except Him. Everything will be destroyed except His Face. His is the judgement, and to Him you will be returned.",
-                ref: "al-Qasas 28:88",
+                tone: "magenta",
+                side: "end",
+                text: "The verse in which Allah ﷻ says: {And do not invoke with Allah another god. There is no god worthy of worship except Him. Everything will be destroyed except His Face. His is the judgement, and to Him you will be returned} [al-Qasas 28:88].",
               },
               {
                 n: 8,
-                lead: "The verse in which Allah ﷻ says:",
-                text: "And they were not commanded except to worship one God; there is no god worthy of worship except Him. Exalted is He above whatever they associate with Him.",
-                ref: "at-Tawbah 9:31",
+                tone: "gold",
+                side: "end",
+                text: "The verse in which Allah ﷻ says: {And they were not commanded except to worship one God; there is no god worthy of worship except Him. Exalted is He above whatever they associate with Him} [at-Tawbah 9:31].",
               },
               {
                 n: 9,
-                lead: "The verses in which Allah ﷻ says:",
-                text: "Say, “Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds. No partner has He. And this I have been commanded, and I am the first [among you] of the Muslims.”",
-                ref: "al-An‘am 6:162–163",
+                tone: "rose",
+                side: "start",
+                text: "The verses in which Allah ﷻ says: {Say, “Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds. No partner has He. And this I have been commanded, and I am the first [among you] of the Muslims”} [al-An‘am 6:162-163].",
               },
             ],
           },
           {
-            type: "note",
-            tone: "info",
-            title: "This is the purpose of revelation",
-            body: "The texts which speak of that are very numerous; in fact, most of the texts of the Quran affirm this important principle. This is the true purpose for which the Quran and all the Books were revealed, and for which Prophet Muhammad ﷺ and all the prophets of Allah ﷻ were sent.",
+            type: "prose",
+            paras: [
+              "The texts which speak of that are very numerous; in fact, most of the texts of the Quran affirm this important principle. This is the true purpose for which the Quran and all the Books were revealed, and for which Prophet Muhammad ﷺ and all the prophets of Allah ﷻ were sent.",
+            ],
           },
           {
-            type: "heading",
-            title: "The type of Tawhid the disbelievers failed to achieve",
-          },
-          {
-            type: "intro",
-            text: "This is the type of Tawhid that the disbelievers failed to achieve, as they associated others with Allah and refused to believe in this type. Allah ﷻ says, speaking of their objection to Tawhid al-uluhiyah and the command to worship Him Alone:",
-          },
-          {
-            type: "ayah",
-            text: "[The disbelievers said:] “Has he made the gods [only] one God? Indeed, this is a curious thing.”",
-            ref: "Saad 38:5",
-          },
-          {
-            type: "ayah",
-            text: "Indeed they, when it was said to them, “There is no god worthy of worship but Allah” were arrogant, And were saying, “Are we to leave our gods for a mad poet?”",
-            ref: "as-Saffat 37:35–36",
+            type: "notch",
+            paras: [
+              "This is the type of Tawhid that the disbelievers failed to achieve, as they associated others with Allah and refused to believe in this type. Allah ﷻ says, speaking of their objection to Tawhid al-uluhiyah and the command to worship Him Alone: {[The disbelievers said:] “Has he made the gods [only] one God? Indeed, this is a curious thing”} [Saad 38:5].",
+              "{Indeed they, when it was said to them, “There is no god worthy of worship but Allah” were arrogant, And were saying, “Are we to leave our gods for a mad poet?”} [as-Saffat 37:35-36].",
+            ],
           },
         ],
       },
@@ -318,142 +382,86 @@ export const AQEEDAH2_UNITS = [
         icon: "4",
         sections: [
           {
-            type: "heading",
-            title: "The importance of Tawhid al-uluhiyah or worshipping Allah Alone",
-          },
-          {
-            type: "intro",
-            text: "The importance of worshipping Allah Alone is clear for the following reasons:",
-          },
-          {
-            type: "evidence",
+            type: "reasons",
+            title: "The importance of Tawhid al-uluhiyah or worshipping Allah Alone:",
+            lead: "The importance of worshipping Allah Alone is clear for the following reasons:",
             items: [
               {
                 n: 1,
-                body: "It is the purpose for which the jinn and humans were created, as Allah ﷻ says:",
-                blocks: [
-                  {
-                    kind: "ayah",
-                    text: "And I did not create the jinn and mankind except to worship Me.",
-                    ref: "adh-Dhariyat 51:56",
-                  },
+                tone: "gold",
+                paras: [
+                  "It is the purpose for which the jinn and humans were created, as Allah ﷻ says: {And I did not create the jinn and mankind except to worship Me} [adh-Dhariyat 51:56].",
                 ],
               },
               {
                 n: 2,
-                body: "It is the purpose for which the messengers were sent, as Allah ﷻ says:",
-                blocks: [
-                  {
-                    kind: "ayah",
-                    text: "And We sent not before you any messenger except that We revealed to him that, “There is no god worthy of worship except Me, so worship Me.”",
-                    ref: "al-Anbiya 21:25",
-                  },
-                  {
-                    kind: "ayah",
-                    text: "And We certainly sent into every nation a messenger, [saying], “Worship Allah and avoid Taghut.”",
-                    ref: "an-Nahl 16:36",
-                  },
+                tone: "orange",
+                paras: [
+                  "It is the purpose for which the messengers were sent, as Allah ﷻ says: {And We sent not before you any messenger except that We revealed to him that, “There is no god worthy of worship except Me, so worship Me”} [al-Anbiya 21:25] {And We certainly sent into every nation a messenger, [saying], “Worship Allah and avoid Taghut”} [an-Nahl 16:36].",
                 ],
               },
               {
                 n: 3,
-                body: "It is the purpose for which the Books were revealed. Allah ﷻ says:",
-                blocks: [
-                  {
-                    kind: "ayah",
-                    text: "Alif, Lam, Ra. [This is] a Book whose verses are perfected and then presented in detail from [one who is] Wise and Acquainted [Through a messenger, saying], “Do not worship except Allah. Indeed, I am to you from Him a warner and a bringer of good tidings.”",
-                    ref: "Hud 11:1–2",
-                  },
+                tone: "crimson",
+                paras: [
+                  "It is the purpose for which the Books were revealed. Allah ﷻ says: {Alif, Lam, Ra. [This is] a Book whose verses are perfected and then presented in detail from [one who is] Wise and Acquainted [Through a messenger, saying], “Do not worship except Allah. Indeed, I am to you from Him a warner and a bringer of good tidings”} [Hud 11:1-2].",
                 ],
               },
               {
                 n: 4,
-                body: "No one can enter the religion of Islam except by affirming it, as the Messenger of Allah ﷺ said:",
-                blocks: [
-                  {
-                    kind: "hadith",
-                    text: "I have been commanded to fight the people until they say Laa ilaaha illa Allah. Whoever says Laa ilaaha illa Allah has protected himself and his wealth from me, except in cases dictated by Islamic law, and his reckoning will be with Allah.",
-                    ref: "al-Bukhari and Muslim",
-                  },
-                  {
-                    kind: "hadith",
-                    text: "Maymun ibn Siyah asked Anas ibn Malik رضي الله عنه: O Abu Hamza, what makes a person’s blood and wealth sacred? He said: Whoever bears witness that there is no god worthy of worship except Allah, faces our qiblah in prayer, prays as we pray, and eats the meat slaughtered by us is a Muslim, with the same rights and duties as any other Muslim.",
-                    ref: "al-Bukhari",
-                  },
+                tone: "teal",
+                paras: [
+                  "No one can enter the religion of Islam except by affirming it, as the Messenger of Allah ﷺ said: «I have been commanded to fight the people until they say Laa ilaaha illa Allah. Whoever says Laa ilaaha illa Allah has protected himself and his wealth from me, except in cases dictated by Islamic law, and his reckoning will be with Allah.» Narrated by al-Bukhari and Muslim.",
+                  "Maymun ibn Siyah asked Anas ibn Malik رضي الله عنه: O Abu Hamza, what makes a person’s blood and wealth sacred? He said: Whoever bears witness that there is no god worthy of worship except Allah, faces our qiblah in prayer, prays as we pray, and eats the meat slaughtered by us is a Muslim, with the same rights and duties as any other Muslim. Narrated by al-Bukhari.",
                 ],
               },
               {
                 n: 5,
-                body: "It is the foremost message to be conveyed when calling people to Allah. Allah ﷻ says, telling us how His Prophet Yusuf عليه السلام began calling people:",
-                blocks: [
-                  {
-                    kind: "ayah",
-                    text: "O [my] two companions of prison, are separate lords better or Allah, the One, the Prevailing. You worship not besides Him except [mere] names you have named them, you and your fathers, for which Allah has sent down no authority. Legislation is not but for Allah. He has commanded that you worship not except Him. That is the correct religion, but most of the people do not know.",
-                    ref: "Yusuf 12:39–40",
-                  },
-                  {
-                    kind: "hadith",
-                    text: "The Messenger of Allah ﷺ said to Muadh ibn Jabal رضي الله عنه: You are going to some of the People of the Book, so let the first thing you call them to be the affirmation of Allah’s oneness (Tawhid).",
-                    ref: "Agreed upon",
-                  },
+                tone: "green",
+                paras: [
+                  "It is the foremost message to be conveyed when calling people to Allah.",
+                  "Allah ﷻ says, telling us how His Prophet Yusuf ﷺ began calling people: {O [my] two companions of prison, are separate lords better or Allah, the One, the Prevailing. You worship not besides Him except [mere] names you have named them, you and your fathers, for which Allah has sent down no authority. Legislation is not but for Allah. He has commanded that you worship not except Him. That is the correct religion, but most of the people do not know} [Yusuf 12:39-40].",
+                  "The Messenger of Allah ﷺ said to Muadh ibn Jabal رضي الله عنه: «You are going to some of the People of the Book, so let the first thing you call them to be the affirmation of Allah’s oneness (Tawhid).» Agreed upon.",
                 ],
               },
               {
                 n: 6,
-                body: "It is the first duty that the accountable person must learn, as Allah ﷻ says:",
-                blocks: [
-                  {
-                    kind: "ayah",
-                    text: "So know, [O Muhammad], that there is no god worthy of worship except Allah and ask forgiveness for your sin.",
-                    ref: "Muhammad 47:19",
-                  },
+                tone: "teal",
+                paras: [
+                  "It is the first duty that the accountable person must learn, as Allah ﷻ says: {So know, [O Muhammad], that there is no god worthy of worship except Allah and ask forgiveness for your sin} [Muhammad 47:19].",
                 ],
               },
               {
                 n: 7,
-                body: "It is what Allah ﷻ enjoined upon His messengers عليهم السلام. Allah ﷻ says:",
-                blocks: [
-                  {
-                    kind: "ayah",
-                    text: "He has ordained for you of religion what He enjoined upon Noah and that which We have revealed to you, [O Muhammad], and what We enjoined upon Abraham and Moses and Jesus — to establish the religion and not be divided therein. Difficult for those who associate others with Allah is that to which you invite them. Allah chooses for Himself whom He wills and guides to Himself whoever turns back [to Him].",
-                    ref: "ash-Shura 42:13",
-                  },
+                tone: "orange",
+                paras: [
+                  "It is what Allah ﷻ enjoined upon His messengers ﷺ. Allah ﷻ says: {He has ordained for you of religion what He enjoined upon Noah and that which We have revealed to you, [O Muhammad], and what We enjoined upon Abraham and Moses and Jesus - to establish the religion and not be divided therein. Difficult for those who associate others with Allah is that to which you invite them. Allah chooses for Himself whom He wills and guides to Himself whoever turns back [to Him]} [ash-Shura 42:13].",
                 ],
               },
               {
                 n: 8,
-                body: "A person’s salvation in the Hereafter — meaning his admittance to Paradise and being forbidden to the Fire — can only be attained by means of this, as the Messenger of Allah ﷺ said:",
-                blocks: [
-                  {
-                    kind: "hadith",
-                    text: "Whoever bears witness that there is no god worthy of worship except Allah Alone, with no partner or associate, and that Muhammad is His slave and His Messenger, and that Isa is the slave of Allah and His messenger, and His word that He bestowed upon Maryam, and a soul created by Him, and that Paradise is true and Hell is true, Allah will admit him to Paradise on the basis of his deeds.",
-                    ref: "al-Bukhari and Muslim",
-                  },
-                  {
-                    kind: "hadith",
-                    text: "Allah has prohibited to the Fire whoever says Laa ilaaha illa Allah, seeking thereby the pleasure of Allah.",
-                    ref: "al-Bukhari and Muslim",
-                  },
+                tone: "green",
+                paras: [
+                  "A person’s salvation in the Hereafter, meaning his admittance to Paradise and being forbidden to the Fire, can only be attained by means of this, as the Messenger of Allah ﷺ said: «Whoever bears witness that there is no god worthy of worship except Allah Alone, with no partner or associate, and that Muhammad is His slave and His Messenger, and that Isa is the slave of Allah and His messenger, and His word that He bestowed upon Maryam, and a soul created by Him, and that Paradise is true and Hell is true, Allah will admit him to Paradise on the basis of his deeds.» Narrated by al-Bukhari and Muslim.",
+                  "And the Messenger of Allah ﷺ said: «Allah has prohibited to the Fire whoever says Laa ilaaha illa Allah, seeking thereby the pleasure of Allah.» Narrated by al-Bukhari and Muslim.",
                 ],
               },
               {
                 n: 9,
-                body: "The Prophet’s intercession in the Hereafter can only be attained by means of worshipping Allah Alone (Tawhid al-uluhiyah), as the Messenger of Allah ﷺ said:",
-                blocks: [
-                  {
-                    kind: "hadith",
-                    text: "The most blessed of the people who will attain my intercession on the Day of Resurrection will be those who say Laa ilaaha illa Allah sincerely from the heart.",
-                    ref: "al-Bukhari",
-                  },
+                tone: "crimson",
+                paras: [
+                  "The Prophet’s intercession in the Hereafter can only be attained by means of worshipping Allah Alone (Tawhid al-uluhiyah), as the Messenger of Allah ﷺ said: «The most blessed of the people who will attain my intercession on the Day of Resurrection will be those who say Laa ilaaha illa Allah sincerely from the heart.» Narrated by al-Bukhari.",
                 ],
               },
             ],
           },
           {
-            type: "note",
-            tone: "highlight",
-            title: "Worshipping Allah Alone (Tawhid al-uluhiyah) is the first and last call of the messengers.",
-            body: "It is the reason why there were disputes between the prophets and their nations, and between the followers of the prophets — those who affirmed the oneness of Allah — and the polytheists and those who followed innovations and myths. It was in this cause that swords were unsheathed for the sake of Allah in jihad. It is the be-all and end-all of religion; in fact it is the essence of the religion of Islam.",
+            type: "scroll",
+            paras: [
+              "Worshipping Allah Alone (Tawhid al-uluhiyah) is the first and last call of the messengers.",
+              "It is the reason why there were disputes between the prophets and their nations, and between the followers of the prophets, those who affirmed the oneness of Allah, and the polytheists and those who followed innovations and myths.",
+              "It was in this cause that swords were unsheathed for the sake of Allah in jihad. It is the be-all and end-all of religion; in fact it is the essence of the religion of Islam.",
+            ],
           },
           {
             type: "activities",

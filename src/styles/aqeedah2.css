@@ -1,0 +1,825 @@
+/* Aqeedah 2 — creed folio.
+   Chapter plate, tabbed unit index, lesson sheet, prism, evidence bands,
+   crescent reasons, and the torn closing scroll. Scoped to this course. */
+
+.aq2 {
+  --aq2-teal: #1497b0;
+  --aq2-sheet: #e7f3f7;
+  --aq2-ink: #1c1917;
+  --aq2-red: #d01232;
+  position: relative;
+}
+
+.aq2 .course-lesson-header {
+  padding-bottom: 0.7rem;
+  margin-bottom: 1rem;
+  border-bottom: none;
+}
+
+.aq2 .course-lesson-header h2 {
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.aq2 .aq-heading h3 {
+  color: var(--aq2-teal);
+  font-size: 1.35rem;
+}
+
+.aq2 .aq-kicker {
+  color: var(--aq2-red);
+}
+
+.aq2 .aq-heading h3::before,
+.aq2-mark::before {
+  content: "";
+  display: inline-block;
+  width: 0;
+  height: 0;
+  margin-right: 0.45rem;
+  border-top: 0.42rem solid transparent;
+  border-bottom: 0.42rem solid transparent;
+  border-left: 0.68rem solid var(--aq2-teal);
+  vertical-align: 0.05rem;
+}
+
+.aq2-mark {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.15rem;
+  margin: 0.2rem 0 0.35rem;
+  color: var(--aq2-teal);
+  font-size: 1.38rem;
+  line-height: 1.35;
+}
+
+.aq2-mark::before {
+  margin-top: 0.4rem;
+  flex: none;
+}
+
+/* Contents chevrons */
+.aq2-map {
+  position: relative;
+  padding: 0.4rem 0 1rem;
+}
+
+.aq2-flag {
+  width: min(100%, 16rem);
+  margin: 0 auto 1.4rem;
+  padding: 1.15rem 1rem 1.25rem;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(160deg, #f6b042 0%, #f09a1a 55%, #e8890d 100%);
+  border: 1px solid #e8a020;
+  box-shadow: 10px 10px 0 rgba(232, 160, 32, 0.18);
+  clip-path: polygon(0 0, 100% 0, 100% 78%, 86% 100%, 0 100%);
+}
+
+.aq2-flag span {
+  font-size: 1.7rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.aq2-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.aq2-stack--end {
+  align-items: flex-end;
+  margin-left: 8%;
+}
+
+.aq2-stack--start {
+  align-items: flex-start;
+  margin-top: 0.85rem;
+  margin-right: 6%;
+}
+
+.aq2-chevron,
+.aq2-branch {
+  display: block;
+  width: min(100%, 36rem);
+  margin: 0;
+  padding: 0.8rem 2.3rem 0.85rem 1.2rem;
+  border: 0;
+  font: inherit;
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: left;
+  color: #fff;
+  cursor: pointer;
+  clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 50%, calc(100% - 22px) 100%, 0 100%, 16px 50%);
+}
+
+.aq2-chevron:hover,
+.aq2-branch:hover {
+  filter: brightness(1.06);
+}
+
+.aq2-chevron:focus-visible,
+.aq2-branch:focus-visible {
+  outline: 3px solid #1e293b;
+  outline-offset: 2px;
+}
+
+.aq2-chevron--sky,
+.aq2-band--teal { background: #2ec4e6; }
+.aq2-chevron--crimson,
+.aq2-band--rose { background: #d23b4a; }
+.aq2-chevron--gold,
+.aq2-branch--gold,
+.aq2-band--gold,
+.aq2-band--yellow { background: #f0c14b; color: #1c1917; }
+.aq2-chevron--navy { background: #2c3a4a; }
+.aq2-chevron--orange,
+.aq2-band--coral { background: #f09a2e; color: #1c1917; }
+.aq2-branch--teal { background: #3aa8b8; }
+.aq2-branch--green { background: #3d9a4a; }
+
+.aq2-link {
+  width: 42%;
+  height: 1.35rem;
+  margin: 0.35rem 6% 0.15rem auto;
+  border-top: 2px dotted #94a3b8;
+  position: relative;
+}
+
+.aq2-link::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -6px;
+  border: 6px solid transparent;
+  border-right-color: #64748b;
+}
+
+.aq2-branches {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 0.85rem 1.2rem;
+  align-items: center;
+  margin-top: 1.15rem;
+}
+
+.aq2-branch {
+  width: 100%;
+}
+
+.aq2-branch--in {
+  clip-path: polygon(18px 0, 100% 0, 100% 100%, 18px 100%, 0 50%);
+  padding: 0.85rem 1rem 0.9rem 1.7rem;
+}
+
+.aq2-branch--impact {
+  grid-column: 2;
+  justify-self: end;
+  max-width: 28rem;
+}
+
+.aq2-creed-mark {
+  margin: 1.4rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #444;
+}
+
+/* Chapter plate */
+.aq2-plate {
+  width: min(100%, 22.5rem);
+  margin: 0.4rem auto 1.6rem;
+  padding: 1.5rem 1.45rem 1.7rem;
+  border-radius: 22px;
+  background: #c7365a;
+  box-shadow: 0 18px 36px rgba(199, 54, 90, 0.16);
+}
+
+.aq2-plate,
+.aq2-plate :is(p, h3) {
+  color: #fff;
+}
+
+.aq2-plate-n {
+  margin: 0;
+  font-size: 4.4rem;
+  font-weight: 800;
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+}
+
+.aq2-plate h3 {
+  margin: 0.85rem 0 0.35rem;
+  font-size: 1.7rem;
+  line-height: 1.2;
+}
+
+.aq2-plate p:last-child {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+/* Unit index */
+.aq2-index-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0 0 1rem;
+  padding: 0.4rem 0.95rem 0.45rem 0.55rem;
+  border-radius: 999px;
+  background: #2f95d6;
+  color: #fff;
+  font-size: 1.08rem;
+  font-weight: 800;
+}
+
+.aq2-index-label::before {
+  content: "›";
+  display: grid;
+  place-items: center;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 50%;
+  background: #fff;
+  color: #2f95d6;
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.aq2-index ol {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.aq2-index ol::before {
+  content: "";
+  position: absolute;
+  left: 0.15rem;
+  top: 0.4rem;
+  bottom: 0.4rem;
+  border-left: 2px solid #d5dee6;
+}
+
+.aq2-index-item {
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  border: 1px solid #d5dee6;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.aq2-index-item::before {
+  content: "";
+  width: 1.15rem;
+  flex: none;
+}
+
+.aq2-index-item--green::before { background: #3d9a4a; }
+.aq2-index-item--blue::before { background: #3b6fd8; }
+.aq2-index-item--brown::before { background: #8a6a3b; }
+.aq2-index-item--gold::before { background: #f0c14b; }
+.aq2-index-item--purple::before { background: #6b4c9a; }
+.aq2-index-item--crimson::before { background: #c7365a; }
+
+.aq2-index-item div {
+  padding: 0.75rem 0.95rem 0.8rem;
+}
+
+.aq2-index-item strong,
+.aq2-index-item span {
+  display: block;
+}
+
+.aq2-index-item strong {
+  font-size: 1.08rem;
+}
+
+.aq2-index-item span {
+  margin-top: 0.15rem;
+  font-size: 1.02rem;
+}
+
+.aq2-index-item--navy {
+  flex-direction: column;
+  border-color: #c5d0d8;
+}
+
+.aq2-index-item--navy::before {
+  display: none;
+}
+
+.aq2-index-item--navy strong {
+  padding: 0.7rem 0.95rem 0.35rem;
+  background: #3e5160;
+  color: #fff;
+}
+
+.aq2-index-item--navy span {
+  padding: 0.4rem 0.95rem 0.75rem;
+}
+
+/* Lesson sheet */
+.aq2-sheet {
+  position: relative;
+  padding: 1.35rem 1.15rem 1.2rem;
+  border-radius: 18px;
+  background: var(--aq2-sheet);
+}
+
+.aq2-sheet::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.aq2-badge {
+  float: right;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  max-width: 16rem;
+  margin: 0 0 0.7rem 0.8rem;
+  padding: 0.4rem 0.45rem 0.4rem 0.85rem;
+  border: 2px solid #f0a04a;
+  border-radius: 999px;
+  background: #fff;
+  text-align: left;
+}
+
+.aq2-badge strong,
+.aq2-badge span {
+  display: block;
+  color: var(--aq2-red);
+  font-size: 0.92rem;
+  line-height: 1.3;
+}
+
+.aq2-badge strong {
+  font-size: 1rem;
+}
+
+.aq2-badge i {
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background: #f0a04a;
+}
+
+.aq2-sheet p,
+.aq2-prose p {
+  margin: 0 0 0.85rem;
+  font-size: 1.12rem;
+  line-height: 1.75;
+}
+
+.aq2-sheet p:last-child,
+.aq2-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.aq2-lead,
+.aq2-em {
+  color: var(--aq2-red);
+  font-weight: 800;
+}
+
+.aq2-ayah-inline {
+  color: #1f8a4c;
+  font-style: italic;
+}
+
+.aq2-hadith-inline {
+  font-style: italic;
+}
+
+.aq2-prose--red p {
+  color: var(--aq2-red);
+  font-weight: 700;
+}
+
+/* Three bases */
+.aq2-bases {
+  margin: 0.4rem 0 0.2rem;
+}
+
+.aq2-bases-title {
+  margin: 0 0 0.9rem;
+  color: var(--aq2-teal);
+  font-size: 1.35rem;
+  text-align: center;
+}
+
+.aq2-prism {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.7rem 0.85rem;
+  align-items: stretch;
+}
+
+.aq2-prism-row {
+  display: contents;
+}
+
+.aq2-prism-n {
+  display: grid;
+  place-items: center;
+  width: 2.7rem;
+  height: 2.7rem;
+  margin-top: 0.85rem;
+  border-radius: 50%;
+  background: #fff;
+  font-weight: 800;
+  box-shadow: inset 0 0 0 7px var(--moon, #f0b429);
+}
+
+.aq2-face {
+  margin: 0;
+  padding: 0.95rem 1rem;
+  font-weight: 700;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.aq2-face--1 {
+  background: #f47a2a;
+  color: #fff;
+  border-radius: 18px 18px 4px 18px;
+}
+
+.aq2-face--2 {
+  background: #d7ecec;
+  color: #1e293b;
+  border-radius: 18px 18px 18px 4px;
+}
+
+.aq2-face--3 {
+  background: #2c3e50;
+  color: #fff;
+  border-radius: 4px 4px 28px 28px;
+}
+
+.aq2-face,
+.aq2-face :is(span) {
+  color: inherit;
+}
+
+/* Evidence bands */
+.aq2-bands {
+  list-style: none;
+  margin: 0.3rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.aq2-band {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem;
+  align-items: center;
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border-radius: 4px;
+  color: #fff;
+}
+
+.aq2-band--end {
+  grid-template-columns: 1fr auto;
+}
+
+.aq2-band--end .aq2-band-n {
+  order: 2;
+}
+
+.aq2 .aq2-band .aq2-band-n {
+  display: grid;
+  place-items: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  border-radius: 8px;
+  background: #fff;
+  color: #1e293b;
+  font-weight: 800;
+}
+
+.aq2-band p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.aq2-band,
+.aq2-band :is(p, em, span) {
+  color: inherit;
+}
+
+.aq2-band--teal { background: #149eb4; }
+.aq2-band--ice { background: #d7eef6; color: #1c1917; }
+.aq2-band--ice .aq2-band-n { background: #3d9a4a; color: #fff; }
+.aq2-band--magenta { background: #e25b8c; }
+.aq2-band--rose .aq2-ayah-inline { color: #ffe56a; }
+.aq2-band--gold .aq2-ayah-inline,
+.aq2-band--yellow .aq2-ayah-inline,
+.aq2-band--coral .aq2-ayah-inline,
+.aq2-band--ice .aq2-ayah-inline { color: #8a5a00; }
+
+.aq2-notch {
+  position: relative;
+  margin-top: 0.3rem;
+  padding: 1rem 2.6rem 1rem 1.05rem;
+  background: #f3f6f7;
+}
+
+.aq2-notch::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 2rem;
+  background: #243044;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 55% 50%);
+}
+
+.aq2-notch p {
+  margin: 0 0 0.75rem;
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+.aq2-notch p:last-child {
+  margin-bottom: 0;
+}
+
+.aq2-notch .aq2-ayah-inline {
+  color: #1f8a4c;
+}
+
+/* Crescent reasons */
+.aq2-reason-panel {
+  padding: 1.1rem 1rem 1.15rem;
+  border-radius: 16px;
+  background: var(--aq2-sheet);
+}
+
+.aq2-reason-panel .aq2-mark {
+  margin-top: 0;
+}
+
+.aq2-reason-lead {
+  margin: 0 0 0.9rem;
+  color: var(--aq2-red);
+  font-size: 1.12rem;
+  font-weight: 800;
+}
+
+.aq2-reasons {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.aq2-reason {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.8rem;
+  align-items: start;
+}
+
+.aq2-moon {
+  display: grid;
+  place-items: center;
+  width: 3.15rem;
+  height: 3.15rem;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #1e293b;
+  box-shadow: inset 0 0 0 7px var(--moon, #1aa3b5);
+}
+
+.aq2-reason--gold { --moon: #f0b429; }
+.aq2-reason--orange { --moon: #f47a2a; }
+.aq2-reason--crimson { --moon: #e23b4a; }
+.aq2-reason--teal { --moon: #1aa3b5; }
+.aq2-reason--green { --moon: #3d9a4a; }
+
+.aq2-reason p {
+  margin: 0 0 0.7rem;
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+.aq2-reason p:last-child {
+  margin-bottom: 0;
+}
+
+/* Torn scroll */
+.aq2-scroll {
+  margin: 0.2rem 0;
+  padding: 1.15rem 1.25rem 1.2rem;
+  color: #fff;
+  background: #e10613;
+  clip-path: polygon(
+    0 10px,
+    12px 0,
+    28px 12px,
+    48px 0,
+    70px 11px,
+    100% 0,
+    100% calc(100% - 12px),
+    calc(100% - 16px) 100%,
+    calc(100% - 40px) calc(100% - 8px),
+    24px 100%,
+    0 calc(100% - 8px)
+  );
+}
+
+.aq2-scroll,
+.aq2-scroll p {
+  color: #fff;
+}
+
+.aq2-scroll p {
+  margin: 0 0 0.65rem;
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+
+.aq2-scroll p:first-child {
+  font-weight: 800;
+}
+
+.aq2-scroll p:last-child {
+  margin-bottom: 0;
+}
+
+/* Activities on the folio */
+.aq2 .aq-activities {
+  margin-top: 0.2rem;
+  padding: 0 1rem 1rem;
+  border: none;
+  border-radius: 12px;
+  background: #eef3f6;
+}
+
+.aq2 .aq-activities h3 {
+  display: inline-block;
+  margin: 0 0 0.9rem -1rem;
+  padding: 0.45rem 1rem 0.5rem;
+  border-radius: 0 8px 8px 0;
+  background: #2b9fe0;
+  color: #fff;
+  font-size: 1.25rem;
+}
+
+.aq2 .aq-activities h3::before {
+  content: none;
+}
+
+.aq2 .aq-activities-n {
+  background: #2b9fe0;
+}
+
+/* Beat the shared note stylesheet, which forces body text to black. */
+.aq2 .aq2-mark,
+.aq2 .aq2-bases-title {
+  color: var(--aq2-teal);
+}
+
+.aq2 .aq2-lead,
+.aq2 .aq2-em,
+.aq2 .aq2-prose--red p,
+.aq2 .aq2-reason-lead {
+  color: var(--aq2-red);
+}
+
+.aq2 .aq2-ayah-inline {
+  color: #1f8a4c;
+}
+
+.aq2 .aq2-band--teal,
+.aq2 .aq2-band--teal :is(p, span),
+.aq2 .aq2-band--magenta,
+.aq2 .aq2-band--magenta :is(p, span),
+.aq2 .aq2-band--rose,
+.aq2 .aq2-band--rose :is(p, span) {
+  color: #fff;
+}
+
+.aq2 .aq2-band--gold,
+.aq2 .aq2-band--gold :is(p, span),
+.aq2 .aq2-band--yellow,
+.aq2 .aq2-band--yellow :is(p, span),
+.aq2 .aq2-band--coral,
+.aq2 .aq2-band--coral :is(p, span),
+.aq2 .aq2-band--ice,
+.aq2 .aq2-band--ice :is(p, span) {
+  color: #1c1917;
+}
+
+.aq2 .aq2-band--rose .aq2-ayah-inline {
+  color: #ffe56a;
+}
+
+.aq2 .aq2-band--gold .aq2-ayah-inline,
+.aq2 .aq2-band--yellow .aq2-ayah-inline,
+.aq2 .aq2-band--coral .aq2-ayah-inline,
+.aq2 .aq2-band--ice .aq2-ayah-inline,
+.aq2 .aq2-band--teal .aq2-ayah-inline,
+.aq2 .aq2-band--magenta .aq2-ayah-inline {
+  color: inherit;
+  font-style: italic;
+}
+
+.aq2 .aq2-band--rose .aq2-ayah-inline {
+  color: #ffe56a;
+}
+
+.aq2 .aq2-scroll,
+.aq2 .aq2-scroll p {
+  color: #fff;
+}
+
+.aq2 .aq2-face--1,
+.aq2 .aq2-face--1 :is(span),
+.aq2 .aq2-face--3,
+.aq2 .aq2-face--3 :is(span) {
+  color: #fff;
+}
+
+.aq2 .aq2-face--2,
+.aq2 .aq2-face--2 :is(span) {
+  color: #1e293b;
+}
+
+.aq2 .aq2-chevron--gold,
+.aq2 .aq2-branch--gold {
+  color: #1c1917;
+}
+
+.aq2 .aq2-chevron--sky,
+.aq2 .aq2-chevron--crimson,
+.aq2 .aq2-chevron--navy,
+.aq2 .aq2-branch--teal,
+.aq2 .aq2-branch--green {
+  color: #fff;
+}
+
+.aq2 .aq2-flag,
+.aq2 .aq2-flag span,
+.aq2 .aq2-index-label {
+  color: #fff;
+}
+
+.aq2 .aq2-index-item--navy strong {
+  color: #fff;
+}
+
+@media (max-width: 720px) {
+  .aq2-stack--end,
+  .aq2-stack--start {
+    margin-left: 0;
+    margin-right: 0;
+    align-items: stretch;
+  }
+
+  .aq2-chevron,
+  .aq2-branch {
+    width: 100%;
+  }
+
+  .aq2-branches,
+  .aq2-branch--impact {
+    grid-template-columns: 1fr;
+    grid-column: auto;
+    max-width: none;
+  }
+
+  .aq2-badge {
+    float: none;
+    margin: 0 0 0.9rem;
+  }
+
+  .aq2-face {
+    text-align: left;
+  }
+}

@@ -19,6 +19,7 @@ import {
 } from "../data/aqeedah2Course.js";
 import { LEARN_ISLAM } from "../data/platform.js";
 import "../styles/aqeedah.css";
+import "../styles/aqeedah2.css";
 
 const DEFAULT_LESSON_ID = AQEEDAH2_STUDY_LESSONS[0]?.id ?? "unit-map";
 
@@ -37,7 +38,237 @@ function shuffleArray(items) {
   return arr;
 }
 
-function AqeedahSection({ section }) {
+function RichLine({ text }) {
+  const parts = String(text)
+    .split(/(\{[^}]*\}|«[^»]*»)/g)
+    .filter((part) => part !== "");
+  return parts.map((part, index) => {
+    if (part.startsWith("{")) {
+      return (
+        <em key={index} className="aq2-ayah-inline">
+          {part}
+        </em>
+      );
+    }
+    if (part.startsWith("«")) {
+      return (
+        <em key={index} className="aq2-hadith-inline">
+          {part}
+        </em>
+      );
+    }
+    return <span key={index}>{part}</span>;
+  });
+}
+
+function SheetParts({ parts }) {
+  return parts.map((part, index) => {
+    if (typeof part === "string") return <span key={index}>{part}</span>;
+    if (part.em) {
+      return (
+        <strong key={index} className="aq2-em">
+          {part.em}
+        </strong>
+      );
+    }
+    return <span key={index}>{part.text}</span>;
+  });
+}
+
+function AqeedahSection({ section, onOpenLesson }) {
+  if (section.type === "creedMap") {
+    return (
+      <div className="aq2-map">
+        <div className="aq2-flag">
+          <span>{section.title}</span>
+        </div>
+        {section.stacks.map((stack, stackIndex) => (
+          <div key={stack.id}>
+            {stackIndex > 0 && <div className="aq2-link" aria-hidden />}
+            <div className={`aq2-stack aq2-stack--${stack.align}`}>
+              {stack.items.map((item) => (
+                <button
+                  key={item.text}
+                  type="button"
+                  className={`aq2-chevron aq2-chevron--${item.tone}`}
+                  onClick={() => item.lessonId && onOpenLesson?.(item.lessonId)}
+                >
+                  {item.text}
+                </button>
+              ))}
+            </div>
+          </div>
+        ))}
+        <div className="aq2-branches">
+          {section.branches.map((item) => (
+            <button
+              key={item.text}
+              type="button"
+              className={`aq2-branch aq2-branch--${item.tone} aq2-branch--${item.dir}${
+                item.impact ? " aq2-branch--impact" : ""
+              }`}
+              onClick={() => item.lessonId && onOpenLesson?.(item.lessonId)}
+            >
+              {item.text}
+            </button>
+          ))}
+        </div>
+        {section.foot && <p className="aq2-creed-mark">{section.foot}</p>}
+      </div>
+    );
+  }
+
+  if (section.type === "chapterPlate") {
+    return (
+      <header className="aq2-plate">
+        <p className="aq2-plate-n">{section.n}</p>
+        <h3>{section.title}</h3>
+        {section.subtitle && <p>{section.subtitle}</p>}
+      </header>
+    );
+  }
+
+  if (section.type === "studyIndex") {
+    return (
+      <section className="aq2-index">
+        <h3 className="aq2-index-label">{section.label}</h3>
+        <ol>
+          {section.items.map((item) => (
+            <li key={item.title} className={`aq2-index-item aq2-index-item--${item.tone}`}>
+              <div>
+                <strong>{item.title}</strong>
+                {item.detail && <span>{item.detail}</span>}
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    );
+  }
+
+  if (section.type === "lessonSheet") {
+    return (
+      <article className="aq2-sheet">
+        {section.badge && (
+          <p className="aq2-badge">
+            <span>
+              <strong>{section.badge}</strong>
+              {section.badgeNote}
+            </span>
+            <i aria-hidden />
+          </p>
+        )}
+        {section.blocks.map((block, index) => {
+          if (block.kind === "mark") {
+            return (
+              <h3 key={index} className="aq2-mark">
+                {block.text}
+              </h3>
+            );
+          }
+          return (
+            <p key={index}>
+              {block.lead && <strong className="aq2-lead">{block.lead}</strong>}
+              {block.parts ? <SheetParts parts={block.parts} /> : <RichLine text={block.text} />}
+            </p>
+          );
+        })}
+      </article>
+    );
+  }
+
+  if (section.type === "mark") {
+    return <h3 className="aq2-mark">{section.text}</h3>;
+  }
+
+  if (section.type === "prose") {
+    return (
+      <div className={`aq2-prose${section.tone ? ` aq2-prose--${section.tone}` : ""}`}>
+        {section.paras.map((para) => (
+          <p key={para}>
+            <RichLine text={para} />
+          </p>
+        ))}
+      </div>
+    );
+  }
+
+  if (section.type === "bases") {
+    return (
+      <section className="aq2-bases">
+        <h3 className="aq2-bases-title">{section.title}</h3>
+        <div className="aq2-prism">
+          {section.items.map((item) => (
+            <div key={item.n} className="aq2-prism-row">
+              <span className={`aq2-prism-n aq2-reason--${item.tone}`}>{item.n}</span>
+              <p className={`aq2-face aq2-face--${item.n}`}>{item.text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    );
+  }
+
+  if (section.type === "bands") {
+    return (
+      <ol className="aq2-bands">
+        {section.items.map((item) => (
+          <li key={item.n} className={`aq2-band aq2-band--${item.tone} aq2-band--${item.side}`}>
+            <span className="aq2-band-n">{item.n}</span>
+            <p>
+              <RichLine text={item.text} />
+            </p>
+          </li>
+        ))}
+      </ol>
+    );
+  }
+
+  if (section.type === "notch") {
+    return (
+      <aside className="aq2-notch">
+        {section.paras.map((para) => (
+          <p key={para}>
+            <RichLine text={para} />
+          </p>
+        ))}
+      </aside>
+    );
+  }
+
+  if (section.type === "reasons") {
+    return (
+      <section className="aq2-reason-panel">
+        {section.title && <h3 className="aq2-mark">{section.title}</h3>}
+        {section.lead && <p className="aq2-reason-lead">{section.lead}</p>}
+        <ol className="aq2-reasons">
+          {section.items.map((item) => (
+            <li key={item.n} className={`aq2-reason aq2-reason--${item.tone}`}>
+              <span className="aq2-moon">{item.n}</span>
+              <div>
+                {item.paras.map((para) => (
+                  <p key={para}>
+                    <RichLine text={para} />
+                  </p>
+                ))}
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    );
+  }
+
+  if (section.type === "scroll") {
+    return (
+      <aside className="aq2-scroll">
+        {section.paras.map((para) => (
+          <p key={para}>{para}</p>
+        ))}
+      </aside>
+    );
+  }
+
   if (section.type === "heading") {
     return (
       <header className="aq-heading">
@@ -308,12 +539,12 @@ function AqeedahSection({ section }) {
   return null;
 }
 
-function LessonPanel({ lesson, onPrev, onNext, hasPrev, hasNext, isDone, onToggleComplete }) {
+function LessonPanel({ lesson, onPrev, onNext, hasPrev, hasNext, isDone, onToggleComplete, onOpenLesson }) {
   const studyCount = AQEEDAH2_STUDY_LESSONS.length;
   const lessonNum = AQEEDAH2_STUDY_LESSONS.findIndex((item) => item.id === lesson.id) + 1;
 
   return (
-    <article className="aq-lesson">
+    <article className="aq-lesson aq2">
       <CourseLessonKicker
         label={`Lesson ${lessonNum} of ${studyCount}`}
         titleAr={lesson.unitTitleAr}
@@ -322,7 +553,11 @@ function LessonPanel({ lesson, onPrev, onNext, hasPrev, hasNext, isDone, onToggl
       />
       <div className="aq-body">
         {lesson.sections?.map((section, index) => (
-          <AqeedahSection key={`${lesson.id}-${index}`} section={section} />
+          <AqeedahSection
+            key={`${lesson.id}-${index}`}
+            section={section}
+            onOpenLesson={onOpenLesson}
+          />
         ))}
       </div>
       <CourseLessonNav hasPrev={hasPrev} hasNext={hasNext} onPrev={onPrev} onNext={onNext}>
@@ -623,7 +858,7 @@ export default function Aqeedah2Page() {
   );
 
   const sidebar = (
-    <CourseSidebar title="Course outline">
+    <CourseSidebar title="Course outline" className="aq2-outline">
       <CourseSidebarProgress pct={progressPct} label={`${progressPct}% complete`} />
       {AQEEDAH2_UNITS.map((unit) => (
         <CourseSidebarUnit key={unit.id} title={unit.title}>
@@ -675,6 +910,7 @@ export default function Aqeedah2Page() {
           onNext={() => goLesson(1)}
           isDone={isDone(activeLesson.id)}
           onToggleComplete={() => toggle(activeLesson.id)}
+          onOpenLesson={selectLesson}
         />
       )}
       {activeId === "flashcards" && <FlashcardsPanel />}
