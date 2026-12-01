@@ -17,7 +17,9 @@ import {
   TAFSIR2_UNITS,
   tafsir2CoursePath,
 } from "../data/tafsir2Course.js";
+import AyahText from "../components/tafsir/AyahText.jsx";
 import { LEARN_ISLAM } from "../data/platform.js";
+import { applyRange, blankScope, passageArabic, TAFSIR2_CHAPTER } from "../utils/quranCite.js";
 import "../styles/aqeedah.css";
 import "../styles/tafsir.css";
 
@@ -38,7 +40,10 @@ function shuffleArray(items) {
   return arr;
 }
 
-function AqeedahSection({ section }) {
+function AqeedahSection({ section, scope }) {
+  if (scope && section.type === "heading") applyRange(scope, section.kicker);
+  if (scope && section.type === "passage") applyRange(scope, section.ref);
+
   if (section.type === "surahBanner") {
     return (
       <header className="tf-surah-banner">
@@ -51,12 +56,13 @@ function AqeedahSection({ section }) {
   }
 
   if (section.type === "passage") {
+    const arabicVerses = passageArabic(section.ref, section.verses);
     return (
       <figure className="tf-passage">
         {section.lead && <p className="tf-passage-lead">{section.lead}</p>}
         <div className="tf-passage-frame">
           <div className="tf-passage-ar" dir="rtl" lang="ar">
-            {section.verses.map((verse) => (
+            {arabicVerses.map((verse) => (
               <span key={verse.n} className="tf-ayah-ar">
                 {verse.ar}
                 <span className="tf-ayah-n">{verse.n}</span>
@@ -76,7 +82,9 @@ function AqeedahSection({ section }) {
     return (
       <aside className={`tf-ribbon tf-ribbon--${section.tone ?? "teal"}`}>
         {section.title && <strong>{section.title}</strong>}
-        <p>{section.body}</p>
+        <p>
+          <AyahText text={section.body} scope={scope} />
+        </p>
       </aside>
     );
   }
@@ -84,13 +92,15 @@ function AqeedahSection({ section }) {
   if (section.type === "verse") {
     return (
       <article className="tf-verse">
-        {section.ayah && <p className="tf-verse-ayah">{section.ayah}</p>}
+        {section.ayah && <AyahText text={section.ayah} scope={scope} />}
         {section.paras?.map((para) => (
-          <p key={para}>{para}</p>
+          <p key={para}>
+            <AyahText text={para} scope={scope} />
+          </p>
         ))}
         {section.quote && (
           <blockquote className="tf-verse-quote">
-            <p>{section.quote.text}</p>
+            <AyahText text={section.quote.text} scope={scope} citeRef={section.quote.ref} />
             {section.quote.ref && <cite>{section.quote.ref}</cite>}
           </blockquote>
         )}
@@ -105,7 +115,9 @@ function AqeedahSection({ section }) {
           <article key={item.word} className="tf-term">
             <p className="tf-term-word">{item.word}</p>
             {item.gloss && <p className="tf-term-gloss">{item.gloss}</p>}
-            <p>{item.body}</p>
+            <p>
+              <AyahText text={item.body} scope={scope} />
+            </p>
           </article>
         ))}
       </div>
@@ -120,11 +132,17 @@ function AqeedahSection({ section }) {
           {section.items.map((item, index) => (
             <li key={item} className={index === 0 ? "is-preferred" : ""}>
               <span>{index + 1}</span>
-              <p>{item}</p>
+              <p>
+                <AyahText text={item} scope={scope} />
+              </p>
             </li>
           ))}
         </ol>
-        {section.note && <p className="tf-views-note">{section.note}</p>}
+        {section.note && (
+          <p className="tf-views-note">
+            <AyahText text={section.note} scope={scope} />
+          </p>
+        )}
       </section>
     );
   }
@@ -135,7 +153,9 @@ function AqeedahSection({ section }) {
         {section.items.map((item) => (
           <article key={item.title} className={`tf-bar tf-bar--${item.tone}`}>
             <h4>{item.title}</h4>
-            <p>{item.body}</p>
+            <p>
+              <AyahText text={item.body} scope={scope} />
+            </p>
           </article>
         ))}
       </div>
@@ -148,7 +168,9 @@ function AqeedahSection({ section }) {
         <h3>{section.title}</h3>
         <ol>
           {section.items.map((item) => (
-            <li key={item}>{item}</li>
+            <li key={item}>
+              <AyahText text={item} scope={scope} />
+            </li>
           ))}
         </ol>
       </section>
@@ -165,7 +187,9 @@ function AqeedahSection({ section }) {
               <span className="tf-benefit-n">{item.n}</span>
               <div className="tf-benefit-body">
                 {(Array.isArray(item.body) ? item.body : [item.body]).map((para) => (
-                  <p key={para}>{para}</p>
+                  <p key={para}>
+                    <AyahText text={para} scope={scope} />
+                  </p>
                 ))}
               </div>
             </li>
@@ -185,13 +209,19 @@ function AqeedahSection({ section }) {
           <h3>{section.title ?? "Activities"}</h3>
         </header>
         <div className="tf-reflect-body">
-          {section.lead && <p className="tf-reflect-lead">{section.lead}</p>}
+          {section.lead && (
+            <p className="tf-reflect-lead">
+              <AyahText text={section.lead} scope={scope} />
+            </p>
+          )}
           <ol className="tf-sheet">
             {section.items.map((item) => (
               <li key={item.n}>
                 <p className="tf-reflect-q">
                   <span className="tf-reflect-n">{item.n}</span>
-                  <span>{item.prompt}</span>
+                  <span>
+                    <AyahText text={item.prompt} scope={scope} />
+                  </span>
                 </p>
                 {item.table ? (
                   <table className="tf-sheet-table">
@@ -209,7 +239,7 @@ function AqeedahSection({ section }) {
                           <tr key={cells.join("|")}>
                             {cells.map((cell, index) => (
                               <td key={index} {...(cell ? {} : { "aria-label": "Write here" })}>
-                                {cell}
+                                {cell ? <AyahText text={cell} scope={scope} /> : cell}
                               </td>
                             ))}
                           </tr>
@@ -221,7 +251,9 @@ function AqeedahSection({ section }) {
                   <ol className="tf-sheet-parts">
                     {item.parts.map((part) => (
                       <li key={part.text}>
-                        <p className="tf-sheet-ayah">{part.text}</p>
+                        <p className="tf-sheet-ayah">
+                          <AyahText text={part.text} scope={scope} />
+                        </p>
                         <div className="aq-write-lines" aria-hidden>
                           <span />
                           <span />
@@ -257,13 +289,15 @@ function AqeedahSection({ section }) {
         <div className="tf-reflect-body">
           <p className="tf-reflect-q">
             {section.n && <span className="tf-reflect-n">{section.n}</span>}
-            <span>{section.prompt}</span>
+            <span>
+              <AyahText text={section.prompt} scope={scope} />
+            </span>
           </p>
           <ol>
             {section.parts.map((part) => (
               <li key={part.letter}>
                 <p>
-                  <strong>{part.letter}.</strong> {part.text}
+                  <strong>{part.letter}.</strong> <AyahText text={part.text} scope={scope} />
                 </p>
                 <div className="aq-write-lines" aria-hidden>
                   <span />
@@ -288,7 +322,11 @@ function AqeedahSection({ section }) {
   }
 
   if (section.type === "intro") {
-    return <p className="aq-intro">{section.text}</p>;
+    return (
+      <p className="aq-intro">
+        <AyahText text={section.text} scope={scope} />
+      </p>
+    );
   }
 
   if (section.type === "definition") {
@@ -296,7 +334,9 @@ function AqeedahSection({ section }) {
       <div className="aq-definition">
         {section.label && <p className="aq-definition-label">{section.label}</p>}
         {section.title && <h4>{section.title}</h4>}
-        <p>{section.body}</p>
+        <p>
+          <AyahText text={section.body} scope={scope} />
+        </p>
       </div>
     );
   }
@@ -308,7 +348,9 @@ function AqeedahSection({ section }) {
           <div key={item.label ?? item.title} className="aq-split-card">
             {item.label && <p className="aq-split-label">{item.label}</p>}
             {item.title && <h4>{item.title}</h4>}
-            <p>{item.body}</p>
+            <p>
+              <AyahText text={item.body} scope={scope} />
+            </p>
           </div>
         ))}
       </div>
@@ -318,7 +360,9 @@ function AqeedahSection({ section }) {
   if (section.type === "ayah") {
     return (
       <blockquote className="aq-ayah">
-        <p>{section.text}</p>
+        <p>
+          <AyahText text={section.text} scope={scope} citeRef={section.ref} />
+        </p>
         {section.ref && <cite>{section.ref}</cite>}
       </blockquote>
     );
@@ -328,7 +372,9 @@ function AqeedahSection({ section }) {
     return (
       <aside className={`aq-note aq-note--${section.tone ?? "info"}`}>
         {section.title && <strong>{section.title}</strong>}
-        <p>{section.body}</p>
+        <p>
+          <AyahText text={section.body} scope={scope} />
+        </p>
       </aside>
     );
   }
@@ -339,7 +385,9 @@ function AqeedahSection({ section }) {
         {section.items.map((item) => (
           <article key={item.title} className="aq-card">
             <h4>{item.title}</h4>
-            <p>{item.body}</p>
+            <p>
+              <AyahText text={item.body} scope={scope} />
+            </p>
           </article>
         ))}
       </div>
@@ -355,7 +403,9 @@ function AqeedahSection({ section }) {
             <li key={item.n} className={`aq-pillar aq-pillar--${item.n}`}>
               <span className="aq-pillar-n">{item.n}</span>
               <h4>{item.title}</h4>
-              <p>{item.body}</p>
+              <p>
+              <AyahText text={item.body} scope={scope} />
+            </p>
             </li>
           ))}
         </ol>
@@ -370,16 +420,30 @@ function AqeedahSection({ section }) {
           <li key={item.n} className={`aq-evidence-item aq-evidence-item--${((item.n - 1) % 6) + 1}`}>
             <span className="aq-evidence-n">{item.n}</span>
             <div>
-              {item.lead && <p className="aq-evidence-lead">{item.lead}</p>}
-              {item.body && <p className="aq-evidence-body">{item.body}</p>}
-              {item.text && <p className="aq-evidence-text">{item.text}</p>}
+              {item.lead && (
+                <p className="aq-evidence-lead">
+                  <AyahText text={item.lead} scope={scope} />
+                </p>
+              )}
+              {item.body && (
+                <p className="aq-evidence-body">
+                  <AyahText text={item.body} scope={scope} />
+                </p>
+              )}
+              {item.text && (
+                <p className="aq-evidence-text">
+                  <AyahText text={item.text} scope={scope} citeRef={item.ref} />
+                </p>
+              )}
               {item.ref && <cite>{item.ref}</cite>}
               {item.blocks?.map((block) => (
                 <div
                   key={`${item.n}-${block.ref ?? block.text}`}
                   className={`aq-quote aq-quote--${block.kind ?? "ayah"}`}
                 >
-                  <p>{block.text}</p>
+                  <p>
+                    <AyahText text={block.text} scope={scope} citeRef={block.ref} />
+                  </p>
                   {block.ref && <cite>{block.ref}</cite>}
                 </div>
               ))}
@@ -396,12 +460,21 @@ function AqeedahSection({ section }) {
       <ListTag className={`aq-list${section.ordered ? " aq-list--ordered" : ""}`}>
         {section.items.map((item) => {
           if (typeof item === "string") {
-            return <li key={item}>{item}</li>;
+            return (
+              <li key={item}>
+                <AyahText text={item} scope={scope} />
+              </li>
+            );
           }
           return (
             <li key={item.title}>
               <strong>{item.title}</strong>
-              {item.body ? ` — ${item.body}` : null}
+              {item.body ? (
+                <>
+                  {" — "}
+                  <AyahText text={item.body} scope={scope} />
+                </>
+              ) : null}
             </li>
           );
         })}
@@ -431,7 +504,9 @@ function AqeedahSection({ section }) {
         {section.items.map((item) => (
           <article key={item.title} className={`aq-pair-card aq-pair-card--${item.tone ?? "a"}`}>
             <h4>{item.title}</h4>
-            <p>{item.body}</p>
+            <p>
+              <AyahText text={item.body} scope={scope} />
+            </p>
           </article>
         ))}
       </div>
@@ -446,13 +521,17 @@ function AqeedahSection({ section }) {
             <span className="aq-condition-n">{item.n}</span>
             <div>
               <h4>{item.title}</h4>
-              <p>{item.body}</p>
+              <p>
+              <AyahText text={item.body} scope={scope} />
+            </p>
               {item.blocks?.map((block) => (
                 <div
                   key={`${item.n}-${block.ref ?? block.text}`}
                   className={`aq-quote aq-quote--${block.kind ?? "ayah"}`}
                 >
-                  <p>{block.text}</p>
+                  <p>
+                    <AyahText text={block.text} scope={scope} citeRef={block.ref} />
+                  </p>
                   {block.ref && <cite>{block.ref}</cite>}
                 </div>
               ))}
@@ -470,7 +549,7 @@ function AqeedahSection({ section }) {
         <ul className="aq-cmap-grid">
           {section.items.map((item, index) => (
             <li key={item} className={`aq-cmap-node aq-cmap-node--${index + 1}`}>
-              {item}
+              <AyahText text={item} scope={scope} />
             </li>
           ))}
         </ul>
@@ -483,7 +562,9 @@ function AqeedahSection({ section }) {
       <div className="aq-coming">
         <p className="aq-coming-kicker">Notes coming</p>
         {section.title && <h3>{section.title}</h3>}
-        <p>{section.body}</p>
+        <p>
+          <AyahText text={section.body} scope={scope} />
+        </p>
       </div>
     );
   }
@@ -497,7 +578,9 @@ function AqeedahSection({ section }) {
             <li key={item}>
               <span className="aq-activities-n">{index + 1}</span>
               <div>
-                <p>{item}</p>
+                <p>
+                  <AyahText text={item} scope={scope} />
+                </p>
                 <div className="aq-write-lines" aria-hidden>
                   <span />
                   <span />
@@ -515,11 +598,11 @@ function AqeedahSection({ section }) {
       <aside className="aq-qa">
         <p className="aq-qa-q">
           <strong>If someone were to ask: </strong>
-          {section.question}
+          <AyahText text={section.question} scope={scope} />
         </p>
         <p className="aq-qa-a">
           <strong>The answer is: </strong>
-          {section.answer}
+          <AyahText text={section.answer} scope={scope} />
         </p>
       </aside>
     );
@@ -530,13 +613,17 @@ function AqeedahSection({ section }) {
       <section className="aq-tf">
         <div className="aq-tf-head">
           {section.n && <span className="aq-activities-n">{section.n}</span>}
-          <p>{section.prompt}</p>
+          <p>
+            <AyahText text={section.prompt} scope={scope} />
+          </p>
         </div>
         <ol className="aq-tf-list">
           {section.items.map((item) => (
             <li key={item.letter}>
               <span className="aq-tf-ltr">{item.letter}</span>
-              <p>{item.text}</p>
+              <p>
+                <AyahText text={item.text} scope={scope} />
+              </p>
               <span className="aq-tf-mark">( )</span>
             </li>
           ))}
@@ -551,6 +638,8 @@ function AqeedahSection({ section }) {
 function LessonPanel({ lesson, onPrev, onNext, hasPrev, hasNext, isDone, onToggleComplete }) {
   const studyCount = TAFSIR2_STUDY_LESSONS.length;
   const lessonNum = TAFSIR2_STUDY_LESSONS.findIndex((item) => item.id === lesson.id) + 1;
+  const scope = blankScope(TAFSIR2_CHAPTER[lesson.unitId] ?? null);
+  applyRange(scope, lesson.title);
 
   return (
     <article className="aq-lesson">
@@ -564,7 +653,7 @@ function LessonPanel({ lesson, onPrev, onNext, hasPrev, hasNext, isDone, onToggl
       />
       <div className="aq-body">
         {lesson.sections?.map((section, index) => (
-          <AqeedahSection key={`${lesson.id}-${index}`} section={section} />
+          <AqeedahSection key={`${lesson.id}-${index}`} section={section} scope={scope} />
         ))}
       </div>
       <CourseLessonNav hasPrev={hasPrev} hasNext={hasNext} onPrev={onPrev} onNext={onNext}>
@@ -597,6 +686,7 @@ function FlashcardsPanel() {
   }, []);
 
   const card = cards[index];
+  const cardScope = blankScope(card ? TAFSIR2_CHAPTER[card.t] : null);
 
   const goNext = () => {
     setIndex((i) => (i + 1) % cards.length);
@@ -656,11 +746,15 @@ function FlashcardsPanel() {
         <div className={`aq-flip-inner${flipped ? " is-flipped" : ""}`}>
           <div className="aq-flip-face aq-flip-front">
             <span className="aq-flip-tag">Question</span>
-            <p>{card.q}</p>
+            <p>
+              <AyahText text={card.q} scope={cardScope} />
+            </p>
           </div>
           <div className="aq-flip-face aq-flip-back">
             <span className="aq-flip-tag">Answer</span>
-            <p style={{ whiteSpace: "pre-line" }}>{card.a}</p>
+            <p style={{ whiteSpace: "pre-line" }}>
+              <AyahText text={card.a} scope={cardScope} />
+            </p>
           </div>
         </div>
       </div>
@@ -694,6 +788,7 @@ function QuizPanel({ onReviewLesson }) {
 
   const question = questions[index];
   const letters = ["A", "B", "C", "D"];
+  const quizScope = blankScope(question ? TAFSIR2_CHAPTER[question.t] : null);
 
   const startQuiz = () => {
     const pool =
@@ -795,7 +890,9 @@ function QuizPanel({ onReviewLesson }) {
         <p className="aq-q-meta">
           Question {index + 1} of {questions.length}
         </p>
-        <h2 className="aq-q-text">{question.q}</h2>
+        <h2 className="aq-q-text">
+          <AyahText text={question.q} scope={quizScope} />
+        </h2>
         <div className="aq-options">
           {question.opts.map((opt, optionIndex) => {
             let cls = "aq-opt";
@@ -807,7 +904,7 @@ function QuizPanel({ onReviewLesson }) {
             return (
               <button key={opt} type="button" className={cls} onClick={() => selectOption(optionIndex)}>
                 <span className="aq-opt-ltr">{letters[optionIndex]}</span>
-                {opt}
+                <AyahText text={opt} scope={quizScope} />
               </button>
             );
           })}
@@ -816,11 +913,11 @@ function QuizPanel({ onReviewLesson }) {
           <div className={`aq-feedback ${selected === question.ans ? "is-correct" : "is-wrong"}`}>
             {selected === question.ans ? (
               <>
-                <strong>✓ Correct.</strong> {question.fb}
+                <strong>✓ Correct.</strong> <AyahText text={question.fb} scope={quizScope} />
               </>
             ) : (
               <>
-                <strong>✗ Not quite.</strong> {question.fb}
+                <strong>✗ Not quite.</strong> <AyahText text={question.fb} scope={quizScope} />
               </>
             )}
           </div>
