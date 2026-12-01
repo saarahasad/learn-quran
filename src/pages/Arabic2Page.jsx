@@ -201,7 +201,7 @@ function LessonBody({ lesson, onPrev, onNext, hasPrev, hasNext, done, onToggle }
       ))}
       {lesson.traps?.length > 0 && (
         <section className="ar2-trap">
-          <p className="ar2-kicker">Watch this</p>
+          <p className="ar2-kicker">The usual mistake</p>
           {lesson.traps.map((trap) => (
             <Beats key={trap} text={trap} />
           ))}

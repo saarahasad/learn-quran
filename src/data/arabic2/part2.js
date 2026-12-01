@@ -32,7 +32,7 @@ export const ARABIC2_PART2 = [
     ],
     traps: [
       "Putting a plural after 15. From 11 up, the noun is singular منصوب.",
-      "Writing ثَلَاثَ عَشَرَ طَالِبًا. A masculine noun wants ة on the first half: ثَلَاثَةَ.",
+      "People write ثَلَاثَ عَشَرَ طَالِبًا for thirteen male students. طَالِبًا is masculine. From 13 to 19 the first half of the number takes the opposite look, so it needs ة, the round taa. The right form is ثَلَاثَةَ عَشَرَ طَالِبًا.",
     ],
     checks: [
       ask("“Bilal is taller than Hamid.”", ["بِلَالٌ أَطْوَلُ مِنْ حَامِدٍ.", "بِلَالٌ أَطْوَلٌ مِنْ حَامِدٍ.", "بِلَالٌ طَوِيلٌ مِنْ حَامِدٍ.", "بِلَالٌ أَطْوَلُ عَنْ حَامِدٍ."], 0, "أَفْعَل is a diptote, and the comparison uses مِنْ."),
@@ -262,7 +262,7 @@ export const ARABIC2_PART2 = [
       },
       {
         title: "21 to 30, masculine, and لَعَلَّ",
-        body: "The tens, twenty and thirty and so on, decline like a sound masculine plural. مرفوع is عِشْرُونَ, with ون. منصوب and مجرور are عِشْرِينَ, with ين. The thing you count is one word in the منصوب. Twenty-one agrees, because 1 agrees: وَاحِدٌ وَعِشْرُونَ طَالِبًا. Twenty-two agrees too: اِثْنَانِ وَعِشْرُونَ طَالِبًا. From 23 to 29 the first half is opposite, so a masculine noun wants ة: ثَلَاثَةٌ وَعِشْرُونَ طَالِبًا. لَعَلَّ can mean hope, and it can also mean concern, a fear of what may happen. Either way it still governs like إِنَّ. إِلَّا makes an exception, and the thing you except is منصوب: السَّاعَةُ الثَّالِثَةُ إِلَّا رُبْعًا, three o’clock except a quarter.",
+        body: "The tens, twenty and thirty and so on, decline like a sound masculine plural. مرفوع is عِشْرُونَ, with ون. منصوب and مجرور are عِشْرِينَ, with ين. The thing you count is one word in the منصوب. Twenty-one agrees, because 1 agrees: وَاحِدٌ وَعِشْرُونَ طَالِبًا. Twenty-two agrees too: اِثْنَانِ وَعِشْرُونَ طَالِبًا. From 23 to 29 the first half takes the opposite look of the noun. Male students are masculine, so three takes ة: ثَلَاثَةٌ وَعِشْرُونَ طَالِبًا. لَعَلَّ can mean hope, and it can also mean concern, a fear of what may happen. Either way it still governs like إِنَّ. إِلَّا makes an exception, and the thing you except is منصوب: السَّاعَةُ الثَّالِثَةُ إِلَّا رُبْعًا, three o’clock except a quarter.",
       },
     ],
     examples: [

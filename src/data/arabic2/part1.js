@@ -125,11 +125,11 @@ export const ARABIC2_PART1 = [
       { ar: "بِكَمْ رِيَالًا هٰذَا؟", en: "How many riyals is this? This is كم from lesson 1, so ريال is one word and منصوب. It is not the 3-to-10 pattern." },
     ],
     traps: [
-      "Saying ثَلَاثُ طُلَّابٍ for male students. A masculine noun wants the ة on the number: ثَلَاثَةُ.",
+      "People write ثَلَاثُ طُلَّابٍ for three male students. طُلَّاب means male students, so it is masculine. From 3 to 10 the number takes the opposite look of the thing you count. The opposite of masculine is the form with ة, the round taa marbuta on the end of the number. Three male students is ثَلَاثَةُ طُلَّابٍ. ثَلَاثُ, with no ة, is the form you save for feminine things, such as female students.",
       "Leaving the counted noun singular after 5. From 3 to 10 that noun is plural and مجرور.",
     ],
     checks: [
-      ask("“Seven male students”, مرفوع:", ["سَبْعَةُ طُلَّابٍ", "سَبْعُ طُلَّابٍ", "سَبْعَةُ طَالِبًا", "سَبْعَةَ طَالِبٍ"], 0, "Students are masculine, so seven keeps ة. The students are plural مجرور. Nothing has made the number منصوب, so it stays مرفوع."),
+      ask("“Seven male students”, مرفوع:", ["سَبْعَةُ طُلَّابٍ", "سَبْعُ طُلَّابٍ", "سَبْعَةُ طَالِبًا", "سَبْعَةَ طَالِبٍ"], 0, "طُلَّاب means male students, so it is masculine. From 3 to 10 the number takes the opposite look, which means it ends in ة: سَبْعَةُ. The students themselves are plural and مجرور. Nothing in the sentence has made the number منصوب, so seven stays مرفوع."),
       ask("“One book”, as an object:", ["كِتَابًا وَاحِدًا", "كِتَابٌ وَاحِدٌ", "كِتَابٍ وَاحِدٍ", "كُتُبًا وَاحِدًا"], 0, "One is an adjective. The book is the object, so both words take the منصوب. It is still one book, not a plural."),
       ask("The ش in عَشَرَةُ كُتُبٍ has:", ["a fatḥa", "a sukoon", "a kasra", "no vowel, because it is a diptote"], 0, "عَشَرَة is the ten that has ة, the one you use with a masculine noun. Its ش has a fatḥa. The ten without ة, عَشْر, has a sukoon, and that one is for feminine nouns."),
     ],
