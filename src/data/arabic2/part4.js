@@ -1,4 +1,4 @@
-/** Lessons 30–36 and the one-page revision. */
+/** Lessons 30–36 and the one-page summary. */
 
 function ask(q, options, answer, why) {
   return { q, options, answer, why };
@@ -10,15 +10,15 @@ export const ARABIC2_PART4 = [
     n: "30",
     title: "كَانَ, father, and brother",
     titleAr: "كَانَ وَالأَبُ وَالأَخُ",
-    focus: "كَانَ keeps the subject nominative and makes a single-word predicate accusative.",
+    focus: "كَانَ keeps the subject مرفوع and makes a single-word predicate منصوب.",
     rules: [
       {
         title: "كَانَ and لَا يَزَالُ",
-        body: "كَانَ in front of a nominal sentence: the old mubtada is ism kaana, nominative, and a single-word khabar is accusative. بِلَالٌ مَرِيضٌ becomes كَانَ بِلَالٌ مَرِيضًا. لَا يَزَالُ does the same: لَا يَزَالُ بِلَالٌ مَرِيضًا. If the khabar is a phrase, the phrase is not forced into fatḥa: كَانَ المُعَلِّمُ فِي الفَصْلِ. A clause stays a clause: كَانَتْ زَيْنَبُ تَقْرَأُ.",
+        body: "كَانَ in front of a nominal sentence: the old mubtada is ism kaana, مرفوع, and a single-word khabar is منصوب. بِلَالٌ مَرِيضٌ becomes كَانَ بِلَالٌ مَرِيضًا. لَا يَزَالُ does the same: لَا يَزَالُ بِلَالٌ مَرِيضًا. If the khabar is a phrase, the phrase is not forced into fatḥa: كَانَ المُعَلِّمُ فِي الفَصْلِ. A clause stays a clause: كَانَتْ زَيْنَبُ تَقْرَأُ.",
       },
       {
         title: "Father and brother",
-        body: "In idafa, nominative takes waw, accusative takes alif, genitive takes yaa. أَبُوكَ، أَخُوهَا. رَأَيْتُ أَبَاكَ، رَأَيْتُ أَخَاهَا. سَلَّمْتُ عَلَى أَبِيكَ، ذَهَبْتُ إِلَى أَخِيهَا. ذُو belongs to this family: ذُو، ذَا، ذِي.",
+        body: "In idafa, مرفوع takes waw, منصوب takes alif, مجرور takes yaa. أَبُوكَ، أَخُوهَا. رَأَيْتُ أَبَاكَ، رَأَيْتُ أَخَاهَا. سَلَّمْتُ عَلَى أَبِيكَ، ذَهَبْتُ إِلَى أَخِيهَا. ذُو belongs to this family: ذُو، ذَا، ذِي.",
       },
       {
         title: "قَبْلُ and the plural فَعْلَى",
@@ -30,19 +30,19 @@ export const ARABIC2_PART4 = [
       { ar: "أَيْنَ أَبُوكَ؟ رَأَيْتُ أَبَاكَ. سَلَّمْتُ عَلَى أَبِيكَ.", en: "Waw, alif, yaa." },
     ],
     traps: [
-      "كَانَ الطَّالِبَ مَرِيضٌ. The ism stays nominative. The khabar takes the fatḥa.",
+      "كَانَ الطَّالِبَ مَرِيضٌ. The ism stays مرفوع. The khabar takes the fatḥa.",
       "مِنْ قَبْلِ when the following noun is gone. The ending is then damma: مِنْ قَبْلُ.",
     ],
     checks: [
-      ask("كَانَتْ زَيْنَبُ …", ["مَرِيضَةً", "مَرِيضَةٌ", "مَرِيضَةٍ", "مَرِيضَةُ"], 0, "Single-word khabar of kaana is accusative."),
-      ask("“I know your father” is:", ["أَعْرِفُ أَبَاكَ", "أَعْرِفُ أَبُوكَ", "أَعْرِفُ أَبِيكَ", "أَعْرِفُ أَبَكَ"], 0, "Accusative of أب in idafa is أبا."),
+      ask("كَانَتْ زَيْنَبُ …", ["مَرِيضَةً", "مَرِيضَةٌ", "مَرِيضَةٍ", "مَرِيضَةُ"], 0, "Single-word khabar of kaana is منصوب."),
+      ask("“I know your father” is:", ["أَعْرِفُ أَبَاكَ", "أَعْرِفُ أَبُوكَ", "أَعْرِفُ أَبِيكَ", "أَعْرِفُ أَبَكَ"], 0, "منصوب of أب in idafa is أبا."),
       ask("مَرْضَى takes no tanween because it is:", ["a diptote plural on فَعْلَى", "the dual of مريض", "a verb", "after ال"], 0, "This plural pattern is a diptote."),
     ],
     paper: ask(
       "Choose the sentence.",
       ["لَا يَزَالُ المُدِيرُ مُعَلِّمًا.", "لَا يَزَالُ المُدِيرَ مُعَلِّمٌ.", "كَانَ أَبِيكَ طَبِيبًا.", "ذَهَبْتُ مِنْ قَبْلِ، with the noun omitted."],
       0,
-      "Ism nominative, single-word khabar accusative. أب as a nominative ism would be أبوك. Omitted قبل is مِنْ قَبْلُ.",
+      "Ism مرفوع, single-word khabar منصوب. أب as a مرفوع ism would be أبوك. Omitted قبل is مِنْ قَبْلُ.",
     ),
   },
   {
@@ -205,7 +205,7 @@ export const ARABIC2_PART4 = [
       },
       {
         title: "The loose dual pronouns",
-        body: "Nominative: هُمَا، أَنْتُمَا، and نَحْنُ for the first person. Genitive: كِتَابُهُمَا، كِتَابُكُمَا، كِتَابُنَا. Accusative: رَأَيْتُهُمَا، رَأَيْتُكُمَا. مَا اسْمَاكُمَا؟ asks two people their names.",
+        body: "مرفوع: هُمَا، أَنْتُمَا، and نَحْنُ for the first person. مجرور: كِتَابُهُمَا، كِتَابُكُمَا، كِتَابُنَا. منصوب: رَأَيْتُهُمَا، رَأَيْتُكُمَا. مَا اسْمَاكُمَا؟ asks two people their names.",
       },
     ],
     table: {
@@ -247,35 +247,35 @@ export const ARABIC2_PART4 = [
       },
     ],
     examples: [
-      { ar: "الطَّالِبَةُ الجَدِيدَةُ فِي الفَصْلِ.", en: "Definite, feminine, singular, nominative. All four match." },
-      { ar: "سَأَلْتُ المُعَلِّمَةَ الجَدِيدَةَ.", en: "Both accusative." },
+      { ar: "الطَّالِبَةُ الجَدِيدَةُ فِي الفَصْلِ.", en: "Definite, feminine, singular, مرفوع. All four match." },
+      { ar: "سَأَلْتُ المُعَلِّمَةَ الجَدِيدَةَ.", en: "Both منصوب." },
     ],
     traps: [
       "Putting the adjective first, as in English.",
-      "Matching the meaning and missing the case. If the noun is genitive, the adjective is genitive.",
+      "Matching the meaning and missing the case. If the noun is مجرور, the adjective is مجرور.",
     ],
     checks: [
-      ask("“A new teacher”, object of “I saw”:", ["مُعَلِّمًا جَدِيدًا", "مُعَلِّمٌ جَدِيدٌ", "المُعَلِّمَ الجَدِيدَ", "جَدِيدًا مُعَلِّمًا"], 0, "Indefinite, masculine, singular, accusative, noun first."),
-      ask("مِنَ المُعَلِّمِ …", ["الجَدِيدِ", "الجَدِيدَ", "الجَدِيدُ", "جَدِيدٍ"], 0, "The noun is definite and genitive, so the adjective is too."),
-      ask("The adjective in Arabic:", ["follows the noun", "precedes the noun", "is always accusative", "never agrees in case"], 0, "The noun comes first."),
+      ask("“A new teacher”, object of “I saw”:", ["مُعَلِّمًا جَدِيدًا", "مُعَلِّمٌ جَدِيدٌ", "المُعَلِّمَ الجَدِيدَ", "جَدِيدًا مُعَلِّمًا"], 0, "Indefinite, masculine, singular, منصوب, noun first."),
+      ask("مِنَ المُعَلِّمِ …", ["الجَدِيدِ", "الجَدِيدَ", "الجَدِيدُ", "جَدِيدٍ"], 0, "The noun is definite and مجرور, so the adjective is too."),
+      ask("The adjective in Arabic:", ["follows the noun", "precedes the noun", "is always منصوب", "never agrees in case"], 0, "The noun comes first."),
     ],
     paper: ask(
       "Choose the phrase.",
       ["أَخَوَانِ كَبِيرَانِ", "أَخَوَانِ كَبِيرَيْنِ", "كَبِيرَانِ أَخَوَانِ", "أَخَوَانٍ كَبِيرَانِ"],
       0,
-      "Nominative dual noun, so a nominative dual adjective, and the noun comes first.",
+      "مرفوع dual noun, so a مرفوع dual adjective, and the noun comes first.",
     ),
   },
   {
     id: "cram",
     n: "⧉",
-    title: "One-page revision",
-    titleAr: "وَرَقَةُ المُرَاجَعَةِ",
-    focus: "Read this once after the lessons, then sit the paper with it closed.",
+    title: "One-page summary",
+    titleAr: "الخُلاصَةُ",
+    focus: "Read this after the lessons. It gathers what you have just learned. Then sit the paper with it closed.",
     rules: [
       {
         title: "Numbers",
-        body: "1–2 agree and describe. 3–10 oppose; the noun is plural genitive. 11–12 agree in both halves; the noun is singular accusative. 13–19: first half opposes, second agrees; the noun is singular accusative. Tens have one form and decline like ون / ين; the noun is singular accusative. 100 and 1000 have one form; the noun is singular genitive. 12 declines in its first half only. 11 and 13–19 stay on fatḥa.",
+        body: "1–2 agree and describe. 3–10 oppose; the noun is plural مجرور. 11–12 agree in both halves; the noun is singular منصوب. 13–19: first half opposes, second agrees; the noun is singular منصوب. Tens have one form and decline like ون / ين; the noun is singular منصوب. 100 and 1000 have one form; the noun is singular مجرور. 12 declines in its first half only. 11 and 13–19 stay on fatḥa.",
       },
       {
         title: "Particles that look alike",
@@ -287,7 +287,7 @@ export const ARABIC2_PART4 = [
       },
       {
         title: "Case families",
-        body: "Diptote: no tanween, and fatḥa in the genitive, unless it has ال or is mudaaf. Sound feminine plural: kasra for accusative and genitive. Sound masculine plural and the tens: ون nominative, ين otherwise. Dual: ان nominative, ين otherwise. أب and أخ in idafa: waw, alif, yaa. إِنَّ and its sisters: accusative ism, nominative khabar. كَانَ، لَيْسَ، لَا يَزَالُ: nominative ism, accusative khabar. Adjective: follows, and matches definition, gender, number, and case.",
+        body: "Diptote: no tanween, and fatḥa in the مجرور, unless it has ال or is mudaaf. Sound feminine plural: kasra for منصوب and مجرور. Sound masculine plural and the tens: ون مرفوع, ين otherwise. Dual: ان مرفوع, ين otherwise. أب and أخ in idafa: waw, alif, yaa. إِنَّ and its sisters: منصوب ism, مرفوع khabar. كَانَ، لَيْسَ، لَا يَزَالُ: مرفوع ism, منصوب khabar. Adjective: follows, and matches definition, gender, number, and case.",
       },
     ],
     examples: [
@@ -296,9 +296,9 @@ export const ARABIC2_PART4 = [
     ],
     traps: ["Opening the paper on the first option that looks familiar. Name the rule, then choose."],
     checks: [
-      ask("Singular accusative noun belongs to:", ["11–99", "3–10", "100 and 1000", "1 and 2 only"], 0, "3–10 are plural genitive. 100 and 1000 are singular genitive."),
+      ask("Singular منصوب noun belongs to:", ["11–99", "3–10", "100 and 1000", "1 and 2 only"], 0, "3–10 are plural مجرور. 100 and 1000 are singular مجرور."),
       ask("The noon that never drops is:", ["the feminine plural noon", "the noon of يذهبون", "the noon of the dual", "noon al-wiqayah only"], 0, "يذهبن and تذهبن keep the noon in every mood."),
-      ask("A diptote after إِلَى, with no ال and no idafa, ends in:", ["a single fatḥa", "tanween kasra", "damma", "the dual ان"], 0, "That is the genitive of a diptote."),
+      ask("A diptote after إِلَى, with no ال and no idafa, ends in:", ["a single fatḥa", "tanween kasra", "damma", "the dual ان"], 0, "That is the مجرور of a diptote."),
     ],
     paper: ask(
       "Which sentence breaks a rule from this page?",

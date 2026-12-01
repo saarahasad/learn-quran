@@ -279,7 +279,7 @@ function ExamBody({ onOpenLesson, onFinish }) {
         <CourseLessonNav
           hasPrev
           hasNext
-          prevLabel="Revision sheet"
+          prevLabel="Summary"
           nextLabel="Retake"
           onPrev={() => onOpenLesson("cram")}
           onNext={() => {
@@ -298,7 +298,7 @@ function ExamBody({ onOpenLesson, onFinish }) {
         label={`Question ${step + 1} of ${total}`}
         title="Full paper"
         titleAr="الاختبار"
-        subtitle="One question from every lesson. The lessons stay in order, so a miss tells you exactly what to reread."
+        subtitle="One question from every lesson. The lessons stay in order, so a miss tells you exactly which lesson to open and learn again."
       />
       <div className="ar2-exam-top">
         <p className="ar2-kicker">Lesson {item.n}</p>

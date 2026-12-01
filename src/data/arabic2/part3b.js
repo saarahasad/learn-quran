@@ -10,11 +10,11 @@ export const ARABIC2_PART3B = [
     n: "25",
     title: "The dual in all three cases",
     titleAr: "إِعْرَابُ المُثَنَّى",
-    focus: "Nominative dual ends in انِ. Accusative and genitive end in ينِ.",
+    focus: "مرفوع dual ends in انِ. منصوب and مجرور end in ينِ.",
     rules: [
       {
         title: "The endings",
-        body: "A singular noun uses damma, fatḥa, and kasra. The dual does not. Nominative: كِتَابَانِ، أُخْتَانِ. Accusative: كِتَابَيْنِ، أُخْتَيْنِ. Genitive: كِتَابَيْنِ، أُخْتَيْنِ. أَيْنَ المُعَلِّمَانِ؟ رَأَيْتُ المُعَلِّمَيْنِ. سَلَّمْتُ عَلَى المُعَلِّمَيْنِ.",
+        body: "A singular noun uses damma, fatḥa, and kasra. The dual does not. مرفوع: كِتَابَانِ، أُخْتَانِ. منصوب: كِتَابَيْنِ، أُخْتَيْنِ. مجرور: كِتَابَيْنِ، أُخْتَيْنِ. أَيْنَ المُعَلِّمَانِ؟ رَأَيْتُ المُعَلِّمَيْنِ. سَلَّمْتُ عَلَى المُعَلِّمَيْنِ.",
       },
       {
         title: "One of the two",
@@ -22,20 +22,20 @@ export const ARABIC2_PART3B = [
       },
     ],
     examples: [
-      { ar: "أُرِيدُ رِيَالَيْنِ.", en: "I want two riyals. Accusative dual." },
-      { ar: "هٰذَانِ الرِّيَالانِ لِي.", en: "These two riyals are mine. Nominative dual." },
+      { ar: "أُرِيدُ رِيَالَيْنِ.", en: "I want two riyals. منصوب dual." },
+      { ar: "هٰذَانِ الرِّيَالانِ لِي.", en: "These two riyals are mine. مرفوع dual." },
     ],
     traps: ["Leaving انِ on a dual object. After a verb the ending is ينِ."],
     checks: [
-      ask("“I have two brothers” is:", ["لِي أَخَوَانِ", "لِي أَخَوَيْنِ", "لِي أَخَوَانٌ", "لِي أُخْتَانِ"], 0, "After لي the noun is nominative, so ان."),
-      ask("رَأَيْتُ …", ["طَالِبَيْنِ", "طَالِبَانِ", "طَالِبَيْنٌ", "طُلَّابَانِ"], 0, "Object, so the accusative dual."),
+      ask("“I have two brothers” is:", ["لِي أَخَوَانِ", "لِي أَخَوَيْنِ", "لِي أَخَوَانٌ", "لِي أُخْتَانِ"], 0, "After لي the noun is مرفوع, so ان."),
+      ask("رَأَيْتُ …", ["طَالِبَيْنِ", "طَالِبَانِ", "طَالِبَيْنٌ", "طُلَّابَانِ"], 0, "Object, so the منصوب dual."),
       ask("Feminine “one of them … and the other” is:", ["إِحْدَاهُمَا … وَالأُخْرَى", "أَحَدُهُمَا … وَالآخَرُ", "إِحْدَى … وَعِشْرُونَ", "هُمَا … وَأُخْرَى"], 0, "إحداهما والأخرى is the feminine pair."),
     ],
     paper: ask(
       "سَلَّمْتُ عَلَى …",
       ["المُدِيرَيْنِ", "المُدِيرَانِ", "المُدِيرِينَ", "المُدِيرَتَانِ"],
       0,
-      "After a preposition the dual is genitive, ending in ين. The last option is feminine nominative.",
+      "After a preposition the dual is مجرور, ending in ين. The last option is feminine مرفوع.",
     ),
   },
   {
@@ -124,19 +124,19 @@ export const ARABIC2_PART3B = [
     n: "28",
     title: "The sound masculine plural, and the tens",
     titleAr: "جَمْعُ المُذَكَّرِ وَأَلْفَاظُ العُقُودِ",
-    focus: "ونَ for nominative. ينَ for accusative and genitive. The tens use that same pattern for men and women.",
+    focus: "ونَ for مرفوع. ينَ for منصوب and مجرور. The tens use that same pattern for men and women.",
     rules: [
       {
         title: "The plural",
-        body: "خَرَجَ المُعَلِّمُونَ. رَأَيْتُ المُعَلِّمِينَ. ذَهَبْتُ إِلَى المُعَلِّمِينَ. Accusative and genitive share ينَ.",
+        body: "خَرَجَ المُعَلِّمُونَ. رَأَيْتُ المُعَلِّمِينَ. ذَهَبْتُ إِلَى المُعَلِّمِينَ. منصوب and مجرور share ينَ.",
       },
       {
         title: "20 to 90",
-        body: "عِشْرُونَ، ثَلَاثُونَ، أَرْبَعُونَ, up to تِسْعُونَ, decline like this plural, and they do not change for gender: عِشْرُونَ طَالِبًا، عِشْرُونَ طَالِبَةً. The noun is singular accusative. رَأَيْتُ عِشْرِينَ مُعَلِّمًا. اِشْتَرَيْتُهُ بِعِشْرِينَ رِيَالًا.",
+        body: "عِشْرُونَ، ثَلَاثُونَ، أَرْبَعُونَ, up to تِسْعُونَ, decline like this plural, and they do not change for gender: عِشْرُونَ طَالِبًا، عِشْرُونَ طَالِبَةً. The noun is singular منصوب. رَأَيْتُ عِشْرِينَ مُعَلِّمًا. اِشْتَرَيْتُهُ بِعِشْرِينَ رِيَالًا.",
       },
       {
         title: "21 to 29 with a feminine noun",
-        body: "21 uses إِحْدَى: إِحْدَى وَعِشْرُونَ طَالِبَةً. 22 uses the feminine dual: اِثْنَتَانِ وَعِشْرُونَ طَالِبَةً, and اِثْنَتَيْنِ وَعِشْرِينَ when accusative or genitive. 23 to 29 drop ة, because the noun is feminine: ثَلَاثٌ وَعِشْرُونَ طَالِبَةً. Two past verbs negated together take لَا: لَا أَكَلَ وَلَا شَرِبَ. A lam can name the author: المُوَطَّأُ لِلإِمَامِ مَالِكٍ.",
+        body: "21 uses إِحْدَى: إِحْدَى وَعِشْرُونَ طَالِبَةً. 22 uses the feminine dual: اِثْنَتَانِ وَعِشْرُونَ طَالِبَةً, and اِثْنَتَيْنِ وَعِشْرِينَ when منصوب or مجرور. 23 to 29 drop ة, because the noun is feminine: ثَلَاثٌ وَعِشْرُونَ طَالِبَةً. Two past verbs negated together take لَا: لَا أَكَلَ وَلَا شَرِبَ. A lam can name the author: المُوَطَّأُ لِلإِمَامِ مَالِكٍ.",
       },
     ],
     examples: [
@@ -145,18 +145,18 @@ export const ARABIC2_PART3B = [
     ],
     traps: [
       "ثَلَاثَةٌ وَعِشْرُونَ طَالِبَةً. Feminine nouns drop the ة from 3–9.",
-      "عِشْرُونَ طَالِبَاتٍ. The noun after a ten is singular accusative.",
+      "عِشْرُونَ طَالِبَاتٍ. The noun after a ten is singular منصوب.",
     ],
     checks: [
-      ask("“I saw the teachers” is:", ["رَأَيْتُ المُعَلِّمِينَ", "رَأَيْتُ المُعَلِّمُونَ", "رَأَيْتُ المُعَلِّمِينُ", "رَأَيْتُ المُعَلِّمَاتَ"], 0, "Sound masculine plural, accusative, ends in ين."),
-      ask("Forty female students, nominative:", ["أَرْبَعُونَ طَالِبَةً", "أَرْبَعُونَ طَالِبَاتٍ", "أَرْبَعَةٌ وَطَالِبَةً", "أَرْبَعِينَ طَالِبَةً"], 0, "The ten is nominative and has one form. The noun is singular accusative."),
-      ask("Twenty-three female students, nominative:", ["ثَلَاثٌ وَعِشْرُونَ طَالِبَةً", "ثَلَاثَةٌ وَعِشْرُونَ طَالِبَةً", "ثَلَاثَ عَشْرَةَ طَالِبَةً", "ثَلَاثٌ وَعِشْرُونَ طَالِبَاتٍ"], 0, "3–9 oppose the feminine noun, so no ة. The noun stays singular."),
+      ask("“I saw the teachers” is:", ["رَأَيْتُ المُعَلِّمِينَ", "رَأَيْتُ المُعَلِّمُونَ", "رَأَيْتُ المُعَلِّمِينُ", "رَأَيْتُ المُعَلِّمَاتَ"], 0, "Sound masculine plural, منصوب, ends in ين."),
+      ask("Forty female students, مرفوع:", ["أَرْبَعُونَ طَالِبَةً", "أَرْبَعُونَ طَالِبَاتٍ", "أَرْبَعَةٌ وَطَالِبَةً", "أَرْبَعِينَ طَالِبَةً"], 0, "The ten is مرفوع and has one form. The noun is singular منصوب."),
+      ask("Twenty-three female students, مرفوع:", ["ثَلَاثٌ وَعِشْرُونَ طَالِبَةً", "ثَلَاثَةٌ وَعِشْرُونَ طَالِبَةً", "ثَلَاثَ عَشْرَةَ طَالِبَةً", "ثَلَاثٌ وَعِشْرُونَ طَالِبَاتٍ"], 0, "3–9 oppose the feminine noun, so no ة. The noun stays singular."),
     ],
     paper: ask(
       "اِشْتَرَيْتُ الكِتَابَ بِـ … رِيَالًا. “seventy”",
       ["سَبْعِينَ", "سَبْعُونَ", "سَبْعَةٍ", "سَبْعِينَ رِيَالَاتٍ"],
       0,
-      "After ب the ten is genitive: ين. The counted noun is already رِيَالًا.",
+      "After ب the ten is مجرور: ين. The counted noun is already رِيَالًا.",
     ),
   },
   {
@@ -172,7 +172,7 @@ export const ARABIC2_PART3B = [
       },
       {
         title: "The counted noun",
-        body: "After 3–10 it is plural genitive: خَمْسَةُ كُتُبٍ. After 11–99 it is singular accusative: أَحَدَ عَشَرَ كَوْكَبًا، تِسْعَةٌ وَتِسْعُونَ سَيَّارَةً. After 100 and 1000 it is singular genitive: مِئَةُ طَالِبٍ، أَلْفُ رِيَالٍ.",
+        body: "After 3–10 it is plural مجرور: خَمْسَةُ كُتُبٍ. After 11–99 it is singular منصوب: أَحَدَ عَشَرَ كَوْكَبًا، تِسْعَةٌ وَتِسْعُونَ سَيَّارَةً. After 100 and 1000 it is singular مجرور: مِئَةُ طَالِبٍ، أَلْفُ رِيَالٍ.",
       },
       {
         title: "The number’s own case",
@@ -183,25 +183,25 @@ export const ARABIC2_PART3B = [
       headers: ["Range", "Gender", "The noun"],
       rows: [
         ["1–2", "agrees, adjective", "the noun’s own case"],
-        ["3–10", "opposite", "plural genitive"],
-        ["11–12", "both halves agree", "singular accusative"],
-        ["13–19", "first opposite, second agrees", "singular accusative"],
-        ["20–90", "one form", "singular accusative"],
-        ["100, 1000", "one form", "singular genitive"],
+        ["3–10", "opposite", "plural مجرور"],
+        ["11–12", "both halves agree", "singular منصوب"],
+        ["13–19", "first opposite, second agrees", "singular منصوب"],
+        ["20–90", "one form", "singular منصوب"],
+        ["100, 1000", "one form", "singular مجرور"],
       ],
     },
     examples: [
-      { ar: "عِنْدِي مِئَةُ رِيَالٍ، وَأَلْفُ دُولَارٍ.", en: "Singular genitive after 100 and 1000." },
-      { ar: "هٰذَا القَلَمُ بِخَمْسَةَ عَشَرَ رِيَالًا.", en: "The teen stays on fatḥa. The noun is singular accusative." },
-      { ar: "ذَهَبْتُ إِلَى اثْنَتَيْ عَشْرَةَ مَدِينَةً.", en: "12’s first half is genitive. The second half stays." },
+      { ar: "عِنْدِي مِئَةُ رِيَالٍ، وَأَلْفُ دُولَارٍ.", en: "Singular مجرور after 100 and 1000." },
+      { ar: "هٰذَا القَلَمُ بِخَمْسَةَ عَشَرَ رِيَالًا.", en: "The teen stays on fatḥa. The noun is singular منصوب." },
+      { ar: "ذَهَبْتُ إِلَى اثْنَتَيْ عَشْرَةَ مَدِينَةً.", en: "12’s first half is مجرور. The second half stays." },
     ],
     traps: [
       "One rule for every number. Say the range before you choose the vowel.",
-      "مِئَةُ طَالِبًا. After 100 the noun is genitive: طَالِبٍ.",
+      "مِئَةُ طَالِبًا. After 100 the noun is مجرور: طَالِبٍ.",
     ],
     checks: [
-      ask("After أَلْف the noun is:", ["singular genitive", "plural genitive", "singular accusative", "dual"], 0, "100 and 1000 take a singular genitive."),
-      ask("“I want fifteen riyals” — the number is:", ["built on fatḥa, and it does not change", "nominative because riyals are the point", "a sound plural", "an adjective"], 0, "13–19 do not decline. 12 is the exception."),
+      ask("After أَلْف the noun is:", ["singular مجرور", "plural مجرور", "singular منصوب", "dual"], 0, "100 and 1000 take a singular مجرور."),
+      ask("“I want fifteen riyals” — the number is:", ["built on fatḥa, and it does not change", "مرفوع because riyals are the point", "a sound plural", "an adjective"], 0, "13–19 do not decline. 12 is the exception."),
       ask("مِئَتَا كِتَابٍ drops the noon because:", ["the dual is mudaaf", "200 is a diptote", "books are feminine", "the sentence is a question"], 0, "A dual mudaaf drops ن, like اثنا."),
     ],
     paper: ask(
@@ -213,7 +213,7 @@ export const ARABIC2_PART3B = [
         "خَمْسَةُ سَيَّارَاتًا / اِثْنَا عَشَرَ طَالِبٍ / مِئَةِ دُولَارٍ",
       ],
       0,
-      "Feminine 5 has no ة and a plural genitive. 11 masculine agrees and takes a singular accusative. 100 takes a singular genitive.",
+      "Feminine 5 has no ة and a plural مجرور. 11 masculine agrees and takes a singular منصوب. 100 takes a singular مجرور.",
     ),
   },
 ];
