@@ -6,6 +6,7 @@ import { TARBIYAH2_META } from "./tarbiyah2Course.js";
 import { TAFSIR2_META } from "./tafsir2Course.js";
 import { HADITH2_META } from "./hadith2Course.js";
 import { SEERAH2_META } from "./seerah2Course.js";
+import { ARABIC2_META } from "./arabic2Course.js";
 
 /** Top-level platform metadata. */
 export const LEARN_ISLAM = {
@@ -114,6 +115,19 @@ export const COURSE_CATALOG = [
     topics: SEERAH2_META.topics,
   },
   {
+    id: ARABIC2_META.id,
+    name: ARABIC2_META.name,
+    nameAr: ARABIC2_META.nameAr,
+    tagline: ARABIC2_META.tagline,
+    description: ARABIC2_META.description,
+    available: true,
+    path: ARABIC2_META.path,
+    category: ARABIC2_META.category,
+    meta: ARABIC2_META.meta,
+    accent: ARABIC2_META.accent,
+    topics: ARABIC2_META.topics,
+  },
+  {
     id: "ajrumiyyah",
     name: "Al-Ajrumiyyah",
     nameAr: "الْمُقَدِّمَةُ الْآجُرُّومِيَّةُ",
@@ -140,6 +154,7 @@ export const COURSE_THEME_BY_ID = {
   "tafsir-2": { number: 8, color: "#0891B2" },
   "hadith-2": { number: 9, color: "#0369A1" },
   "seerah-2": { number: 10, color: "#9F2D55" },
+  "arabic-2": { number: 11, color: "#1B4F72" },
 };
 
 /** @deprecated Use COURSE_THEME_BY_ID[courseId].color */
@@ -259,6 +274,16 @@ const LANDING_CARDS = {
     posterLine: "Ash-Shama’il an-Nabawiyah",
     blurb:
       "The Prophet’s Biography — characteristics, appearance, manners, clothing, worship, and legacy.",
+  },
+  "arabic-2": {
+    format: "course",
+    name: "Arabic Language 2",
+    nameAr: "اللغة العربية",
+    school: "Zad Academy · Arabic Language Semester 2",
+    posterKicker: "Arabic",
+    posterLine: "Numbers, verbs, and endings",
+    blurb:
+      "Semester 2 grammar, lesson by lesson: the numbers, diptotes, the verb and its moods, and a full practice paper.",
   },
   ajrumiyyah: {
     format: "course",

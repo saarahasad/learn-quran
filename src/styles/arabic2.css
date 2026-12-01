@@ -1,0 +1,290 @@
+@font-face {
+  font-family: "KFGQPC Uthman Taha Naskh";
+  src: url("https://raw.githubusercontent.com/mustafa0x/qpc-fonts/f93bf5f3/various-woff2/UthmanTN1B%20Ver10.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "KFGQPC Uthman Taha Naskh";
+  src: url("https://raw.githubusercontent.com/mustafa0x/qpc-fonts/f93bf5f3/various-woff2/UthmanTN1%20Ver10.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.ar2-lesson {
+  --ar2-uthman: "KFGQPC Uthman Taha Naskh", "Scheherazade New", serif;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 820px;
+}
+
+.ar2-lesson .course-lesson-title-ar {
+  font-family: var(--ar2-uthman);
+  font-size: 2.15rem;
+  line-height: 1.9;
+  color: var(--course-color, #1b4f72);
+}
+
+.ar2-focus,
+.ar2-rule,
+.ar2-table-wrap,
+.ar2-examples,
+.ar2-trap,
+.ar2-check,
+.ar2-result {
+  background: #fff;
+  border: 1px solid rgba(27, 54, 84, 0.1);
+  border-radius: 18px;
+  padding: 14px 16px;
+}
+
+.ar2-focus {
+  background: color-mix(in srgb, var(--course-color, #1b4f72) 7%, #fff);
+  border-color: color-mix(in srgb, var(--course-color, #1b4f72) 22%, #fff);
+}
+
+.ar2-kicker {
+  margin: 0 0 8px;
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--course-color, #1b4f72);
+}
+
+.ar2-rule h3,
+.ar2-result h3 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+  font-weight: 720;
+}
+
+.ar2-beat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 0 2px;
+}
+
+.ar2-beat + .ar2-beat {
+  border-top: 1px solid rgba(27, 54, 84, 0.08);
+}
+
+.ar2-plate {
+  font-family: var(--ar2-uthman);
+  font-size: 2rem;
+  line-height: 2.15;
+  direction: rtl;
+  text-align: center;
+  margin: 0;
+  color: #10283c;
+}
+
+.ar2-gloss,
+.ar2-why,
+.ar2-focus .ar2-gloss {
+  margin: 0;
+  color: #3d4c5a;
+  font-size: 1rem;
+  line-height: 2.15;
+}
+
+.ar2-inline {
+  font-family: var(--ar2-uthman);
+  font-size: 1.55em;
+  line-height: 1.15;
+  unicode-bidi: isolate;
+  display: inline-block;
+  vertical-align: middle;
+  color: #10283c;
+  background: #f3eee4;
+  border-radius: 8px;
+  padding: 0 0.22em 0.04em;
+  margin-inline: 0.06em;
+}
+
+.ar2-examples {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+.ar2-ex {
+  margin: 0;
+  background: #fbf6ee;
+  border: 1px solid rgba(168, 124, 52, 0.28);
+  border-radius: 18px;
+  padding: 8px 16px 12px;
+}
+
+.ar2-ex .ar2-plate {
+  font-size: 2.15rem;
+}
+
+.ar2-trap {
+  background: #fff8ef;
+  border-color: rgba(184, 112, 28, 0.28);
+}
+
+.ar2-trap .ar2-kicker {
+  color: #8a5a12;
+}
+
+.ar2-table-wrap {
+  overflow-x: auto;
+  padding: 6px 8px 10px;
+}
+
+.ar2-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.ar2-table th,
+.ar2-table td {
+  text-align: center;
+  padding: 10px 8px;
+  border-bottom: 1px solid rgba(27, 54, 84, 0.1);
+  vertical-align: middle;
+}
+
+.ar2-table th {
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #5c6b78;
+}
+
+.ar2-table td:lang(ar) {
+  font-family: var(--ar2-uthman);
+  font-size: 1.65rem;
+  line-height: 2;
+  direction: rtl;
+  background: #f7f3ea;
+}
+
+.ar2-check {
+  border: 0;
+  margin: 0;
+  min-inline-size: 0;
+}
+
+.ar2-ask .ar2-beat {
+  padding-top: 0;
+}
+
+.ar2-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.ar2-options.is-arabic {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.ar2-opt {
+  text-align: start;
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(27, 54, 84, 0.16);
+  background: #fff;
+  padding: 10px 12px;
+  cursor: pointer;
+  line-height: 1.45;
+}
+
+.ar2-opt-ar {
+  font-family: var(--ar2-uthman);
+  font-size: 1.7rem;
+  line-height: 2;
+  text-align: center;
+  padding: 6px 10px 8px;
+}
+
+.ar2-opt:hover:not(:disabled) {
+  border-color: var(--course-color, #1b4f72);
+}
+
+.ar2-opt:disabled {
+  cursor: default;
+}
+
+.ar2-opt.is-picked {
+  border-color: var(--course-color, #1b4f72);
+  background: color-mix(in srgb, var(--course-color, #1b4f72) 8%, #fff);
+}
+
+.ar2-opt.is-right {
+  background: #e7f6ec;
+  border-color: #1f8a4c;
+}
+
+.ar2-opt.is-wrong {
+  background: #fdecec;
+  border-color: #c24545;
+}
+
+.ar2-why {
+  margin-top: 10px;
+}
+
+.ar2-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ar2-exam-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+}
+
+.ar2-bar {
+  height: 8px;
+  border-radius: 99px;
+  background: rgba(27, 54, 84, 0.1);
+  overflow: hidden;
+}
+
+.ar2-bar > span {
+  display: block;
+  height: 100%;
+  background: var(--course-color, #1b4f72);
+}
+
+.ar2-miss {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(27, 54, 84, 0.1);
+}
+
+@media (max-width: 700px) {
+  .ar2-plate,
+  .ar2-ex .ar2-plate {
+    font-size: 1.7rem;
+    line-height: 2;
+  }
+
+  .ar2-options.is-arabic {
+    grid-template-columns: 1fr;
+  }
+
+  .ar2-lesson .course-lesson-title-ar {
+    font-size: 1.7rem;
+  }
+}

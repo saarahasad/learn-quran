@@ -5,6 +5,7 @@ import { TARBIYAH2_STUDY_LESSONS } from "../data/tarbiyah2Course.js";
 import { TAFSIR2_STUDY_LESSONS } from "../data/tafsir2Course.js";
 import { HADITH2_STUDY_LESSONS } from "../data/hadith2Course.js";
 import { SEERAH2_STUDY_LESSONS } from "../data/seerah2Course.js";
+import { ARABIC2_STUDY_LESSONS } from "../data/arabic2Course.js";
 import { FIQH_LESSONS } from "../data/fiqhCourse.js";
 import { getAvailableLandingCourses, LANDING_FORMATS } from "../data/platform.js";
 import { TARBIYAH_CHAPTERS } from "../data/tarbiyahCourse.js";
@@ -23,6 +24,7 @@ const COURSE_LESSON_IDS = {
   "tafsir-2": TAFSIR2_STUDY_LESSONS.map((lesson) => lesson.id),
   "hadith-2": HADITH2_STUDY_LESSONS.map((lesson) => lesson.id),
   "seerah-2": SEERAH2_STUDY_LESSONS.map((lesson) => lesson.id),
+  "arabic-2": ARABIC2_STUDY_LESSONS.map((lesson) => lesson.id),
 };
 
 function coverUrl(file) {
