@@ -14,11 +14,11 @@ export const ARABIC2_PART3 = [
     rules: [
       {
         title: "How it is built",
-        body: "Start from تَكْتُبُ, you write. Drop the ت and drop the final damma, and you are left with كْتُبْ. That cannot be a word, because it starts on a sukoon. So Arabic adds a hamzat al-wasl, a helping alif: اُكْتُبْ. Look at the second letter of what is left. If that letter has a damma, the helping hamza has a damma. Otherwise the hamza has a kasra: اِذْهَبْ and اِجْلِسْ. Do not write a hamza on that alif. It is wasl, not a real hamza. At the start of a sentence you pronounce it. After another word you still write it, but you do not pronounce it.",
+        body: "Command: drop the present ت and the final damma, then add hamzat al-wasl if the word would start on sukoon.\nتَكْتُبُ becomes اُكْتُبْ. Second letter has damma, so the hamza has damma.\nOtherwise the hamza has kasra: اِذْهَبْ، اِجْلِسْ.\nDo not write a hamza on that alif. Pronounce it only at the start of speech.",
       },
       {
         title: "Three extras",
-        body: "تَأْكُلُ and تَأْخُذُ lose the hamza as well as the ت. The commands are simply كُلْ and خُذْ. If the next word begins with hamzat al-wasl, the command’s last letter takes a kasra so two sukoons do not meet: اُكْتُبِ الدَّرْسَ. فَإِنَّ means for indeed. You can say اِفْتَحِ النَّافِذَةَ فَإِنَّ الغُرْفَةَ مُظْلِمَةٌ, open the window, for the room is dark. A mubtada is normally definite. After a question it may be indefinite: أَفِي البَيْتِ رَجُلٌ؟, is there a man in the house?",
+        body: "أَكَلَ and أَخَذَ drop the hamza in the command: كُلْ، خُذْ.\nBefore hamzat al-wasl, the last letter takes kasra: اُكْتُبِ الدَّرْسَ.\nفَإِنَّ means for indeed.\nAfter a question, the starting noun may be indefinite: أَفِي البَيْتِ رَجُلٌ؟",
       },
     ],
     examples: [
@@ -50,11 +50,11 @@ export const ARABIC2_PART3 = [
     rules: [
       {
         title: "Two uses of لَا",
-        body: "Prohibition is an order not to do something, and it is said to the person in front of you. It cuts the final vowel: لَا تَكْتُبْ, do not write. Ordinary negation leaves the damma: لَا أَفْهَمُ الفَرَنْسِيَّةَ, I do not understand French. On the verbs that end in noon, prohibition drops that noon: لَا تَذْهَبُوا, do not go, you men, and لَا تَذْهَبِي, do not go, you woman. The feminine plural noon stays: لَا تَذْهَبْنَ. Before a word with ال, the jussive takes a kasra so you can pronounce it: لَا تَعْبُدِ الشَّيْطَانَ.",
+        body: "لَا plus sukoon means do not. لَا plus damma means does not.\nلَا تَكْتُبْ do not write. لَا أَفْهَمُ I do not understand.\nProhibition drops the noon: لَا تَذْهَبُوا، لَا تَذْهَبِي.\nThe feminine plural noon stays: لَا تَذْهَبْنَ.\nBefore ال the jussive takes kasra: لَا تَعْبُدِ الشَّيْطَانَ.",
       },
       {
         title: "Almost, and only",
-        body: "كَادَ means the action nearly happened and did not. كَادَ الطِّفْلُ يَضْحَكُ means the child almost laughed. إِنَّمَا means only. It restricts the sentence: إِنَّمَا أَنْظُرُ إِلَى الصُّوَرِ, I am only looking at the pictures. When two hamzas would sit together, they join into one long alif: أَأْخُذُ becomes آخُذُ.",
+        body: "كَادَ means almost, and it did not happen: كَادَ الطِّفْلُ يَضْحَكُ.\nإِنَّمَا means only.\nTwo hamzas join into one long alif: أَأْخُذُ becomes آخُذُ.",
       },
     ],
     examples: [
@@ -83,15 +83,15 @@ export const ARABIC2_PART3 = [
     rules: [
       {
         title: "يُرِيدُ",
-        body: "A normal present prefix has a fatḥa: يَذْهَبُ. The prefix takes a damma when the past of that verb has four letters. أَرَادَ, he wanted, is four letters, so the present is يُرِيدُ, he wants. The past with you and with I is أَرَدْتَ and أَرَدْتُ. The middle alif drops once an ending with a vowel is added.",
+        body: "A four-letter past gives the present prefix a damma.\nأَرَادَ is four letters, so the present is يُرِيدُ.\nWith a vowelled ending the middle alif drops: أَرَدْتَ، أَرَدْتُ.",
       },
       {
         title: "Three kinds of مَا",
-        body: "The same word ما does three jobs, and the sentence tells you which one. It can ask: مَا اسْمُكَ؟, what is your name? It can negate a past verb: مَا أَكَلْتُ شَيْئًا, I did not eat anything. It can mean that which: أَشْرَبُ مَا تَشْرَبُ, I drink that which you drink. If you read every ما as a question, two of these sentences will not make sense.",
+        body: "مَا has three jobs. The sentence tells you which.\nQuestion: مَا اسْمُكَ؟\nPast negation: مَا أَكَلْتُ شَيْئًا.\nThat which: أَشْرَبُ مَا تَشْرَبُ.",
       },
       {
         title: "Colours, ذُو, and two Umars",
-        body: "The feminine of an أفعل colour is not a ة. It is the pattern فَعْلَاء. White is أَبْيَضُ and بَيْضَاءُ. Black is أَسْوَدُ and سَوْدَاءُ. Red is أَحْمَرُ and حَمْرَاءُ. Yellow is أَصْفَرُ and صَفْرَاءُ. These are diptotes, so they take no tanween. The منصوب of ذو is ذا: رَأَيْتُ رَجُلًا ذَا عِلْمٍ, I saw a man of knowledge. آخر is the masculine other, and أخرى is the feminine. Names on the pattern فُعَل are diptotes: عُمَرُ. عَمْرٌو is a different name. Its waw is written and not pronounced, and this name does take tanween. A badl is a second noun for the same person, and it takes the same case as the first: جَاءَ أَخُوكَ مُحَمَّدٌ, your brother Muhammad came. المصحف is the written copy. القرآن is the revelation itself.",
+        body: "A colour’s feminine is فَعْلَاء, and it is a diptote.\nأَبْيَضُ بَيْضَاءُ. أَسْوَدُ سَوْدَاءُ. أَحْمَرُ حَمْرَاءُ. أَصْفَرُ صَفْرَاءُ.\nمنصوب of ذُو is ذَا: رَأَيْتُ رَجُلًا ذَا عِلْمٍ.\nآخَر masculine, أُخْرَى feminine. فُعَل names are diptotes: عُمَرُ.\nعَمْرٌو has a silent waw and does take tanween.\nA badl is the same person, same case: جَاءَ أَخُوكَ مُحَمَّدٌ.\nالمصحف is the written copy. القرآن is the revelation.",
       },
     ],
     examples: [
@@ -120,15 +120,15 @@ export const ARABIC2_PART3 = [
     rules: [
       {
         title: "The interpreted masdar",
-        body: "أُرِيدُ أَنْ أَذْهَبَ means I want to go. You can hear it as أُرِيدُ الذَّهَابَ, I want the going. أن plus the verb is standing where a masdar, the name of the action, would stand. That is why the verb is not in its ordinary damma. The fatḥa is the subjunctive. أن plus the verb can sit where a noun would be مرفوع, where a noun would be منصوب, or where a noun would be مجرور.",
+        body: "أَنْ plus a present verb means the action, and the verb takes fatḥa.\nأُرِيدُ أَنْ أَذْهَبَ is heard as أُرِيدُ الذَّهَابَ.\nThat phrase can stand where a noun would be مرفوع, منصوب, or مجرور.",
       },
       {
         title: "In order to",
-        body: "أَدْرُسُ العَرَبِيَّةَ لِأَفْهَمَ القُرْآنَ means I study Arabic in order to understand the Quran. The lam means in order to, and أن is understood after it even though you do not write أن. The verb still takes the fatḥa. يمكن means it is possible, and it needs an object. The أن phrase is its subject: أَيُمْكِنُنِي أَنْ أَجْلِسَ هُنَا؟, is it possible for me to sit here? أَرْجُو means I hope, and what you hope is usually an أن phrase.",
+        body: "The lam of “in order to” also puts fatḥa on the verb. أَنْ is understood.\nأَدْرُسُ العَرَبِيَّةَ لِأَفْهَمَ القُرْآنَ.\nيُمْكِنُ needs an object. The أَنْ phrase is its subject.\nأَرْجُو I hope, usually followed by أَنْ.",
       },
       {
         title: "The verb and a feminine subject",
-        body: "A real feminine, a woman or a female animal, forces the verb to be feminine: جَاءَتْ فَاطِمَةُ. A thing is different. If the verb comes first, you may use the masculine even when the noun is grammatically feminine: بَقِيَ ثَلَاثُ دَقَائِقَ, three minutes remained, and you may say either خَرَجَتِ السَّيَّارَةُ or خَرَجَ السَّيَّارَةُ. The seasons are الرَّبِيع, الصَّيْف, الخَرِيف, and الشِّتَاء. The present of رأى, he saw, drops a letter: يَرَى, تَرَى, أَرَى, نَرَى. منذ means since, and it is only for time. The noun after it is مجرور: مَا رَأَيْتُهُ مُنْذُ السَّبْتِ, I have not seen him since Saturday.",
+        body: "A real feminine forces a feminine verb: جَاءَتْ فَاطِمَةُ.\nA thing, verb first, may stay masculine: بَقِيَ ثَلَاثُ دَقَائِقَ. خَرَجَ السَّيَّارَةُ or خَرَجَتِ.\nSeasons: الرَّبِيع، الصَّيْف، الخَرِيف، الشِّتَاء.\nPresent of رَأَى: يَرَى، تَرَى، أَرَى، نَرَى.\nمُنْذُ is for time only. The noun after it is مجرور.",
       },
     ],
     examples: [
@@ -157,11 +157,11 @@ export const ARABIC2_PART3 = [
     rules: [
       {
         title: "The noon",
-        body: "يَذْهَبُ, تَذْهَبُ, أَذْهَبُ, and نَذْهَبُ show the subjunctive with a fatḥa: أَنْ يَذْهَبَ. The forms that end in the indicative noon show it by losing that noon: أَنْ يَذْهَبُوا, أَنْ تَذْهَبُوا, and أَنْ تَذْهَبِي. The noon of يَذْهَبْنَ and تَذْهَبْنَ, the women, is a different noon. It stays in every mood. أَلَّا is just أن and لا written together: أَرْجُو أَلَّا تَأْخُذَ هٰذَا, I hope that you do not take this.",
+        body: "Subjunctive: fatḥa on the damma-verbs, and the noon drops on the five verbs.\nأَنْ يَذْهَبَ. أَنْ يَذْهَبُوا. أَنْ تَذْهَبِي.\nThe women’s noon never drops: يَذْهَبْنَ، تَذْهَبْنَ.\nأَلَّا is أَنْ plus لَا.",
       },
       {
         title: "كُلّ، كَـ, and يَا أَيُّهَا",
-        body: "The kaf that means like is a preposition: هٰذَا البَيْتُ كَالمَسْجِدِ, this house is like the mosque. A preposition cannot take a pronoun stuck to it in this pattern, so you do not say كه. You say أَنَا مِثْلُهُ, I am like him. كل means all, and it agrees with the word it emphasises. If the students are مرفوع, كل is مرفوع: حَضَرَ الطُّلَّابُ كُلُّهُمْ. If they are منصوب, كل is منصوب: رَأَيْتُ الطُّلَّابَ كُلَّهُمْ. When you call a noun that already has ال, you cannot put يا straight on it. You say يَا أَيُّهَا الطَّالِبُ or, for a woman, يَا أَيَّتُهَا الطَّالِبَةُ. Three little words name a feeling or a response. آهِ means I am in pain. أُفٍّ means I am annoyed. آمِينَ means answer, amen.",
+        body: "The kaf of “like” cannot take a pronoun. Say مِثْلُهُ, not كَهُ.\nكُلُّ agrees with the word it emphasises: كُلُّهُمْ مرفوع, كُلَّهُمْ منصوب.\nA noun with ال is called with يَا أَيُّهَا, or يَا أَيَّتُهَا for a woman.\nآهِ pain. أُفٍّ annoyance. آمِينَ amen.",
       },
     ],
     examples: [
@@ -190,11 +190,11 @@ export const ARABIC2_PART3 = [
     rules: [
       {
         title: "Three particles",
-        body: "مَا دَرَسْتُ means I did not study. The verb is past. لَا أَدْرُسُ means I do not study. The verb is present and keeps its damma. لَنْ أَدْرُسَ means I will not study. The verb is present in form, but the time is future, and the ending is a fatḥa, the subjunctive. After لن the noon of the five verbs drops, just as it does after أن. You never put س and لن on the same verb. لن already means the future, so س would be saying it twice.",
+        body: "مَا negates the past. لَا negates the present. لَنْ negates the future and puts fatḥa on the verb.\nمَا دَرَسْتُ. لَا أَدْرُسُ. لَنْ أَدْرُسَ.\nAfter لَنْ the noon of the five verbs drops.\nNever put س and لَنْ on the same verb.",
       },
       {
         title: "Never",
-        body: "أَبَدًا strengthens a future negation. It means never, from now on: لَنْ أَشْرَبَ الخَمْرَ أَبَدًا, I will never drink wine. قَطُّ strengthens a past negation. It is built on a damma and does not change: مَا كَتَبْتُ إِلَيْهِ قَطُّ, I have never written to him. Use قط with the past and أبدًا with the future. If you swap them, the sentence sounds wrong.",
+        body: "أَبَدًا is never, for the future. قَطُّ is never, for the past.\nلَنْ أَشْرَبَ الخَمْرَ أَبَدًا.\nمَا كَتَبْتُ إِلَيْهِ قَطُّ. قَطُّ is built on damma.",
       },
     ],
     examples: [

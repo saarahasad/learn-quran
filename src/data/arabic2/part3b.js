@@ -14,11 +14,11 @@ export const ARABIC2_PART3B = [
     rules: [
       {
         title: "The endings",
-        body: "A singular noun uses damma, fatḥa, and kasra. The dual does not. مرفوع: كِتَابَانِ، أُخْتَانِ. منصوب: كِتَابَيْنِ، أُخْتَيْنِ. مجرور: كِتَابَيْنِ، أُخْتَيْنِ. أَيْنَ المُعَلِّمَانِ؟ رَأَيْتُ المُعَلِّمَيْنِ. سَلَّمْتُ عَلَى المُعَلِّمَيْنِ.",
+        body: "Dual: ان when مرفوع. ين when منصوب or مجرور.\nمرفوع: كِتَابَانِ، أُخْتَانِ.\nمنصوب and مجرور: كِتَابَيْنِ، أُخْتَيْنِ.\nأَيْنَ المُعَلِّمَانِ؟ رَأَيْتُ المُعَلِّمَيْنِ. سَلَّمْتُ عَلَى المُعَلِّمَيْنِ.",
       },
       {
         title: "One of the two",
-        body: "Masculine: أَحَدُهُمَا … وَالآخَرُ. Feminine: إِحْدَاهُمَا … وَالأُخْرَى. لِي أَخَوَانِ، أَحَدُهُمَا طَبِيبٌ وَالآخَرُ مُهَنْدِسٌ. لِي أُخْتَانِ، إِحْدَاهُمَا مُعَلِّمَةٌ وَالأُخْرَى مُمَرِّضَةٌ.",
+        body: "One of the two, then the other.\nMasculine: أَحَدُهُمَا … وَالآخَرُ.\nFeminine: إِحْدَاهُمَا … وَالأُخْرَى.",
       },
     ],
     examples: [
@@ -47,15 +47,15 @@ export const ARABIC2_PART3B = [
     rules: [
       {
         title: "What لَمْ does",
-        body: "لَمْ يَذْهَبْ means “he did not go”. It does two things: the time becomes past, and the verb is jussive. The four damma-verbs drop the damma: لَمْ يَذْهَبْ، لَمْ تَذْهَبْ، لَمْ أَذْهَبْ، لَمْ نَذْهَبْ. The five-verb noon drops: لَمْ يَذْهَبُوا، لَمْ تَذْهَبِي. Nothing changes in يَذْهَبْنَ and تَذْهَبْنَ. Before hamzat al-wasl, add kasra: لَمْ يَكْتُبِ الطَّالِبُ.",
+        body: "لَمْ makes a past negative, and the verb is jussive.\nDamma drops: لَمْ يَذْهَبْ، لَمْ تَذْهَبْ، لَمْ أَذْهَبْ، لَمْ نَذْهَبْ.\nThe five-verb noon drops: لَمْ يَذْهَبُوا، لَمْ تَذْهَبِي.\nWomen’s noon stays: يَذْهَبْنَ، تَذْهَبْنَ.\nBefore hamzat al-wasl, add kasra: لَمْ يَكْتُبِ الطَّالِبُ.",
       },
       {
         title: "لَمَّا",
-        body: "لَمَّا is also jussive and also past, with the meaning “he has not done it yet”: لَمَّا أَشْرَبِ القَهْوَةَ. The verb may be dropped in the answer: هَلْ رَجَعَ أَبُوكَ؟ لَمَّا. Use لَمَّا, not a colloquial “not yet”.",
+        body: "لَمَّا means not yet. It is jussive, and the time is past.\nلَمَّا أَشْرَبِ القَهْوَةَ.\nThe verb may be left out in the answer: هَلْ رَجَعَ أَبُوكَ؟ لَمَّا.",
       },
       {
         title: "The three moods",
-        body: "Indicative: damma, or the noon stays. Nothing is forcing the verb. Subjunctive: fatḥa, or the noon drops, after أَنْ، لَنْ، and the lam of purpose. Jussive: sukoon, or the noon drops, after لَمْ، لَمَّا، and the لَا of prohibition. The difference between subjunctive and jussive shows on the four damma-verbs. On the noon-verbs both moods just drop the noon.",
+        body: "Three moods. Learn the sign, then the word that causes it.\nIndicative: damma, or the noon stays.\nSubjunctive: fatḥa, or the noon drops. After أَنْ، لَنْ, and “in order to”.\nJussive: sukoon, or the noon drops. After لَمْ، لَمَّا, and prohibition.\nOn the noon-verbs, subjunctive and jussive look the same.",
       },
     ],
     table: {
@@ -95,11 +95,11 @@ export const ARABIC2_PART3B = [
     rules: [
       {
         title: "Three kinds",
-        body: "A noun names something and can take tanween, ال, or a preposition: كِتَابٌ، المَدْرَسَةُ. A verb takes time and a subject: كَتَبَ، يَكْتُبُ، اُكْتُبْ. A particle needs another word and has no tense of its own: فِي، مِنْ، هَلْ، لَمْ، وَ. A nominal sentence starts with a noun. A verbal sentence starts with a verb.",
+        body: "Every word is a noun, a verb, or a particle.\nNoun: names something. Can take tanween, ال, or a preposition.\nVerb: has a time and a doer. كَتَبَ، يَكْتُبُ، اُكْتُبْ.\nParticle: needs another word, and has no tense of its own.",
       },
       {
         title: "Two expressions",
-        body: "مَا عِنْدِي قَلَمٌ وَلَا كِتَابٌ means “I have neither a pen nor a book”. مَهْلًا means “wait” or “take it easy”. The feminine plural relatives are اللَّاتِي and اللَّائِي.",
+        body: "مَا … وَلَا means neither … nor.\nمَا عِنْدِي قَلَمٌ وَلَا كِتَابٌ.\nمَهْلًا means wait.\nFeminine plural relatives: اللَّاتِي and اللَّائِي.",
       },
     ],
     examples: [
@@ -124,28 +124,28 @@ export const ARABIC2_PART3B = [
     n: "28",
     title: "The sound masculine plural, and the tens",
     titleAr: "جَمْعُ المُذَكَّرِ وَأَلْفَاظُ العُقُودِ",
-    focus: "ونَ for مرفوع. ينَ for منصوب and مجرور. The tens use that same pattern for men and women.",
+    focus: "A sound masculine plural ends in ون when it is مرفوع, and in ين when it is منصوب or مجرور. Twenty, thirty, and the other tens copy that same ending, and they use one form for men and for women.",
     rules: [
       {
         title: "The plural",
-        body: "خَرَجَ المُعَلِّمُونَ. رَأَيْتُ المُعَلِّمِينَ. ذَهَبْتُ إِلَى المُعَلِّمِينَ. منصوب and مجرور share ينَ.",
+        body: "Sound masculine plural: ون when مرفوع. ين when منصوب or مجرور.\nخَرَجَ المُعَلِّمُونَ.\nرَأَيتُ المُعَلِّمِينَ. ذَهَبْتُ إِلَى المُعَلِّمِينَ.\nThere is no fatḥa and no kasra on this plural. ون or ين is the whole sign.",
       },
       {
         title: "20 to 90",
-        body: "عِشْرُونَ، ثَلَاثُونَ، أَرْبَعُونَ, up to تِسْعُونَ, decline like this plural, and they do not change for gender: عِشْرُونَ طَالِبًا، عِشْرُونَ طَالِبَةً. The noun is singular منصوب. رَأَيْتُ عِشْرِينَ مُعَلِّمًا. اِشْتَرَيْتُهُ بِعِشْرِينَ رِيَالًا.",
+        body: "20 to 90 use one form for both genders, and they decline like ون and ين.\nمرفوع عِشْرُونَ. منصوب and مجرور عِشْرِينَ.\nThe noun after the ten is one word, منصوب: عِشْرُونَ طَالِبًا، عِشْرُونَ طَالِبَةً.\nYou saw them: رَأَيْتُ عِشْرِينَ مُعَلِّمًا.\nAfter a preposition the ten is مجرور, and the noun stays منصوب: بِعِشْرِينَ رِيَالًا.",
       },
       {
         title: "21 to 29 with a feminine noun",
-        body: "21 uses إِحْدَى: إِحْدَى وَعِشْرُونَ طَالِبَةً. 22 uses the feminine dual: اِثْنَتَانِ وَعِشْرُونَ طَالِبَةً, and اِثْنَتَيْنِ وَعِشْرِينَ when منصوب or مجرور. 23 to 29 drop ة, because the noun is feminine: ثَلَاثٌ وَعِشْرُونَ طَالِبَةً. Two past verbs negated together take لَا: لَا أَكَلَ وَلَا شَرِبَ. A lam can name the author: المُوَطَّأُ لِلإِمَامِ مَالِكٍ.",
+        body: "21 and 22 agree. From 23 the first half takes the opposite look.\nFeminine 21: إِحْدَى وَعِشْرُونَ طَالِبَةً.\nFeminine 22 مرفوع: اِثْنَتَانِ وَعِشْرُونَ. منصوب or مجرور: اِثْنَتَيْنِ وَعِشْرِينَ.\nFeminine 23 to 29 drop ة: ثَلَاثٌ وَعِشْرُونَ طَالِبَةً.\nThe noun stays one word, منصوب.\nTwo past verbs negated together use لَا: لَا أَكَلَ وَلَا شَرِبَ.",
       },
     ],
     examples: [
-      { ar: "فِي القَاعَةِ ثَلَاثُونَ طَالِبَةً.", en: "Thirty female students. The ten does not change gender." },
-      { ar: "نَجَحَتْ إِحْدَى وَعِشْرُونَ طَالِبَةً.", en: "Twenty-one female students." },
+      { ar: "فِي القَاعَةِ ثَلَاثُونَ طَالِبَةً.", en: "There are thirty female students in the hall. Thirty is مرفوع because it is the thing that is there, so it keeps ون. Female students do not change the ten. طالبة is one student, منصوب, which is what every ten takes." },
+      { ar: "نَجَحَتْ إِحْدَى وَعِشْرُونَ طَالِبَةً.", en: "Twenty-one female students passed. One agrees, so it is the feminine إحدى, not واحد. Twenty is مرفوع, with ون. The student is still one word and منصوب." },
     ],
     traps: [
-      "ثَلَاثَةٌ وَعِشْرُونَ طَالِبَةً. Feminine nouns drop the ة from 3–9.",
-      "عِشْرُونَ طَالِبَاتٍ. The noun after a ten is singular منصوب.",
+      "People write ثَلَاثَةٌ وَعِشْرُونَ طَالِبَةً for twenty-three female students. طالبة is feminine, so from 3 to 9 the number drops ة. The right form is ثَلَاثٌ وَعِشْرُونَ طَالِبَةً.",
+      "People write عِشْرُونَ طَالِبَاتٍ, with a plural after twenty. A ten does not take a plural. The noun is one word and منصوب: عِشْرُونَ طَالِبَةً.",
     ],
     checks: [
       ask("“I saw the teachers” is:", ["رَأَيْتُ المُعَلِّمِينَ", "رَأَيْتُ المُعَلِّمُونَ", "رَأَيْتُ المُعَلِّمِينُ", "رَأَيْتُ المُعَلِّمَاتَ"], 0, "Sound masculine plural, منصوب, ends in ين."),
@@ -164,19 +164,19 @@ export const ARABIC2_PART3B = [
     n: "29",
     title: "The whole number system",
     titleAr: "قَوَاعِدُ العَدَدِ",
-    focus: "One grid: gender, then the case of the number, then the case of the noun.",
+    focus: "Every number question is three decisions, in this order. First, is the thing masculine or feminine? Second, which range is the number in? Third, is the number itself مرفوع, منصوب, or مجرور? The chart after the rules is the whole system on one page.",
     rules: [
       {
         title: "Gender",
-        body: "1 and 2 agree, and they are adjectives. 3–10 oppose the noun: masculine noun, number with ة; feminine noun, number without ة. 11 and 12 agree in both halves. 13–19: the first half opposes, the second half agrees. The tens, 100, and 1000 have one form for both genders. 200 and 2000 are duals: مِئَتَا طَالِبٍ، أَلْفَا دُولَارٍ, and the noon of the dual drops because they are mudaaf.",
+        body: "Decide the gender of the thing first. That fixes the number.\n1 and 2 agree, and they follow the noun.\n3 to 10 take the opposite look. Masculine keeps ة. Feminine drops ة.\n11 and 12 agree in both halves.\n13 to 19: first half opposite, second half agrees.\nTens, 100, and 1000 do not change for gender.\n200 and 2000 are duals, and the noon drops: مِئَتَا، أَلْفَا.",
       },
       {
         title: "The counted noun",
-        body: "After 3–10 it is plural مجرور: خَمْسَةُ كُتُبٍ. After 11–99 it is singular منصوب: أَحَدَ عَشَرَ كَوْكَبًا، تِسْعَةٌ وَتِسْعُونَ سَيَّارَةً. After 100 and 1000 it is singular مجرور: مِئَةُ طَالِبٍ، أَلْفُ رِيَالٍ.",
+        body: "The range fixes the noun.\n3 to 10: plural, مجرور. خَمْسَةُ كُتُبٍ.\n11 to 99: one word, منصوب. أَحَدَ عَشَرَ كَوْكَبًا.\n100 and 1000: one word, مجرور. مِئَةُ طَالِبٍ. أَلْفُ رِيَالٍ.",
       },
       {
         title: "The number’s own case",
-        body: "1 and 2 follow the noun, because they are adjectives. 3–10 decline normally: خَمْسَةُ، خَمْسَةَ، خَمْسَةِ. 11 and 13–19 are built on fatḥa and do not change, except 12. In 12 the first half declines like a dual, and عَشَرَ or عَشْرَةَ stays on fatḥa: اِثْنَا عَشَرَ، اِثْنَيْ عَشَرَ، اِثْنَتَا عَشْرَةَ، اِثْنَتَيْ عَشْرَةَ.",
+        body: "Last, give the number the case its job needs.\n1 and 2 follow the noun.\n3 to 10 decline normally: خَمْسَةُ، خَمْسَةَ، خَمْسَةِ. The noun stays مجرور.\n11 and 13 to 19 stay on fatḥa.\n12 declines only in the first half: اِثْنَا or اِثْنَيْ. عَشَرَ stays on fatḥa.",
       },
     ],
     table: {
@@ -191,13 +191,13 @@ export const ARABIC2_PART3B = [
       ],
     },
     examples: [
-      { ar: "عِنْدِي مِئَةُ رِيَالٍ، وَأَلْفُ دُولَارٍ.", en: "Singular مجرور after 100 and 1000." },
-      { ar: "هٰذَا القَلَمُ بِخَمْسَةَ عَشَرَ رِيَالًا.", en: "The teen stays on fatḥa. The noun is singular منصوب." },
-      { ar: "ذَهَبْتُ إِلَى اثْنَتَيْ عَشْرَةَ مَدِينَةً.", en: "12’s first half is مجرور. The second half stays." },
+      { ar: "عِنْدِي مِئَةُ رِيَالٍ، وَأَلْفُ دُولَارٍ.", en: "I have a hundred riyals and a thousand dollars. مئة and ألف are مرفوع because they are what you have. The riyal and the dollar are one word each, and they are مجرور, because 100 and 1000 are joined to them. You do not put a tanween fatḥa on ريال here." },
+      { ar: "هٰذَا القَلَمُ بِخَمْسَةَ عَشَرَ رِيَالًا.", en: "This pen is for fifteen riyals. Fifteen is 13–19, so both halves stay on a fatḥa even after ب. The preposition does not change them. ريال is one word and منصوب, which is the noun after every number from 11 to 99." },
+      { ar: "ذَهَبْتُ إِلَى اثْنَتَيْ عَشْرَةَ مَدِينَةً.", en: "I went to twelve cities. إلى makes the number مجرور, so the first half of 12 declines like a dual and becomes اثنتي. عشرة stays on a fatḥa. مدينة is one city, منصوب, because 12 is still in the 11–99 range." },
     ],
     traps: [
-      "One rule for every number. Say the range before you choose the vowel.",
-      "مِئَةُ طَالِبًا. After 100 the noun is مجرور: طَالِبٍ.",
+      "Choosing the vowel before you name the range. Ask which range it is, then ask whether the number is مرفوع, منصوب, or مجرور.",
+      "People write مِئَةُ طَالِبًا, with the student منصوب. After 100 the noun is مجرور, because مئة is joined to it. The right phrase is مِئَةُ طَالِبٍ.",
     ],
     checks: [
       ask("After أَلْف the noun is:", ["singular مجرور", "plural مجرور", "singular منصوب", "dual"], 0, "100 and 1000 take a singular مجرور."),

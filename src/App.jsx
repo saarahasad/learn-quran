@@ -26,6 +26,7 @@ import Seerah2OverviewPage from "./pages/Seerah2OverviewPage.jsx";
 import Seerah2Page from "./pages/Seerah2Page.jsx";
 import Arabic2OverviewPage from "./pages/Arabic2OverviewPage.jsx";
 import Arabic2Page from "./pages/Arabic2Page.jsx";
+import Arabic2BookPage from "./pages/Arabic2BookPage.jsx";
 import FiqhOverviewPage from "./pages/FiqhOverviewPage.jsx";
 import FiqhPage from "./pages/FiqhPage.jsx";
 import TarbiyahOverviewPage from "./pages/TarbiyahOverviewPage.jsx";
@@ -80,6 +81,7 @@ function AppRoutes() {
       <Route path="/seerah-2" element={<Seerah2OverviewPage />} />
       <Route path="/seerah-2/study" element={<Seerah2Page />} />
       <Route path="/arabic-2" element={<Arabic2OverviewPage />} />
+      <Route path="/arabic-2/book" element={<Arabic2BookPage />} />
       <Route path="/arabic-2/study" element={<Arabic2Page />} />
       <Route path="/juz/:juzNum" element={<JuzOverviewPage />} />
       <Route path="/juz/:juzNum/study" element={<QuranRevisionApp />} />

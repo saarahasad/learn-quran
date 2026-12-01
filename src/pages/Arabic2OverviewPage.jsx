@@ -42,6 +42,7 @@ export default function Arabic2OverviewPage() {
       paramKey="lesson"
       courseId={ARABIC2_META.id}
       sequentialUnlock={false}
+      extraLinks={[{ to: "/arabic-2/book", label: "The book · print" }]}
     />
   );
 }

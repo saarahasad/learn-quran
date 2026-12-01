@@ -15,15 +15,15 @@ export const ARABIC2_PART1 = [
     rules: [
       {
         title: "مرفوع، منصوب، مجرور",
-        body: "A noun is in one of three states, and the vowel on the end tells you which. مرفوع, marfoo, is the damma. It is the doer of a verb, the noun a sentence starts with, and the khabar that says something about it. منصوب, mansoob, is the fatḥa. It is the object, the word after كم, the ism of إن, and the single-word khabar of كان and ليس. مجرور, majroor, is the kasra. It is the noun after a preposition, and the second noun of an idafa. From 3 to 10 the counted noun is plural and مجرور. When you see a final vowel, name it مرفوع, منصوب, or مجرور.",
+        body: "Every ending is مرفوع, منصوب, or مجرور.\nمرفوع is the damma: the doer, the noun a sentence starts with, the khabar.\nمنصوب is the fatḥa: the object, the word after كم, the ism of إن, a single-word khabar of كان or ليس.\nمجرور is the kasra: after a preposition, and the second noun of an idafa.\nFrom 3 to 10 the counted noun is plural and مجرور.",
       },
       {
         title: "Every rule you will learn",
-        body: "Lesson 1: كم takes one noun, and that noun is منصوب. Two is a dual: ان when مرفوع, ين when منصوب or مجرور. Lessons 2 and 3: from 1 to 10, look at the gender first. 1 and 2 agree with the noun. From 3 to 10 the number takes the opposite gender, and the noun is plural مجرور. A masculine noun keeps ة on the number. A feminine noun drops it. Lesson 4 only asks you to read those rules in a paragraph. Lessons 5 and 6: a diptote takes no tanween. When it is مجرور it takes one fatḥa, unless it has ال or is itself the first noun of an idafa. Lesson 7: إن makes its ism منصوب and leaves the khabar مرفوع. Lesson 8: ليس does the opposite on the khabar. The ism stays مرفوع and a single-word khabar is منصوب. Lesson 9 compares two things with أَفْعَلُ مِنْ, and from 11 to 19 the counted noun is one word and منصوب. Lessons 10 and 11: the past ending is the doer. If the noun doer comes after the verb, the verb stays singular, the doer is مرفوع, and the object is منصوب. Lesson 12: the vowel on the ta tells you who went, and 11 to 19 with a feminine noun drop ة on the first half from 13. Lesson 13: object pronouns stick to the verb. Lesson 14: a sound feminine plural uses kasra for both منصوب and مجرور. Calling a joined name makes it منصوب. Lesson 15: the present starts with أ ت ي ن, and 21 to 30 decline like ون and ين. Lesson 16: س is the future, لا negates the present, and the masdar names the action. Lesson 17: the time word is منصوب, قال takes إن, and other verbs take أن. Lesson 18: the ordinary present is مرفوع, shown by a damma or by the noon staying. Lesson 19: the command is built from the present. Lesson 20: لا with a sukoon means do not. لا with a damma means does not. Lesson 21: a four-letter past gives the present prefix a damma. Lesson 22: أن and “in order to” put a fatḥa on the present. Lesson 23: the five verbs drop their noon there. Lesson 24: ما is the past, لا is the present, لن is the future. Lesson 25: the dual again, in all three states. Lesson 26: لم and لما make a past negative and put the verb in the jussive. Lesson 27: every word is a noun, a verb, or a particle. Lesson 28: the sound masculine plural and the tens use ون when مرفوع and ين otherwise. Lesson 29 puts the whole number grid on one page. Lesson 30: كان keeps the ism مرفوع and makes a single-word khabar منصوب. Father and brother use waw, alif, and yaa. Lessons 31 to 34: weak and doubled verbs, and which letter drops. Lesson 35: the dual pronouns, and the noon drops. Lesson 36: the adjective follows the noun and matches it, including whether it is مرفوع, منصوب, or مجرور.",
+        body: "Learn one line for each lesson, then open that lesson and say it again.\n1. كم: one noun, منصوب. Dual: ان مرفوع, ين otherwise.\n2–3. 1 and 2 agree. 3–10 take the opposite gender. Masculine keeps ة. Noun is plural مجرور.\n4. Read those rules inside a paragraph.\n5–6. A diptote takes no tanween. مجرور is one fatḥa, unless it has ال or is mudaaf.\n7. إن: ism منصوب, khabar مرفوع.\n8. ليس: ism مرفوع, single-word khabar منصوب.\n9. أَفْعَلُ مِنْ compares two things. 11–19: one noun, منصوب.\n10–11. The past ending is the doer. If the noun follows, the verb stays singular. Object منصوب.\n12. The vowel on ت tells who went. Feminine 13–19 drops ة on the first half.\n13. Object pronouns stick to the verb.\n14. Sound feminine plural: kasra for منصوب and for مجرور.\n15. Present starts with أ ت ي ن. Tens use ون and ين.\n16. س is the future. لا negates the present. The masdar names the action.\n17. A time word is منصوب. قال takes إن. Other verbs take أن.\n18. Ordinary present is مرفوع: a damma, or the noon stays.\n19. The command is built from the present.\n20. لا with sukoon means do not. لا with damma means does not.\n21. A four-letter past gives the present prefix a damma.\n22. أن and “in order to” put a fatḥa on the present.\n23. The five verbs drop their noon there.\n24. ما is the past. لا is the present. لن is the future.\n25. Dual again: ان مرفوع, ين otherwise.\n26. لم and لما: a past negative, and the verb is jussive.\n27. Every word is a noun, a verb, or a particle.\n28. Sound masculine plural and the tens: ون مرفوع, ين otherwise.\n29. The whole number grid is on one page.\n30. كان: ism مرفوع, single-word khabar منصوب. أب and أخ: waw, alif, yaa.\n31–34. Weak and doubled verbs: learn which letter drops.\n35. Dual pronouns. The noon drops.\n36. The adjective follows the noun and matches it.",
       },
       {
         title: "How you learn a lesson",
-        body: "Read the rule, then read the Arabic out loud and name the ending: مرفوع, منصوب, or مجرور. Then do the checks. A lesson is learned when you can say the rule and pass them. The paper at the end asks one question from every lesson. If you miss one, open that lesson and learn the rule again.",
+        body: "Say the line, name the ending, then pass the checks.\nRead the Arabic out loud and call the ending مرفوع, منصوب, or مجرور.\nA miss on the paper means open that lesson and say the line again.",
       },
     ],
     examples: [
@@ -67,15 +67,15 @@ export const ARABIC2_PART1 = [
     rules: [
       {
         title: "One, two, and more",
-        body: "Arabic does not jump from one to many. It has a form for exactly two. One book is كِتَابٌ. One car is سَيَّارَةٌ. Two books is كِتَابَانِ, and two cars is سَيَّارَتَانِ. Three or more is a plural. The pronouns do the same thing. هُوَ is he and هِيَ is she, but two people, men or women, share one word: هُمَا. If the noun is dual, the adjective has to be dual too, because it is describing that same pair: سَيَّارَتَانِ جَدِيدَتَانِ.",
+        body: "Arabic has its own form for exactly two.\nOne book كِتَابٌ. Two books كِتَابَانِ.\nHe is هُوَ. She is هِيَ. Two people, men or women, are هُمَا.\nA dual noun takes a dual adjective: سَيَّارَتَانِ جَدِيدَتَانِ.",
       },
       {
         title: "كَمْ",
-        body: "كَمْ is the question how many. The noun that answers it is called the tamyeez, the word that specifies what you are counting. It has to be singular, indefinite, and منصوب. You say كَمْ كِتَابًا عِنْدَكَ؟ even if the true number is twenty. You do not put a plural there. The منصوب tanween is written with an alif on most nouns, so book becomes كِتَابًا. On a ة there is no alif: سَيَّارَةً. The feminine this, هٰذِهِ, also has a dual. مرفوع is هَاتَانِ. منصوب and مجرور are هَاتَيْنِ.",
+        body: "After كَمْ the noun is one word, indefinite, and منصوب.\nكَمْ كِتَابًا؟ even when the true number is twenty. Never a plural.\nTanween fatḥa takes an alif: كِتَابًا. On ة there is no alif: سَيَّارَةً.\nFeminine “this”: هَاتَانِ when مرفوع, هَاتَيْنِ when منصوب or مجرور.",
       },
       {
         title: "Dual endings",
-        body: "When the two things are the subject, or the starting noun of the sentence, the ending is ـَانِ. That is why you say كِتَابَانِ and أَخَوَانِ. When they are the object of a verb, or they come after a preposition, the ending changes to ـَيْنِ: كِتَابَيْنِ and أَخَوَيْنِ. Notice that أَخٌ grows a waw when it becomes two: أَخَوَانِ.",
+        body: "A dual ends in ان when مرفوع, and in ين when منصوب or مجرور.\nSubject or starting noun: كِتَابَانِ، أَخَوَانِ.\nObject, or after a preposition: كِتَابَيْنِ، أَخَوَيْنِ.\nأَخٌ grows a waw when it becomes two: أَخَوَانِ.",
       },
     ],
     examples: [
@@ -108,15 +108,15 @@ export const ARABIC2_PART1 = [
     rules: [
       {
         title: "The two words",
-        body: "There are two words in a number phrase. The عدد is the number itself. The معدود is the thing you are counting. From 3 to 10, Arabic does something that feels backwards at first. If the thing is masculine, the number looks feminine. It keeps the ة. So male students are counted with ثَلَاثَة, not ثَلَاث.",
+        body: "From 3 to 10, a masculine thing puts ة on the number.\nعدد is the number. معدود is the thing you count.\nMale students: ثَلَاثَة, not ثَلَاث.",
       },
       {
         title: "1 and 2",
-        body: "One and two are not built like the other numbers. They sit after the noun and describe it, the way an adjective does. They agree with it in gender and in case. You say طَالِبٌ وَاحِدٌ for one male student, and طَالِبَانِ اثْنَانِ for two. The dual already means two, so اثْنَانِ is only there for emphasis. If the noun becomes منصوب or مجرور, one and two follow it.",
+        body: "1 and 2 come after the noun and agree with it, like an adjective.\nOne male student: طَالِبٌ وَاحِدٌ. Two: طَالِبَانِ اثْنَانِ.\nThe dual already means two. اثْنَانِ only emphasises it.\nIf the noun is منصوب or مجرور, 1 and 2 follow it.",
       },
       {
         title: "3 to 10",
-        body: "From 3 to 10 the number is the first noun of an idafa, and the thing you count is the second noun. A second noun is مجرور, and here it is also plural. So three male students is ثَلَاثَةُ طُلَّابٍ, five books is خَمْسَةُ كُتُبٍ, and ten pens is عَشَرَةُ أَقْلَامٍ. Look at the ش of عَشَرَة. It has a fatḥa. The number’s own ending still does a job in the sentence. If you have the books, the number is مرفوع: عِنْدِي خَمْسَةُ كُتُبٍ. If you saw them, it is منصوب: رَأَيْتُ خَمْسَةَ كُتُبٍ. If you passed by them, it is مجرور: مَرَرْتُ بِخَمْسَةِ كُتُبٍ. The books stay plural مجرور in all three. Eight, with a masculine noun, is ثَمَانِيَة, with the ة.",
+        body: "From 3 to 10 the number comes first, and the noun is plural مجرور.\nثَلَاثَةُ طُلَّابٍ. خَمْسَةُ كُتُبٍ. عَشَرَةُ أَقْلَامٍ.\nThe ش of عَشَرَة has a fatḥa. Eight is ثَمَانِيَة, with ة.\nYou have them, number مرفوع: عِنْدِي خَمْسَةُ كُتُبٍ.\nYou saw them, number منصوب: رَأَيْتُ خَمْسَةَ كُتُبٍ.\nYou passed them, number مجرور: مَرَرْتُ بِخَمْسَةِ كُتُبٍ.\nThe books stay plural مجرور in all three.",
       },
     ],
     examples: [
@@ -149,11 +149,11 @@ export const ARABIC2_PART1 = [
     rules: [
       {
         title: "1 and 2",
-        body: "One and two still come after the noun and agree with it. The feminine of وَاحِد is وَاحِدَة. The feminine of اثْنَانِ is اثْنَتَانِ when it is مرفوع, and اثْنَتَيْنِ when it is منصوب or مجرور. So one female student is طَالِبَةٌ وَاحِدَةٌ, and two are طَالِبَتَانِ اثْنَتَانِ.",
+        body: "With a feminine noun, 1 and 2 still follow the noun and agree.\nوَاحِدَة. اثْنَتَانِ when مرفوع. اثْنَتَيْنِ when منصوب or مجرور.\nطَالِبَةٌ وَاحِدَةٌ. طَالِبَتَانِ اثْنَتَانِ.",
       },
       {
         title: "3 to 10",
-        body: "From 3 to 10 the gender is still opposite. A feminine noun makes the number look masculine, which means you drop the ة. Three female students is ثَلَاثُ طَالِبَاتٍ. Five cars is خَمْسُ سَيَّارَاتٍ. Ten words is عَشْرُ كَلِمَاتٍ. Look at the ش of عَشْر. It has a sukoon. That is the opposite of the fatḥa you heard on عَشَرَة. The noun is still plural and مجرور, just as it was with masculine nouns. Eight drops the ة and leaves the ي with no vowel: ثَمَانِي طَالِبَاتٍ.",
+        body: "Feminine, 3 to 10: drop ة from the number. The noun stays plural مجرور.\nثَلَاثُ طَالِبَاتٍ. خَمْسُ سَيَّارَاتٍ. عَشْرُ كَلِمَاتٍ.\nThe ش of عَشْر has a sukoon. عَشَرَة, the masculine ten, has a fatḥa.\nEight drops ة and leaves the yaa unvowelled: ثَمَانِي طَالِبَاتٍ.",
       },
     ],
     examples: [
@@ -186,7 +186,7 @@ export const ARABIC2_PART1 = [
     rules: [
       {
         title: "Read for the ending",
-        body: "When a number sits inside a paragraph, do not start with the story. Ask three questions. Is the noun masculine or feminine? Is it one, two, or more? And is the number the thing you have, the object of a verb, or after a preposition? The country names are only the setting. The grammar is still the number and the dual.",
+        body: "Ask three questions, then read the ending.\nMasculine or feminine?\nOne, two, or more?\nIs the number مرفوع, منصوب, or مجرور?\nA country name is only the setting. The noun next to the number decides the gender.",
       },
     ],
     examples: [
@@ -221,15 +221,15 @@ export const ARABIC2_PART1 = [
     rules: [
       {
         title: "What “no tanween” means",
-        body: "An ordinary noun takes tanween when it is indefinite: كِتَابٌ. Tanween can also disappear for ordinary reasons. After ال you say الكِتَابُ. In an idafa you say كِتَابُ الطَّالِبِ. After يَا you say يَا مُحَمَّدُ. A diptote, الممنوع من الصرف, is different. It refuses tanween even when none of those reasons is present.",
+        body: "A diptote refuses tanween even when it is indefinite.\nAn ordinary noun takes tanween: كِتَابٌ.\nTanween also drops after ال, in idafa, and after يَا. That is ordinary.\nالممنوع من الصرف drops tanween with none of those reasons.",
       },
       {
         title: "The kinds",
-        body: "Learn the shapes, not a memorised list of people. A feminine proper name is a diptote: فَاطِمَةُ، مَكَّةُ، زَيْنَبُ. So is a masculine name that ends in ة: حَمْزَةُ، مُعَاوِيَةُ. So is a name on the alif-noon pattern: عُثْمَانُ، رَمَضَانُ. An adjective on فَعْلَان is one: عَطْشَانُ. A name on أَفْعَل is one: أَحْمَدُ. An adjective on أَفْعَل is one too: أَحْمَرُ، أَكْبَرُ. Many foreign names are: إِبْرَاهِيمُ. And some broken plurals are, especially the patterns مَفَاعِل and مَفَاعِيل: مَسَاجِدُ، مَفَاتِيحُ، and also أَطِبَّاءُ.",
+        body: "Learn the shape. The shape is what makes it a diptote.\nFeminine names: فَاطِمَةُ، مَكَّةُ، زَيْنَبُ.\nMasculine names ending in ة: حَمْزَةُ، مُعَاوِيَةُ.\nAlif-noon names: عُثْمَانُ، رَمَضَانُ. فَعْلَان adjectives: عَطْشَانُ.\nأَفْعَل names and adjectives: أَحْمَدُ، أَحْمَرُ، أَكْبَرُ.\nMany foreign names: إِبْرَاهِيمُ.\nBroken plurals مَفَاعِل and مَفَاعِيل: مَسَاجِدُ، مَفَاتِيحُ، أَطِبَّاءُ.",
       },
       {
         title: "The three-letter exception",
-        body: "There is one exception you must keep. A masculine foreign name of three letters, with a sukoon on the middle letter, does take tanween. That is why you say نُوحٌ and لُوطٌ.",
+        body: "A masculine foreign name of three letters, middle letter sukoon, does take tanween.\nنُوحٌ. لُوطٌ.",
       },
     ],
     examples: [
@@ -262,15 +262,15 @@ export const ARABIC2_PART1 = [
     rules: [
       {
         title: "Where the مجرور comes from",
-        body: "A noun becomes مجرور in two places. One is after a preposition, such as فِي، إِلَى، مِنْ، بِ or لِ. The other is when it is the second noun of an idafa, the thing that is possessed.",
+        body: "A noun is مجرور in two places.\nAfter a preposition: فِي، إِلَى، مِنْ، بِ، لِ.\nAs the second noun of an idafa.",
       },
       {
         title: "The sign changes",
-        body: "The usual sign of the مجرور is kasra. A diptote cannot take that kasra, and it still cannot take tanween. It takes one fatḥa instead. So you say مَرَرْتُ بِعُثْمَانَ, صَلَّيْتُ فِي مَسَاجِدَ, and ذَهَبْتُ إِلَى مَكَّةَ.",
+        body: "A bare diptote shows مجرور with one fatḥa, and still no tanween.\nمَرَرْتُ بِعُثْمَانَ.\nصَلَّيْتُ فِي مَسَاجِدَ.\nذَهَبْتُ إِلَى مَكَّةَ.",
       },
       {
         title: "When the kasra returns",
-        body: "Two things give the kasra back. If the diptote has ال, or if the diptote itself is the first noun of an idafa, the مجرور is kasra again. You say فِي المَسَاجِدِ and فِي مَسَاجِدِ المَدِينَةِ. The tanween still does not come back.",
+        body: "ال or idafa gives the kasra back. Tanween still does not return.\nWith ال: فِي المَسَاجِدِ.\nAs the first noun of idafa: فِي مَسَاجِدِ المَدِينَةِ.",
       },
     ],
     examples: [
@@ -302,15 +302,15 @@ export const ARABIC2_PART1 = [
     rules: [
       {
         title: "Two sentences",
-        body: "If the sentence starts with a noun, it is a nominal sentence. That noun is the mubtada, the thing you are talking about, and what you say about it is the khabar. الكِتَابُ سَهْلٌ means the book is easy. If the sentence starts with a verb, it is a verbal sentence: خَرَجَ بِلَالٌ means Bilal went out.",
+        body: "A noun first: nominal sentence. A verb first: verbal sentence.\nThe starting noun is the mubtada. What you say about it is the khabar.\nالكِتَابُ سَهْلٌ.\nخَرَجَ بِلَالٌ.",
       },
       {
         title: "إِنَّ",
-        body: "إِنَّ comes in front of a nominal sentence when you want to confirm it and remove doubt. The old mubtada becomes its ism, and that ism turns منصوب. The khabar stays مرفوع. You say إِنَّ الكِتَابَ سَهْلٌ, إِنَّ المُعَلِّمَ جَدِيدٌ, and إِنَّ الطَّالِبَ مَرِيضٌ. A tanween damma simply becomes a tanween fatḥa. A pronoun can attach: إِنَّكَ غَنِيٌّ. For “I” you may say إِنِّي or إِنَّنِي. For “we” you may say إِنَّا or إِنَّنَا.",
+        body: "إِنَّ: ism منصوب, khabar مرفوع.\nإِنَّ الكِتَابَ سَهْلٌ.\nA pronoun can attach: إِنَّكَ غَنِيٌّ.\nI: إِنِّي or إِنَّنِي. We: إِنَّا or إِنَّنَا.",
       },
       {
         title: "لَعَلَّ، ذُو، أَمْ",
-        body: "لَعَلَّ is a sister of إِنَّ. It changes the cases in the same way, and in this lesson it means hope: لَعَلَّ الجَوَّ جَمِيلٌ, perhaps the weather is beautiful. ذُو means “possessor of”. It is always joined to the next noun, so that next noun is مجرور. The feminine singular is ذَاتُ, and the plurals are ذَوُو and ذَوَاتُ. أَمْ means “or” inside a question: أَطَبِيبٌ أَنْتَ أَمْ مُهَنْدِسٌ؟ Outside a question, “or” is أَوْ. You will also meet مِئَةٌ, one hundred, and أَلْفٌ, one thousand. Their full rules wait until lesson 29.",
+        body: "لَعَلَّ works like إِنَّ. Here it means hope: لَعَلَّ الجَوَّ جَمِيلٌ.\nذُو means possessor of. The next noun is مجرور.\nOne man ذُو. One woman ذَاتُ. Men ذَوُو. Women ذَوَاتُ.\nأَم is “or” in a question. أَوْ is “or” in a statement.\nمِئَةٌ is 100. أَلْفٌ is 1000. Their full rules are in lesson 29.",
       },
     ],
     examples: [
@@ -343,15 +343,15 @@ export const ARABIC2_PART1 = [
     rules: [
       {
         title: "لَيْسَ",
-        body: "لَيْسَ sits in front of a nominal sentence and negates it. Its ism, the old mubtada, stays مرفوع. Its khabar, if it is one word, becomes منصوب. لَيْسَ الطَّالِبُ مُهَنْدِسًا means the student is not an engineer. You may also put بِ on that khabar and make it مجرور: لَيْسَ الطَّالِبُ بِمُهَنْدِسٍ. Both are correct. If the khabar is already a phrase, do not add another بِ. You say لَسْتُ مِنَ الهِنْدِ.",
+        body: "لَيْسَ: ism مرفوع. A single-word khabar is منصوب.\nلَيْسَ الطَّالِبُ مُهَنْدِسًا.\nOr put بِ on that khabar and make it مجرور: لَيْسَ الطَّالِبُ بِمُهَنْدِسٍ.\nA phrase khabar takes no extra بِ: لَسْتُ مِنَ الهِنْدِ.",
       },
       {
         title: "Agreement",
-        body: "لَيْسَ by itself is masculine singular. For a woman or a feminine noun you use لَيْسَتْ. The ت has a sukoon, and it takes a kasra before ال so two sukoons do not meet: لَيْسَتِ الطَّالِبَةُ مَرِيضَةً. In أَنَا لَسْتُ مُهَنْدِسًا, أنا is the mubtada of the whole sentence, and the laysa clause is what you say about it. The تُ inside لست is the ism of laysa.",
+        body: "لَيْسَ is masculine. A feminine noun takes لَيْسَتْ.\nBefore ال the ta takes kasra: لَيْسَتِ الطَّالِبَةُ مَرِيضَةً.\nIn أَنَا لَسْتُ the ta with damma is the ism of ليس.",
       },
       {
         title: "إِنَّ with the ism delayed, and ابْن",
-        body: "Sometimes the phrase comes first and the ism of إن comes later. The ism is still منصوب. إِنَّ فِي الفَصْلِ طُلَّابًا means there are indeed students in the class. Between two names, the alif of ابْن is dropped in writing and in speech: عُمَرُ بْنُ الخَطَّابِ. The name before it also loses its tanween, because it is now joined to the next word.",
+        body: "If the ism of إِنَّ comes late, it is still منصوب.\nإِنَّ فِي الفَصْلِ طُلَّابًا.\nBetween two names, drop the alif of ابْن and the tanween of the first name.\nعُمَرُ بْنُ الخَطَّابِ.",
       },
     ],
     examples: [

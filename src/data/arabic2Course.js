@@ -118,3 +118,16 @@ export function arabic2Banner() {
 export function getArabic2Lesson(id) {
   return ARABIC2_LESSONS.find((lesson) => lesson.id === id) ?? null;
 }
+
+export function arabic2RunningHead(lessonId) {
+  const unit = ARABIC2_UNITS.find((item) => item.lessons.some((lesson) => lesson.id === lessonId));
+  if (!unit || unit.id === "u0" || unit.id === "u7") return "Arabic Language · Semester 2";
+  const [num, name] = unit.title.split("·").map((part) => part.trim());
+  return `Chapter ${num} · ${name}`;
+}
+
+export function arabic2Chapter(unit) {
+  if (unit.id === "u0") return { kicker: "Introduction", title: "Before the lessons" };
+  const [num, name] = unit.title.split("·").map((part) => part.trim());
+  return { kicker: `Chapter ${num}`, title: name };
+}

@@ -14,15 +14,15 @@ export const ARABIC2_PART4 = [
     rules: [
       {
         title: "كَانَ and لَا يَزَالُ",
-        body: "كَانَ in front of a nominal sentence: the old mubtada is ism kaana, مرفوع, and a single-word khabar is منصوب. بِلَالٌ مَرِيضٌ becomes كَانَ بِلَالٌ مَرِيضًا. لَا يَزَالُ does the same: لَا يَزَالُ بِلَالٌ مَرِيضًا. If the khabar is a phrase, the phrase is not forced into fatḥa: كَانَ المُعَلِّمُ فِي الفَصْلِ. A clause stays a clause: كَانَتْ زَيْنَبُ تَقْرَأُ.",
+        body: "كَانَ and لَا يَزَالُ: ism مرفوع. A single-word khabar is منصوب.\nبِلَالٌ مَرِيضٌ becomes كَانَ بِلَالٌ مَرِيضًا.\nA phrase stays a phrase: كَانَ المُعَلِّمُ فِي الفَصْلِ.\nA clause stays a clause: كَانَتْ زَيْنَبُ تَقْرَأُ.",
       },
       {
         title: "Father and brother",
-        body: "In idafa, مرفوع takes waw, منصوب takes alif, مجرور takes yaa. أَبُوكَ، أَخُوهَا. رَأَيْتُ أَبَاكَ، رَأَيْتُ أَخَاهَا. سَلَّمْتُ عَلَى أَبِيكَ، ذَهَبْتُ إِلَى أَخِيهَا. ذُو belongs to this family: ذُو، ذَا، ذِي.",
+        body: "أَب and أَخ in idafa: waw, alif, yaa.\nمرفوع أَبُوكَ. منصوب أَبَاكَ. مجرور أَبِيكَ.\nذُو is the same family: ذُو، ذَا، ذِي.",
       },
       {
         title: "قَبْلُ and the plural فَعْلَى",
-        body: "When “before” or “after” loses the noun it was joined to, it is built on damma: مِنْ قَبْلُ، مِنْ بَعْدُ. With the noun present it is ordinary: قَبْلَ الأَذَانِ، بَعْدَ الصَّلَاةِ. The plural فَعْلَى is a diptote: مَرِيضٌ مَرْضَى، قَتِيلٌ قَتْلَى، أَسِيرٌ أَسْرَى، جَرِيحٌ جَرْحَى.",
+        body: "When قبل or بعد loses its noun, it is built on damma: مِنْ قَبْلُ، مِنْ بَعْدُ.\nWith the noun present it is ordinary: قَبْلَ الأَذَانِ.\nThe plural فَعْلَى is a diptote: مَرْضَى، قَتْلَى، أَسْرَى، جَرْحَى.",
       },
     ],
     examples: [
@@ -54,15 +54,15 @@ export const ARABIC2_PART4 = [
     rules: [
       {
         title: "Faa, ayn, lam",
-        body: "The three root letters are named from فَعَلَ: the first is the faa, the second the ayn, the third the lam. If one of them is waw or yaa, the verb is weak. First letter weak: mithaal, وَقَفَ، وَزَنَ. Second letter weak: hollow, قَالَ، سَارَ. Third letter weak: defective, دَعَا، بَكَى. Second and third both weak: lafeef, رَوَى.",
+        body: "Name the root from فَعَلَ: faa, ayn, lam. Waw or yaa in the root makes the verb weak.\nFirst letter: وَقَفَ، وَزَنَ.\nMiddle letter: قَالَ، سَارَ.\nLast letter: دَعَا، بَكَى.\nMiddle and last: رَوَى.",
       },
       {
         title: "The mithaal present",
-        body: "The waw drops in the present. وَزَنَ يَزِنُ was يَوْزِنُ. وَقَفَ يَقِفُ was يَقِوْف. The command needs no hamzat al-wasl, because it already starts with a vowel: زِنْ، قِفْ، ضَعْ from يَضَعُ.",
+        body: "A weak first letter drops in the present.\nوَزَنَ يَزِنُ. وَقَفَ يَقِفُ.\nThe command needs no hamzat al-wasl: زِنْ، قِفْ، ضَعْ.",
       },
       {
         title: "The diminutive",
-        body: "A noun can be made small, or affectionate, on the diminutive: وَلَدٌ وُلَيْدٌ، زَهْرٌ زُهَيْرٌ. هَا هُوَ ذَا means “here he is”. هَا هِيَ ذِي “here she is”. هَا أَنَا ذَا “here I am”. Two masdar patterns to recognise are فَعَال and فِعَال, and ذَهَابٌ is the masdar of ذَهَبَ.",
+        body: "The diminutive makes a noun small: وَلَدٌ وُلَيْدٌ.\nهَا هُوَ ذَا here he is. هَا هِيَ ذِي here she is. هَا أَنَا ذَا here I am.\nذَهَابٌ is the masdar of ذَهَبَ.",
       },
     ],
     examples: [
@@ -91,11 +91,11 @@ export const ARABIC2_PART4 = [
     rules: [
       {
         title: "Where they come from",
-        body: "قَالَ was قَوَلَ، يَقُولُ was يَقْوُلُ. سَارَ was سَيَرَ، يَسِيرُ was يَسْيِرُ. نَامَ was نَوِمَ، يَنَامُ was يَنْوَمُ. With a vowelled ending (تَ، تِ، تُ، نَا) the middle letter drops. If the present has damma, the first letter takes damma: قُلْتُ. Otherwise it takes kasra: سِرْتُ، نِمْتُ. With an unvowelled ending the alif stays: قَالُوا، قَالَتْ، سَارَتْ.",
+        body: "A vowelled ending drops the middle letter of a hollow verb.\nPresent with damma: the first letter takes damma. قُلْتُ.\nOtherwise the first letter takes kasra: سِرْتُ، نِمْتُ.\nAn unvowelled ending keeps the alif: قَالُوا، قَالَتْ.",
       },
       {
         title: "Jussive and command",
-        body: "Two sukoons would meet, so the weak letter drops: لَمْ يَقُلْ، لَمْ يَسِرْ، لَمْ يَنَمْ. The same four forms drop it: يَقُلْ، تَقُلْ، أَقُلْ، نَقُلْ. The feminine plurals keep it: يَقُلْنَ، تَسِرْنَ. The command drops it too: قُلْ، سِرْ، نَمْ. ظَنَّ takes two objects: ظَنَنْتُ الجَوَّ بَارِدًا.",
+        body: "Jussive and command drop the middle letter: لَمْ يَقُلْ، قُلْ.\nThe same four forms: يَقُلْ، تَقُلْ، أَقُلْ، نَقُلْ.\nFeminine plurals keep it: يَقُلْنَ.\nظَنَّ takes two objects: ظَنَنْتُ الجَوَّ بَارِدًا.",
       },
     ],
     examples: [
@@ -124,11 +124,11 @@ export const ARABIC2_PART4 = [
     rules: [
       {
         title: "The past",
-        body: "دَعَا was دَعَوَ. بَكَى was بَكَيَ. The weak letter is written as alif. Before a vowelled ending it returns: دَعَوْتُ، بَكَيْتُ، نَسِيتُ. If the middle letter had kasra, the yaa is pronounced as yaa: نَسِيتُ. Third person masculine plural drops it: دَعَوْا، بَكَوْا، نَسُوا. The kasra before that waw becomes damma, which is why نَسُوا has damma. Third person feminine singular drops it too: دَعَتْ، بَكَتْ.",
+        body: "Before a vowelled ending, the weak letter comes back.\nدَعَوْتُ. بَكَيْتُ. نَسِيتُ.\nThey, men, drop it: دَعَوْا، بَكَوْا، نَسُوا.\nShe drops it: دَعَتْ، بَكَتْ.",
       },
       {
         title: "The present, jussive, and command",
-        body: "يَدْعُو، يَبْكِي، يَنْسَى. The original final vowel is gone. Masculine plural drops the weak letter: يَدْعُونَ، يَبْكُونَ، يَنْسَوْنَ. Second person feminine singular: تَدْعِينَ، تَبْكِينَ، تَنْسَيْنَ. In the jussive and the command the weak letter drops if it would be unvowelled, and a short vowel remains to show what it was: لَمْ يَدْعُ، اُدْعُ. لَمْ يَبْكِ، اِبْكِ. لَمْ يَنْسَ، اِنْسَ.",
+        body: "Present: يَدْعُو، يَبْكِي، يَنْسَى.\nJussive and command drop the weak letter and leave a short vowel.\nلَمْ يَدْعُ، اُدْعُ. لَمْ يَبْكِ، اِبْكِ. لَمْ يَنْسَ، اِنْسَ.",
       },
     ],
     examples: [
@@ -160,15 +160,15 @@ export const ARABIC2_PART4 = [
     rules: [
       {
         title: "What it is",
-        body: "حَجَّ was حَجَجَ. The two identical letters are merged. With an unvowelled ending they stay merged: حَجُّوا. With a vowelled ending the vowel returns and the letters separate: حَجَجْتُ. A verb like شَمَّ، of the سَمِعَ family, separates with kasra: شَمِمْتُ. Its present is يَشَمُّ and its command is شَمَّ. Past and command can look the same.",
+        body: "A doubled verb merges two identical letters: حَجَّ was حَجَجَ.\nA vowelled ending separates them: حَجَجْتُ. شَمِمْتُ.\nAn unvowelled ending keeps them merged: حَجُّوا.",
       },
       {
         title: "Jussive and command",
-        body: "You cannot drop a root letter, so the jussive does not take sukoon. The last letter takes fatḥa: لَمْ يَحُجَّ. The command drops the present prefix and uses that same fatḥa, with no hamzat al-wasl: حُجَّ. Feminine plurals were never going to have two sukoons: يَحْجُجْنَ.",
+        body: "Jussive of a doubled verb takes fatḥa, not sukoon: لَمْ يَحُجَّ.\nCommand: the same fatḥa, and no hamzat al-wasl. حُجَّ.\nFeminine plural separates the letters: يَحْجُجْنَ.",
       },
       {
         title: "When, never, and thanks",
-        body: "لَمَّا with a past verb can mean “when”: لَمَّا سَمِعْتُ الجَرَسَ دَخَلْتُ. With a present verb, “when” is عِنْدَمَا. قَطُّ strengthens a past negation. أَبَدًا strengthens a future negation. The polite refusal is لَا، وَشُكْرًا. لَا شُكْرًا would cancel the thanks.",
+        body: "لَمَّا plus a past verb can mean when. With a present, “when” is عِنْدَمَا.\nقَطُّ strengthens a past negation. أَبَدًا strengthens a future negation.\nThe polite refusal keeps the thanks: لَا، وَشُكْرًا.",
       },
     ],
     examples: [
@@ -197,15 +197,15 @@ export const ARABIC2_PART4 = [
     rules: [
       {
         title: "Past and present",
-        body: "هُمَا ذَهَبَا. هُمَا ذَهَبَتَا. أَنْتُمَا ذَهَبْتُمَا, one form for masculine and feminine. There is no dual for “we”; the plural نَحْنُ covers two speakers. Present: يَذْهَبَانِ they (masculine). تَذْهَبَانِ they (feminine), and also you two. Command, one form: اِذْهَبَا.",
+        body: "Two people: one “you” form for both genders.\nThey went: هُمَا ذَهَبَا. They, women: هُمَا ذَهَبَتَا. You two: ذَهَبْتُمَا.\nThere is no “we” for two. Use نَحْنُ.\nPresent: يَذْهَبَانِ and تَذْهَبَانِ. Command: اِذْهَبَا.",
       },
       {
         title: "The five verbs, completed",
-        body: "The five are يَذْهَبُونَ، تَذْهَبُونَ، تَذْهَبِينَ، يَذْهَبَانِ، تَذْهَبَانِ. The noon stays in the indicative and drops in the subjunctive and the jussive: يُرِيدَانِ أَنْ يَذْهَبَا. لَمْ يَذْهَبَا. Subjunctive and jussive look the same on these five.",
+        body: "The five verbs keep their noon when ordinary, and drop it in the subjunctive and the jussive.\nيَذْهَبُونَ، تَذْهَبُونَ، تَذْهَبِينَ، يَذْهَبَانِ، تَذْهَبَانِ.\nأَنْ يَذْهَبَا. لَمْ يَذْهَبَا. Those two look the same.",
       },
       {
         title: "The loose dual pronouns",
-        body: "مرفوع: هُمَا، أَنْتُمَا، and نَحْنُ for the first person. مجرور: كِتَابُهُمَا، كِتَابُكُمَا، كِتَابُنَا. منصوب: رَأَيْتُهُمَا، رَأَيْتُكُمَا. مَا اسْمَاكُمَا؟ asks two people their names.",
+        body: "Loose dual pronouns take the case of their job.\nمرفوع: هُمَا، أَنْتُمَا. First person, two speakers: نَحْنُ.\nمجرور: كِتَابُهُمَا. منصوب: رَأَيْتُهُمَا.\nمَا اسْمَاكُمَا؟ asks two people their names.",
       },
     ],
     table: {
@@ -243,7 +243,7 @@ export const ARABIC2_PART4 = [
     rules: [
       {
         title: "The four matches",
-        body: "The na't is the adjective. The man'oot is the noun it describes. In Arabic the noun comes first. The adjective matches it in definiteness, gender, number, and case. هٰذَا كِتَابٌ جَدِيدٌ. هٰذَا الكِتَابُ الجَدِيدُ سَهْلٌ. رَأَيْتُ المُعَلِّمَ الجَدِيدَ. أَخَذْتُ الكِتَابَ مِنَ المُعَلِّمِ الجَدِيدِ. لِي أَخٌ كَبِيرٌ وَأُخْتٌ كَبِيرَةٌ. لِبِلَالٍ أَخَوَانِ كَبِيرَانِ.",
+        body: "The adjective follows the noun and matches it: definite or not, gender, number, and case.\nهٰذَا كِتَابٌ جَدِيدٌ.\nهٰذَا الكِتَابُ الجَدِيدُ.\nرَأَيتُ المُعَلِّمَ الجَدِيدَ.\nA dual noun takes a dual adjective: أَخَوَانِ كَبِيرَانِ.",
       },
     ],
     examples: [
@@ -275,19 +275,19 @@ export const ARABIC2_PART4 = [
     rules: [
       {
         title: "Numbers",
-        body: "1–2 agree and describe. 3–10 oppose; the noun is plural مجرور. 11–12 agree in both halves; the noun is singular منصوب. 13–19: first half opposes, second agrees; the noun is singular منصوب. Tens have one form and decline like ون / ين; the noun is singular منصوب. 100 and 1000 have one form; the noun is singular مجرور. 12 declines in its first half only. 11 and 13–19 stay on fatḥa.",
+        body: "Six ranges. Say the range, then the noun.\n1–2 agree, and they follow the noun.\n3–10 opposite. Noun plural مجرور.\n11–12 agree in both halves. Noun one word, منصوب.\n13–19: first half opposite, second agrees. Noun one word, منصوب.\nTens: one form, ون or ين. Noun one word, منصوب.\n100 and 1000: one form. Noun one word, مجرور.\n12 declines in the first half only. 11 and 13–19 stay on fatḥa.",
       },
       {
         title: "Particles that look alike",
-        body: "مَا past negation, or a question, or “that which”. لَا present negation with damma, or prohibition with sukoon. لَنْ future negation and subjunctive. لَمْ past-through-the-present, jussive. لَمَّا “not yet”, or “when” with a past verb. بَلَى overturns a negative question. نَعَمْ agrees with it. إِنَّ after قَالَ. أَنَّ after other verbs. أَنْ plus fatḥa is the subjunctive particle. أَمْ is “or” in a question. أَوْ is “or” in a statement.",
+        body: "Learn each particle by the one job you might mix up.\nمَا past negation, or a question, or “that which”.\nلَا present, damma stays. Prohibition, sukoon.\nلَنْ future, and fatḥa. لَمْ past negative, jussive. لَمَّا not yet.\nبَلَى overturns a negative question. نَعَمْ agrees with it.\nإِنَّ after قَالَ. أَنَّ after other verbs. أَنْ plus fatḥa.\nأَمْ “or” in a question. أَوْ “or” in a statement.",
       },
       {
         title: "The verb",
-        body: "Past endings are the subject. Do not pluralise the verb if the noun subject follows it. Present prefixes are أ ت ي ن. Indicative damma, or noon. Subjunctive fatḥa, or no noon, after أَنْ، لَنْ, and “in order to”. Jussive sukoon, or no noon, after لَمْ، لَمَّا, and prohibition. Feminine plural noon never drops. Command: drop ت and the damma, add wasl if the word would start on sukoon. Hollow and defective verbs drop the weak letter in the jussive. Doubled verbs take fatḥa there.",
+        body: "Past ending = the doer. Noun after the verb: verb stays singular.\nPresent starts with أ ت ي ن.\nOrdinary: damma, or the noon stays.\nSubjunctive: fatḥa, or the noon drops.\nJussive: sukoon, or the noon drops.\nWomen’s noon never drops.\nCommand: drop ت and the damma. Hollow and defective drop the weak letter. Doubled verbs take fatḥa.",
       },
       {
         title: "Case families",
-        body: "Diptote: no tanween, and fatḥa in the مجرور, unless it has ال or is mudaaf. Sound feminine plural: kasra for منصوب and مجرور. Sound masculine plural and the tens: ون مرفوع, ين otherwise. Dual: ان مرفوع, ين otherwise. أب and أخ in idafa: waw, alif, yaa. إِنَّ and its sisters: منصوب ism, مرفوع khabar. كَانَ، لَيْسَ، لَا يَزَالُ: مرفوع ism, منصوب khabar. Adjective: follows, and matches definition, gender, number, and case.",
+        body: "Say the family, then the ending.\nDiptote: no tanween. مجرور is one fatḥa, unless ال or idafa.\nSound feminine plural: kasra for منصوب and مجرور.\nSound masculine plural and the tens: ون مرفوع, ين otherwise.\nDual: ان مرفوع, ين otherwise.\nأَب and أَخ: waw, alif, yaa.\nإِنَّ: ism منصوب, khabar مرفوع.\nكَانَ، لَيْسَ، لَا يَزَالُ: ism مرفوع, khabar منصوب.\nAdjective: follows, and matches.",
       },
     ],
     examples: [
