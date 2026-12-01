@@ -139,9 +139,42 @@ export const ARABIC2_PART3B = [
         body: "21 and 22 agree. From 23 the first half takes the opposite look.\nFeminine 21: إِحْدَى وَعِشْرُونَ طَالِبَةً.\nFeminine 22 مرفوع: اِثْنَتَانِ وَعِشْرُونَ. منصوب or مجرور: اِثْنَتَيْنِ وَعِشْرِينَ.\nFeminine 23 to 29 drop ة: ثَلَاثٌ وَعِشْرُونَ طَالِبَةً.\nThe noun stays one word, منصوب.\nTwo past verbs negated together use لَا: لَا أَكَلَ وَلَا شَرِبَ.",
       },
     ],
+    forms: {
+      title: "How each number looks",
+      groups: [
+        {
+          label: "The tens, مرفوع. One form for men and women. The noun is one word, منصوب.",
+          rows: [
+            { n: "20", ar: "عِشْرُونَ طَالِبًا", en: "twenty male students" },
+            { n: "20", ar: "عِشْرُونَ طَالِبَةً", en: "twenty female students. Same ten." },
+            { n: "30", ar: "ثَلَاثُونَ طَالِبَةً", en: "thirty" },
+            { n: "40", ar: "أَرْبَعُونَ طَالِبًا", en: "forty" },
+            { n: "50", ar: "خَمْسُونَ طَالِبًا", en: "fifty" },
+            { n: "60", ar: "سِتُّونَ طَالِبًا", en: "sixty" },
+            { n: "70", ar: "سَبْعُونَ طَالِبًا", en: "seventy" },
+            { n: "80", ar: "ثَمَانُونَ طَالِبًا", en: "eighty" },
+            { n: "90", ar: "تِسْعُونَ طَالِبًا", en: "ninety" },
+          ],
+        },
+        {
+          label: "21 to 29 with female students. 21 and 22 agree. From 23 the first half drops ة.",
+          rows: [
+            { n: "21", ar: "إِحْدَى وَعِشْرُونَ طَالِبَةً", en: "twenty-one" },
+            { n: "22", ar: "اِثْنَتَانِ وَعِشْرُونَ طَالِبَةً", en: "twenty-two, مرفوع" },
+            { n: "23", ar: "ثَلَاثٌ وَعِشْرُونَ طَالِبَةً", en: "twenty-three. No ة." },
+            { n: "24", ar: "أَرْبَعٌ وَعِشْرُونَ طَالِبَةً", en: "twenty-four" },
+            { n: "25", ar: "خَمْسٌ وَعِشْرُونَ طَالِبَةً", en: "twenty-five" },
+            { n: "26", ar: "سِتٌّ وَعِشْرُونَ طَالِبَةً", en: "twenty-six" },
+            { n: "27", ar: "سَبْعٌ وَعِشْرُونَ طَالِبَةً", en: "twenty-seven" },
+            { n: "28", ar: "ثَمَانٍ وَعِشْرُونَ طَالِبَةً", en: "twenty-eight. مرفوع drops the yaa." },
+            { n: "29", ar: "تِسْعٌ وَعِشْرُونَ طَالِبَةً", en: "twenty-nine" },
+          ],
+        },
+      ],
+    },
     examples: [
-      { ar: "فِي القَاعَةِ ثَلَاثُونَ طَالِبَةً.", en: "There are thirty female students in the hall. Thirty is مرفوع because it is the thing that is there, so it keeps ون. Female students do not change the ten. طالبة is one student, منصوب, which is what every ten takes." },
-      { ar: "نَجَحَتْ إِحْدَى وَعِشْرُونَ طَالِبَةً.", en: "Twenty-one female students passed. One agrees, so it is the feminine إحدى, not واحد. Twenty is مرفوع, with ون. The student is still one word and منصوب." },
+      { ar: "فِي القَاعَةِ ثَلَاثُونَ طَالِبَةً.", en: "There are thirty female students in the hall. Thirty is مرفوع, so it keeps ون. A feminine noun does not change the ten. The student is one word, and it is منصوب." },
+      { ar: "نَجَحَتْ إِحْدَى وَعِشْرُونَ طَالِبَةً.", en: "Twenty-one female students passed. One agrees, so it is إحدى. Twenty is مرفوع. The student is one word, and it is منصوب." },
     ],
     traps: [
       "People write ثَلَاثَةٌ وَعِشْرُونَ طَالِبَةً for twenty-three female students. طالبة is feminine, so from 3 to 9 the number drops ة. The right form is ثَلَاثٌ وَعِشْرُونَ طَالِبَةً.",
@@ -179,6 +212,24 @@ export const ARABIC2_PART3B = [
         body: "Last, give the number the case its job needs.\n1 and 2 follow the noun.\n3 to 10 decline normally: خَمْسَةُ، خَمْسَةَ، خَمْسَةِ. The noun stays مجرور.\n11 and 13 to 19 stay on fatḥa.\n12 declines only in the first half: اِثْنَا or اِثْنَيْ. عَشَرَ stays on fatḥa.",
       },
     ],
+    forms: {
+      title: "How a number in each range looks",
+      groups: [
+        {
+          label: "One phrase for each range, so you can see the shape before the chart.",
+          rows: [
+            { n: "1", ar: "طَالِبٌ وَاحِدٌ", en: "1 agrees, and it follows the noun." },
+            { n: "3", ar: "ثَلَاثَةُ طُلَّابٍ", en: "3 to 10, masculine: ة, plural مجرور." },
+            { n: "3", ar: "ثَلَاثُ طَالِبَاتٍ", en: "3 to 10, feminine: no ة." },
+            { n: "11", ar: "أَحَدَ عَشَرَ طَالِبًا", en: "11 and 12 agree. One word, منصوب." },
+            { n: "13", ar: "ثَلَاثَةَ عَشَرَ طَالِبًا", en: "13 to 19. First half has ة." },
+            { n: "20", ar: "عِشْرُونَ طَالِبًا", en: "The tens. One form. One word, منصوب." },
+            { n: "100", ar: "مِئَةُ طَالِبٍ", en: "100. One word, مجرور." },
+            { n: "1000", ar: "أَلْفُ رِيَالٍ", en: "1000. One word, مجرور." },
+          ],
+        },
+      ],
+    },
     table: {
       headers: ["Range", "Gender", "The noun"],
       rows: [
@@ -191,9 +242,9 @@ export const ARABIC2_PART3B = [
       ],
     },
     examples: [
-      { ar: "عِنْدِي مِئَةُ رِيَالٍ، وَأَلْفُ دُولَارٍ.", en: "I have a hundred riyals and a thousand dollars. مئة and ألف are مرفوع because they are what you have. The riyal and the dollar are one word each, and they are مجرور, because 100 and 1000 are joined to them. You do not put a tanween fatḥa on ريال here." },
-      { ar: "هٰذَا القَلَمُ بِخَمْسَةَ عَشَرَ رِيَالًا.", en: "This pen is for fifteen riyals. Fifteen is 13–19, so both halves stay on a fatḥa even after ب. The preposition does not change them. ريال is one word and منصوب, which is the noun after every number from 11 to 99." },
-      { ar: "ذَهَبْتُ إِلَى اثْنَتَيْ عَشْرَةَ مَدِينَةً.", en: "I went to twelve cities. إلى makes the number مجرور, so the first half of 12 declines like a dual and becomes اثنتي. عشرة stays on a fatḥa. مدينة is one city, منصوب, because 12 is still in the 11–99 range." },
+      { ar: "عِنْدِي مِئَةُ رِيَالٍ، وَأَلْفُ دُولَارٍ.", en: "I have a hundred riyals and a thousand dollars. مئة and ألف are مرفوع. Each counted noun is one word, and it is مجرور." },
+      { ar: "هٰذَا القَلَمُ بِخَمْسَةَ عَشَرَ رِيَالًا.", en: "This pen is for fifteen riyals. Both halves stay on a fatḥa after ب. ريال is one word, and it is منصوب." },
+      { ar: "ذَهَبْتُ إِلَى اثْنَتَيْ عَشْرَةَ مَدِينَةً.", en: "I went to twelve cities. إلى makes twelve مجرور, so it becomes اثنتي عشرة. The city is one word, and it is منصوب." },
     ],
     traps: [
       "Choosing the vowel before you name the range. Ask which range it is, then ask whether the number is مرفوع, منصوب, or مجرور.",

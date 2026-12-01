@@ -79,9 +79,9 @@ export const ARABIC2_PART1 = [
       },
     ],
     examples: [
-      { ar: "كَمْ قَلَمًا فِي الحَقِيبَةِ؟", en: "How many pens are in the bag? قَلَمًا is one pen, منصوب, because كم always counts with a single منصوب noun." },
-      { ar: "عِنْدِي أُخْتَانِ.", en: "I have two sisters. The dual is the subject of عندي, so it keeps the مرفوع ending ان." },
-      { ar: "رَأَيْتُ سَيَّارَتَيْنِ جَدِيدَتَيْنِ.", en: "I saw two new cars. رأيت makes them the object, so both the noun and the adjective take ين." },
+      { ar: "كَمْ قَلَمًا فِي الحَقِيبَةِ؟", en: "How many pens are in the bag? The pen is one word, and it is منصوب." },
+      { ar: "عِنْدِي أُخْتَانِ.", en: "I have two sisters. The dual is مرفوع." },
+      { ar: "رَأَيْتُ سَيَّارَتَيْنِ جَدِيدَتَيْنِ.", en: "I saw two new cars. Both words are the object, so they take ين." },
     ],
     traps: [
       "People put a plural after كَمْ. The specifying noun is one thing: كِتَابًا, not كُتُبًا.",
@@ -119,10 +119,30 @@ export const ARABIC2_PART1 = [
         body: "From 3 to 10 the number comes first, and the noun is plural مجرور.\nثَلَاثَةُ طُلَّابٍ. خَمْسَةُ كُتُبٍ. عَشَرَةُ أَقْلَامٍ.\nThe ش of عَشَرَة has a fatḥa. Eight is ثَمَانِيَة, with ة.\nYou have them, number مرفوع: عِنْدِي خَمْسَةُ كُتُبٍ.\nYou saw them, number منصوب: رَأَيْتُ خَمْسَةَ كُتُبٍ.\nYou passed them, number مجرور: مَرَرْتُ بِخَمْسَةِ كُتُبٍ.\nThe books stay plural مجرور in all three.",
       },
     ],
+    forms: {
+      title: "How each number looks",
+      groups: [
+        {
+          label: "Male students. The number is مرفوع. 1 and 2 follow the noun. From 3 the number comes first.",
+          rows: [
+            { n: "1", ar: "طَالِبٌ وَاحِدٌ", en: "one male student" },
+            { n: "2", ar: "طَالِبَانِ اثْنَانِ", en: "two male students" },
+            { n: "3", ar: "ثَلَاثَةُ طُلَّابٍ", en: "three. The number has ة." },
+            { n: "4", ar: "أَرْبَعَةُ طُلَّابٍ", en: "four" },
+            { n: "5", ar: "خَمْسَةُ طُلَّابٍ", en: "five" },
+            { n: "6", ar: "سِتَّةُ طُلَّابٍ", en: "six" },
+            { n: "7", ar: "سَبْعَةُ طُلَّابٍ", en: "seven" },
+            { n: "8", ar: "ثَمَانِيَةُ طُلَّابٍ", en: "eight. The ة stays." },
+            { n: "9", ar: "تِسْعَةُ طُلَّابٍ", en: "nine" },
+            { n: "10", ar: "عَشَرَةُ طُلَّابٍ", en: "ten. The ش has a fatḥa." },
+          ],
+        },
+      ],
+    },
     examples: [
       { ar: "فِي الفَصْلِ طَالِبٌ وَاحِدٌ.", en: "There is one student in the class. واحد comes after the noun and matches it, because 1 is an adjective." },
-      { ar: "قَرَأْتُ خَمْسَةَ كُتُبٍ.", en: "I read five books. قرأت makes the number منصوب, and books is a masculine plural, so it stays مجرور after the number." },
-      { ar: "بِكَمْ رِيَالًا هٰذَا؟", en: "How many riyals is this? This is كم from lesson 1, so ريال is one word and منصوب. It is not the 3-to-10 pattern." },
+      { ar: "قَرَأْتُ خَمْسَةَ كُتُبٍ.", en: "I read five books. The number is منصوب, and the books stay مجرور." },
+      { ar: "بِكَمْ رِيَالًا هٰذَا؟", en: "How many riyals is this? This is كم, so ريال is one word and منصوب." },
     ],
     traps: [
       "People write ثَلَاثُ طُلَّابٍ for three male students. طُلَّاب means male students, so it is masculine. From 3 to 10 the number takes the opposite look of the thing you count. The opposite of masculine is the form with ة, the round taa marbuta on the end of the number. Three male students is ثَلَاثَةُ طُلَّابٍ. ثَلَاثُ, with no ة, is the form you save for feminine things, such as female students.",
@@ -156,10 +176,30 @@ export const ARABIC2_PART1 = [
         body: "Feminine, 3 to 10: drop ة from the number. The noun stays plural مجرور.\nثَلَاثُ طَالِبَاتٍ. خَمْسُ سَيَّارَاتٍ. عَشْرُ كَلِمَاتٍ.\nThe ش of عَشْر has a sukoon. عَشَرَة, the masculine ten, has a fatḥa.\nEight drops ة and leaves the yaa unvowelled: ثَمَانِي طَالِبَاتٍ.",
       },
     ],
+    forms: {
+      title: "How each number looks",
+      groups: [
+        {
+          label: "Female students. The number is مرفوع. From 3 the ة comes off the number.",
+          rows: [
+            { n: "1", ar: "طَالِبَةٌ وَاحِدَةٌ", en: "one female student" },
+            { n: "2", ar: "طَالِبَتَانِ اثْنَتَانِ", en: "two female students" },
+            { n: "3", ar: "ثَلَاثُ طَالِبَاتٍ", en: "three. No ة." },
+            { n: "4", ar: "أَرْبَعُ طَالِبَاتٍ", en: "four" },
+            { n: "5", ar: "خَمْسُ طَالِبَاتٍ", en: "five" },
+            { n: "6", ar: "سِتُّ طَالِبَاتٍ", en: "six" },
+            { n: "7", ar: "سَبْعُ طَالِبَاتٍ", en: "seven" },
+            { n: "8", ar: "ثَمَانِي طَالِبَاتٍ", en: "eight. The yaa has no vowel." },
+            { n: "9", ar: "تِسْعُ طَالِبَاتٍ", en: "nine" },
+            { n: "10", ar: "عَشْرُ طَالِبَاتٍ", en: "ten. The ش has a sukoon." },
+          ],
+        },
+      ],
+    },
     examples: [
       { ar: "لِي أُخْتَانِ اثْنَتَانِ.", en: "I have two sisters. The dual already means two, and اثنتان agrees with it and adds the emphasis." },
       { ar: "فِي الفَصْلِ عَشْرُ طَالِبَاتٍ.", en: "There are ten female students in the class. The noun is feminine, so ten has no ة, and its ش is silent." },
-      { ar: "كَتَبْتُ ثَلَاثَ كَلِمَاتٍ.", en: "I wrote three words. Words is feminine, so three has no ة, and كتبت makes that number منصوب. The words stay plural مجرور." },
+      { ar: "كَتَبْتُ ثَلَاثَ كَلِمَاتٍ.", en: "I wrote three words. Words are feminine, so three has no ة. The number is منصوب, and the words stay مجرور." },
     ],
     traps: [
       "Copying the masculine pattern and writing خَمْسَةُ طَالِبَاتٍ. Female students take خَمْسُ.",
@@ -192,7 +232,7 @@ export const ARABIC2_PART1 = [
     examples: [
       {
         ar: "فِي الفَصْلِ عَشَرَةُ طُلَّابٍ مِنْ بِلَادٍ مُخْتَلِفَةٍ. مُحَمَّدٌ مِنَ اليَابَانِ، وَخَالِدٌ مِنَ الصِّينِ. هُمَا طَالِبَانِ جَدِيدَانِ. عِنْدَ مُحَمَّدٍ كِتَابَانِ وَقَلَمَانِ.",
-        en: "There are ten male students, so the number keeps ة and the noun is plural مجرور. Two of them are new, so both the noun and the adjective are dual. Muhammad has two books and two pens, both مرفوع duals.",
+        en: "There are ten male students. The number keeps ة, and the noun is a مجرور plural. Two of them are new, so both words are dual. Muhammad has two books and two pens, both مرفوع.",
       },
       {
         ar: "وَفِي الفَصْلِ أَيْضًا سَبْعُ طَالِبَاتٍ. لِفَاطِمَةَ أُخْتَانِ.",

@@ -17,17 +17,87 @@
 }
 
 .ar2-book,
-.pub {
+.pub,
+.ar2-course {
   --ar2-uthman: "KFGQPC Uthman Taha Naskh", "Scheherazade New", serif;
   --ar2-serif: "Source Serif 4", Georgia, "Iowan Old Style", serif;
   --ar2-ink: #1c1915;
   --ar2-muted: #6b5344;
   --ar2-rule: #e4d7c4;
   --ar2-paper: #fffdf8;
+}
+
+.ar2-book,
+.pub {
   color: var(--ar2-ink);
   font-family: var(--ar2-serif);
   font-size: 1.125rem;
   line-height: 1.7;
+}
+
+.ar2-course {
+  --ar2-ink: var(--edx-text);
+  --ar2-muted: var(--edx-text-muted);
+  --ar2-rule: var(--edx-border-light);
+  color: var(--edx-text);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+.ar2-course .course-card :is(p, li, h3) {
+  color: var(--edx-text);
+}
+
+.ar2-course .course-card :is(.ar2-section, .ar2-form-label, .ar2-form-en, .ar2-cue, .ar2-case-key) {
+  color: var(--edx-text-muted);
+}
+
+.ar2-course .course-card .ar2-plate,
+.ar2-course .course-card .ar2-form-ar,
+.ar2-course .course-card .ar2-inline {
+  color: var(--edx-text);
+}
+
+.ar2-course .ar2-rule,
+.ar2-course .ar2-forms,
+.ar2-course .ar2-table-wrap,
+.ar2-course .ar2-note {
+  margin: 0 0 1.25rem;
+}
+
+.ar2-course .ar2-lead {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.ar2-course .ar2-case-key {
+  margin-top: 0;
+}
+
+.ar2-course .course-card > .ar2-section:first-child {
+  margin-top: 0;
+}
+
+.ar2-course .ar2-gloss,
+.ar2-course .ar2-form-en,
+.ar2-course .ar2-plate,
+.ar2-course .ar2-say {
+  margin-top: 0.35rem;
+}
+
+.ar2-course-links {
+  margin: 0.85rem 0 0;
+}
+
+.ar2-course-links a {
+  color: var(--edx-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ar2-course-links a:hover {
+  text-decoration: underline;
 }
 
 .ar2-book {
@@ -214,6 +284,11 @@
   margin: 0;
   font-size: 1.08rem;
   line-height: 1.7;
+  text-wrap: pretty;
+}
+
+.ar2-ex .ar2-gloss + .ar2-gloss {
+  margin-top: 0.2rem;
 }
 
 .ar2-cue {
@@ -224,11 +299,11 @@
 
 .ar2-inline {
   font-family: var(--ar2-uthman);
-  font-size: 1.42em;
-  line-height: 1;
+  font-size: 1.05em;
+  line-height: inherit;
   unicode-bidi: isolate;
-  display: inline-block;
-  vertical-align: middle;
+  direction: rtl;
+  white-space: nowrap;
   color: #10283c;
 }
 
@@ -270,6 +345,160 @@
 .ar2-note .ar2-section {
   margin-top: 0;
   color: #8a5a12;
+}
+
+.ar2-forms {
+  margin: 22px 0 4px;
+  scroll-margin-top: 72px;
+}
+
+.ar2-form-group + .ar2-form-group {
+  margin-top: 18px;
+}
+
+.ar2-case-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 14px 0 4px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--ar2-rule);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--ar2-muted);
+}
+
+.ar2-case-key b {
+  margin-right: 0.28em;
+  font-family: var(--ar2-uthman);
+  font-size: 1.35rem;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ar2-i-marfoo {
+  color: #1b4f72;
+}
+
+.ar2-i-mansoob {
+  color: #9c2f2f;
+}
+
+.ar2-i-majroor {
+  color: #1d6b45;
+}
+
+.ar2-i-oblique {
+  color: #8a5a12;
+}
+
+.ar2-i-sukoon {
+  color: #5c4d7a;
+}
+
+.ar2-form-key {
+  margin: 0 0 12px;
+  font-size: 0.95rem;
+  color: var(--ar2-muted);
+}
+
+.ar2-swatch {
+  padding: 0 0.28em;
+  border-radius: 0.2em;
+  font-style: normal;
+}
+
+.ar2-swatch.is-count,
+.ar2-role.is-count {
+  background: #d9e8f4;
+}
+
+.ar2-swatch.is-counted,
+.ar2-role.is-counted {
+  background: #dceee3;
+}
+
+.ar2-swatch.is-count {
+  color: #1b4f72;
+}
+
+.ar2-swatch.is-counted {
+  color: #1d6b45;
+}
+
+.ar2-role {
+  border-radius: 0.18em;
+  padding: 0 0.08em;
+}
+
+.ar2-form-label {
+  margin: 0 0 4px;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--ar2-muted);
+}
+
+.ar2-form-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ar2-form {
+  padding: 6px 0 4px;
+  border-bottom: 1px solid var(--ar2-rule);
+}
+
+.ar2-form-line {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: baseline;
+  gap: 14px;
+  margin: 0;
+}
+
+.ar2-form-n {
+  flex: 0 0 auto;
+  min-width: 2.4rem;
+  font-weight: 600;
+  font-variant-numeric: oldstyle-nums;
+  text-align: right;
+  color: #8a5a12;
+}
+
+.ar2-form-ar {
+  font-family: var(--ar2-uthman);
+  font-size: 1.75rem;
+  line-height: 1.85;
+  direction: rtl;
+  text-align: right;
+}
+
+.ar2-i-marfoo,
+.ar2-i-mansoob,
+.ar2-i-majroor,
+.ar2-i-oblique,
+.ar2-i-sukoon,
+.ar2-role,
+.ar2-swatch,
+.ar2-case-key b {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.ar2-form-en {
+  margin: 0 0 2px;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  text-align: right;
+  color: var(--ar2-muted);
+}
+
+.ar2-form-n,
+.ar2-form-key {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
 }
 
 .ar2-table-wrap {
@@ -785,6 +1014,7 @@ body.ar2-publishing {
   }
 
   .ar2-ex,
+  .ar2-form,
   .ar2-note,
   .ar2-say,
   .ar2-table-wrap,

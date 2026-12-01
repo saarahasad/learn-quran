@@ -25,6 +25,25 @@ export const ARABIC2_PART2 = [
         body: "11 to 19, masculine: one noun, and that noun is منصوب.\n11 and 12 agree in both halves. 13 to 19: first half has ة, second is عَشَرَ.\nBoth halves sit on fatḥa, except the first half of 12.\nأَحَدَ عَشَرَ طَالِبًا. ثَلَاثَةَ عَشَرَ طَالِبًا.\n12 مرفوع: اِثْنَا عَشَرَ. 12 منصوب or مجرور: اِثْنَيْ عَشَرَ.\nFirst and second are ordinary adjectives: الطَّالِبُ الأَوَّلُ، الطَّالِبَةُ الأُولَى.",
       },
     ],
+    forms: {
+      title: "How each number looks",
+      groups: [
+        {
+          label: "Male students. One word, منصوب. 12 is shown مرفوع. The others stay on fatḥa.",
+          rows: [
+            { n: "11", ar: "أَحَدَ عَشَرَ طَالِبًا", en: "eleven. Both halves agree." },
+            { n: "12", ar: "اِثْنَا عَشَرَ طَالِبًا", en: "twelve, مرفوع." },
+            { n: "13", ar: "ثَلَاثَةَ عَشَرَ طَالِبًا", en: "thirteen. The first half has ة." },
+            { n: "14", ar: "أَرْبَعَةَ عَشَرَ طَالِبًا", en: "fourteen" },
+            { n: "15", ar: "خَمْسَةَ عَشَرَ طَالِبًا", en: "fifteen" },
+            { n: "16", ar: "سِتَّةَ عَشَرَ طَالِبًا", en: "sixteen" },
+            { n: "17", ar: "سَبْعَةَ عَشَرَ طَالِبًا", en: "seventeen" },
+            { n: "18", ar: "ثَمَانِيَةَ عَشَرَ طَالِبًا", en: "eighteen" },
+            { n: "19", ar: "تِسْعَةَ عَشَرَ طَالِبًا", en: "nineteen" },
+          ],
+        },
+      ],
+    },
     examples: [
       { ar: "هٰذَا الدَّرْسُ أَسْهَلُ مِنْ ذٰلِكَ.", en: "This lesson is easier than that one." },
       { ar: "فِي الفَصْلِ أَحَدَ عَشَرَ طَالِبًا.", en: "Eleven male students." },
@@ -146,6 +165,25 @@ export const ARABIC2_PART2 = [
         body: "أَيٌّ takes the case of its job.\nStarting noun, مرفوع: أَيُّهُمْ. Object, منصوب: أَيَّ كِتَابٍ. After a preposition, مجرور: بِأَيِّ قَلَمٍ.\nAfter قَالَ the hamza is kasra: إِنَّ. After other verbs it is fatḥa: أَنَّ.\nظَنَّ takes two objects, both منصوب: ظَنَنْتُ البَيْتَ قَرِيبًا.\nلِمَ paused on its own is لِمَهْ.",
       },
     ],
+    forms: {
+      title: "How each number looks",
+      groups: [
+        {
+          label: "Female students. One word, منصوب. 12 is shown مرفوع. From 13 the first half has no ة.",
+          rows: [
+            { n: "11", ar: "إِحْدَى عَشْرَةَ طَالِبَةً", en: "eleven" },
+            { n: "12", ar: "اِثْنَتَا عَشْرَةَ طَالِبَةً", en: "twelve, مرفوع." },
+            { n: "13", ar: "ثَلَاثَ عَشْرَةَ طَالِبَةً", en: "thirteen. No ة on three." },
+            { n: "14", ar: "أَرْبَعَ عَشْرَةَ طَالِبَةً", en: "fourteen" },
+            { n: "15", ar: "خَمْسَ عَشْرَةَ طَالِبَةً", en: "fifteen" },
+            { n: "16", ar: "سِتَّ عَشْرَةَ طَالِبَةً", en: "sixteen" },
+            { n: "17", ar: "سَبْعَ عَشْرَةَ طَالِبَةً", en: "seventeen" },
+            { n: "18", ar: "ثَمَانِي عَشْرَةَ طَالِبَةً", en: "eighteen. The yaa has no vowel." },
+            { n: "19", ar: "تِسْعَ عَشْرَةَ طَالِبَةً", en: "nineteen" },
+          ],
+        },
+      ],
+    },
     examples: [
       { ar: "أَيْنَ ذَهَبْتِ يَا فَاطِمَةُ؟", en: "Where did you go, Fatimah?" },
       { ar: "فِي الحَافِلَةِ إِحْدَى عَشْرَةَ طَالِبَةً.", en: "Eleven female students." },
@@ -265,6 +303,26 @@ export const ARABIC2_PART2 = [
         body: "The tens decline like ون and ين. The noun is one word, منصوب.\nمرفوع عِشْرُونَ. منصوب and مجرور عِشْرِينَ.\n21 and 22 agree: وَاحِدٌ وَعِشْرُونَ طَالِبًا.\n23 to 29, masculine: the first half takes ة. ثَلَاثَةٌ وَعِشْرُونَ طَالِبًا.\nلَعَلَّ is hope or concern. Either way it governs like إِنَّ.\nإِلَّا excepts a word, and that word is منصوب.",
       },
     ],
+    forms: {
+      title: "How each number looks",
+      groups: [
+        {
+          label: "Male students. The ten is مرفوع, with ون. The student is one word, منصوب.",
+          rows: [
+            { n: "21", ar: "وَاحِدٌ وَعِشْرُونَ طَالِبًا", en: "twenty-one. One agrees." },
+            { n: "22", ar: "اِثْنَانِ وَعِشْرُونَ طَالِبًا", en: "twenty-two" },
+            { n: "23", ar: "ثَلَاثَةٌ وَعِشْرُونَ طَالِبًا", en: "twenty-three. Three has ة." },
+            { n: "24", ar: "أَرْبَعَةٌ وَعِشْرُونَ طَالِبًا", en: "twenty-four" },
+            { n: "25", ar: "خَمْسَةٌ وَعِشْرُونَ طَالِبًا", en: "twenty-five" },
+            { n: "26", ar: "سِتَّةٌ وَعِشْرُونَ طَالِبًا", en: "twenty-six" },
+            { n: "27", ar: "سَبْعَةٌ وَعِشْرُونَ طَالِبًا", en: "twenty-seven" },
+            { n: "28", ar: "ثَمَانِيَةٌ وَعِشْرُونَ طَالِبًا", en: "twenty-eight" },
+            { n: "29", ar: "تِسْعَةٌ وَعِشْرُونَ طَالِبًا", en: "twenty-nine" },
+            { n: "30", ar: "ثَلَاثُونَ طَالِبًا", en: "thirty" },
+          ],
+        },
+      ],
+    },
     examples: [
       { ar: "يَكْتُبُ الطَّالِبُ الدَّرْسَ.", en: "The student writes the lesson." },
       { ar: "فِي الفَصْلِ خَمْسَةٌ وَعِشْرُونَ طَالِبًا.", en: "Twenty-five male students." },

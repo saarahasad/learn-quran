@@ -24,31 +24,39 @@ import "../styles/arabic2.css";
 
 const IDS = new Set(ARABIC2_LESSONS.map((lesson) => lesson.id));
 
+function lessonLabel(lesson) {
+  if (lesson.id === "start") return "Introduction";
+  if (lesson.id === "cram") return "Summary";
+  return `Lesson ${lesson.n}`;
+}
+
 function LessonBody({ lesson, onPrev, onNext, hasPrev, hasNext, done, onToggle }) {
   const [picked, setPicked] = useState({});
 
   return (
-    <article className="ar2-book">
-      <div className="ar2-tools">
-        <Link to="/arabic-2/book">The book</Link>
-        <button type="button" onClick={() => window.print()}>
-          Print this lesson
-        </button>
-      </div>
-      <LessonReading lesson={lesson} running={arabic2RunningHead(lesson.id)} standalone />
+    <article className="ar2-course">
+      <CourseLessonKicker
+        label={lessonLabel(lesson)}
+        titleAr={lesson.titleAr}
+        title={lesson.title}
+        subtitle={arabic2RunningHead(lesson.id)}
+      >
+        <p className="ar2-course-links">
+          <Link to="/arabic-2/book">Printable book</Link>
+        </p>
+      </CourseLessonKicker>
+      <LessonReading lesson={lesson} variant="course" />
       <ExerciseList
+        card
         items={lesson.checks}
         picked={picked}
         reveal
         cue="Choose an answer. The reason is given once you have chosen."
         onPick={(index, choice) => setPicked((current) => ({ ...current, [index]: choice }))}
       />
-      <p className="ar2-print-foot">
-        Arabic Language · Semester 2 · {lesson.title}
-      </p>
       <CourseLessonNav hasPrev={hasPrev} hasNext={hasNext} onPrev={onPrev} onNext={onNext}>
-        <button type="button" className="course-btn secondary" onClick={onToggle}>
-          {done ? "Studied" : "Mark studied"}
+        <button type="button" className={`course-btn ghost${done ? " done" : ""}`} onClick={onToggle}>
+          {done ? "✓ Completed" : "Mark as complete"}
         </button>
       </CourseLessonNav>
     </article>
@@ -75,7 +83,7 @@ function ExamBody({ onOpenLesson, onFinish }) {
   if (submitted) {
     const score = total - misses.length;
     return (
-      <article className="ar2-book">
+      <article className="ar2-course">
         <CourseLessonKicker label="Paper" title="Your result" titleAr="النتيجة" />
         <div className="ar2-result">
           <h3>
@@ -119,7 +127,7 @@ function ExamBody({ onOpenLesson, onFinish }) {
   }
 
   return (
-    <article className="ar2-book">
+    <article className="ar2-course">
       <CourseLessonKicker
         label={`Question ${step + 1} of ${total}`}
         title="Full paper"
@@ -134,6 +142,7 @@ function ExamBody({ onOpenLesson, onFinish }) {
         <span style={{ width: `${(answered / total) * 100}%` }} />
       </div>
       <ExerciseList
+        card
         items={[item]}
         picked={{ 0: answers[step] }}
         reveal={false}
