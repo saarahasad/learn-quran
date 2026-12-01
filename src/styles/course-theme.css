@@ -1062,8 +1062,8 @@ body {
   line-height: 1.35;
 }
 
-.course-themed .course-sidebar-lessons li > a > :not(.course-sidebar-lesson-num):not(.aq-draft-chip):not(.fiqh-sidebar-badge),
-.course-themed .course-sidebar-lessons li > button > :not(.course-sidebar-lesson-num):not(.aq-draft-chip):not(.fiqh-sidebar-badge) {
+.course-themed .course-sidebar-lessons li > a:not(.ajr-outline-matn):not(.ajr-outline-comm) > :not(.course-sidebar-lesson-num):not(.aq-draft-chip):not(.fiqh-sidebar-badge),
+.course-themed .course-sidebar-lessons li > button:not(.ajr-outline-matn):not(.ajr-outline-comm) > :not(.course-sidebar-lesson-num):not(.aq-draft-chip):not(.fiqh-sidebar-badge) {
   flex: 1 1 auto;
   min-width: 0;
   padding-top: 0.14rem;

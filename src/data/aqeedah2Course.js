@@ -47,14 +47,14 @@ export const AQEEDAH2_META = {
     "This semester we will study Tawhid al-Uluhiyah (Oneness in Divinity) and its evidences, the meaning of “Laa ilaaha illa Allah”, worship and its pillars, Tawhid al-Asma wa’s-Sifat, the categories of people regarding it, transgression regarding the names and attributes, fundamentals and principles of dealing with them, and the fruits of believing in the names and attributes of Allah. Allah is the Granter of success.",
   path: "/aqeedah-2",
   category: "Aqeedah",
-  meta: "3 units · Notes, flashcards & quiz",
+  meta: "4 units · Notes, flashcards & quiz",
   accent: "gold",
   topics: [
     "Tawhid al-Uluhiyah",
     "Laa ilaaha illa Allah",
     "Names & attributes",
   ],
-  units: 3,
+  units: 4,
 };
 
 const comingSoon = (title) => [
@@ -1632,6 +1632,176 @@ export const AQEEDAH2_UNITS = [
         icon: "18",
         draft: true,
         sections: comingSoon("The fruits of believing in the names and attributes of Allah"),
+      },
+    ],
+  },
+  {
+    id: "unit-4",
+    title: "Unit 4 — Profaning the names and attributes",
+    titleAr: "الإلحاد في الأسماء والصفات",
+    lessons: [
+      {
+        id: "ilhad-map",
+        title: "In this unit we will study",
+        icon: "19",
+        sections: [
+          {
+            type: "chapterPlate",
+            n: "4",
+            title: "Profaning the names and attributes of Allah ﷻ, and types thereof",
+          },
+          {
+            type: "studyIndex",
+            label: "In this unit we will study",
+            items: [
+              {
+                tone: "orange",
+                title: "Profaning the names and attributes of Allah ﷻ, and types thereof",
+              },
+              {
+                tone: "blue",
+                title: "Ruling on profaning the names of Allah ﷻ",
+              },
+              {
+                tone: "brown",
+                title: "Principles set out by Ahl as-Sunnah wa’l-Jama‘ah with regard to the names and attributes of Allah ﷻ",
+              },
+              {
+                tone: "green",
+                title: "Practical examples of affirming the names and attributes of Allah ﷻ according to what is mentioned in the Quran and Sunnah",
+              },
+              {
+                tone: "gold",
+                title: "Types of divine attributes",
+              },
+              {
+                tone: "blue",
+                title: "The general rule for understanding the nature of the divine attributes that are affirmed in the Quran and Sunnah",
+              },
+              {
+                tone: "grey",
+                title: "Attributes that are neither negated nor affirmed in the Quran and Sunnah",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "ilhad-types",
+        title: "Profaning the names and attributes of Allah",
+        icon: "20",
+        sections: [
+          { type: "mark", text: "Profaning the names and attributes of Allah ﷻ:" },
+          {
+            type: "prose",
+            paras: [
+              "In Arabic, the word ilhad (translated here as profaning) refers to drifting away from the way in which a thing should be understood.",
+              "In Islamic terminology, with regard to the divine names and attributes, ilhad means interpreting them in a manner contrary to what one should believe concerning them.",
+              "The right way to understand the names and attributes of Allah is to understand these names and attributes according to the apparent meaning of the words, in a manner that is befitting to Allah ﷻ, without distorting the meaning, denying the attributes, discussing how they are, or likening them to human attributes. We should also understand them in accordance with the principles followed by Ahl as-Sunnah wa’l-Jama‘ah in this regard, as mentioned above.",
+            ],
+          },
+          { type: "mark", text: "Types of profaning the divine names and attributes:" },
+          {
+            type: "reasons",
+            items: [
+              {
+                n: 1,
+                tone: "green",
+                paras: [
+                  "The first type is denying any of the divine names or any of the divine attributes to which these names refer.",
+                  "For example: The one who denies that the name ar-Rahman (the Most Gracious) is one of the names of Allah ﷻ, as the people of the Jahiliyyah did.",
+                  "Or he affirms the names, but denies what they imply of attributes, as some of the innovators said: Allah ﷻ is Most Merciful (ar-Raheem) without mercy, All-Hearing (as-Samee) without hearing.",
+                ],
+              },
+              {
+                n: 2,
+                tone: "crimson",
+                paras: [
+                  "The second type is calling Allah ﷻ by names by which He did not call Himself, as some of the philosophers did when they called God “the First Cause”; and as the Christians did when they called God “the Father”, and so on.",
+                  "The reason why this is regarded as profaning the divine names is that the names of Allah ﷻ are limited to what is mentioned in the religious texts. Therefore it is not permissible for anyone to call Allah ﷻ by any name by which He did not call Himself, because this comes under the heading of speaking about Allah without knowledge and of transgressing against the rights of Allah ﷻ.",
+                ],
+              },
+              {
+                n: 3,
+                tone: "teal",
+                paras: [
+                  "The third type is believing that these names imply attributes of Allah that are the same as attributes of created beings, so they take them as evidence to prove that the divine attributes are the same as those of created beings.",
+                  "The reason why this is regarded as profaning the divine names is that whoever believes that the names of Allah ﷻ indicate that Allah’s attributes are like those of His creation has misunderstood the divine attributes and drifted away from a proper understanding of them, and he has interpreted the words of Allah and the words of His Messenger ﷺ as confirming ideas of disbelief (kufr), because likening Allah to His creation constitutes disbelief, for it is disbelieving in the words of Allah ﷻ: {There is nothing like unto Him, and He is the Hearing, the Seeing} [ash-Shura 42:11] and {Do you know of any similarity to Him?} [Maryam 19:65].",
+                  "Naeem ibn Hammad al-Khuza‘i رحمه الله said: Whoever likens Allah to His creation has disbelieved, and whoever denies what Allah has ascribed to Himself (of names and attributes) has disbelieved. There is nothing in what Allah has attributed to Himself that could be likened to the attributes of created beings.",
+                ],
+              },
+              {
+                n: 4,
+                tone: "gold",
+                paras: [
+                  "The fourth type is deriving names of idols from the names of Allah ﷻ.",
+                  "Such as deriving the name al-Lat from al-Ilaah, and the name al-Uzza from al-Aziz, and the name Manat from al-Mannan.",
+                  "That is because the names of Allah ﷻ are exclusively His, as He says: {And to Allah belong the best names, so invoke Him by them} [al-A‘raf 7:180]. {Allah – there is no god worthy of worship except Him. To Him belong the best names} [Ta-Ha 20:8].",
+                  "Just as worship should be devoted exclusively to Him, His names and attributes belong exclusively to Him. Therefore giving these names to others in a manner that is exclusively for Allah Alone is veering away from the way in which these names should be understood.",
+                ],
+              },
+            ],
+          },
+          {
+            type: "bubbles",
+            items: [
+              { tone: "teal", text: "Denying any of the names of Allah" },
+              { tone: "purple", text: "Calling Allah by names by which He did not call Himself" },
+              { tone: "teal", text: "Believing that the divine names refer to created beings" },
+              { tone: "purple", text: "Deriving names of idols from the names of Allah" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "ilhad-ruling",
+        title: "Ruling on profaning the names of Allah",
+        icon: "21",
+        sections: [
+          { type: "mark", text: "Ruling on profaning the names of Allah ﷻ:" },
+          {
+            type: "prose",
+            paras: [
+              "Profaning the names of Allah ﷻ in any way is prohibited, because Allah ﷻ says: {To Allah belong the most beautiful names, so call on Him by them, and keep away from those who profane His names. They will be requited for what they do} [al-A‘raf 7:180].",
+              "In this verse there is a clear warning to those who profane the divine names and veer away from proper understanding of them.",
+            ],
+          },
+          { type: "mark", text: "What is meant by learning the names of Allah ﷻ" },
+          {
+            type: "prose",
+            paras: [
+              "It was narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said: «Indeed Allah has ninety-nine names, one hundred less one. Whoever learns them will enter Paradise.» Narrated by al-Bukhari and Muslim.",
+              "What is meant by learning them is a number of things:",
+            ],
+          },
+          {
+            type: "reasons",
+            items: [
+              { n: "a", tone: "teal", paras: ["Listing them"] },
+              { n: "b", tone: "teal", paras: ["Memorizing them"] },
+              { n: "c", tone: "teal", paras: ["Understanding their meanings"] },
+              { n: "d", tone: "teal", paras: ["Believing in them and venerating them"] },
+              {
+                n: "e",
+                tone: "teal",
+                paras: [
+                  "Calling upon Allah by them (in supplication or dua), which is of two types:",
+                  "The first type is the supplication (dua) of praise and worship. Allah is to be praised by His sublime names and attributes, such as saying: Alhamdu Lillahi Rabb al-Aalamin (praise be to Allah, Lord of the Worlds); Yaa man bi yadika malakut us-samawaati wa’l-ard (O You in Whose Hand is the sovereignty of the heavens and the earth).",
+                  "The second type is the supplication (dua) of seeking and asking by choosing the divine name that is appropriate to what is sought. So you may ask for whatever you are seeking, mentioning the names of Allah that are appropriate to your situation and context, such as saying: Yaa Rahman irhamni (O Most Merciful, bestow mercy on me); Yaa Lateef ultuf bi (O Most Kind, show kindness to me); Yaa Jabbar ujbur kasri (O Consoler, console me); Yaa Ghafoor ighfir li (O Oft-Forgiving, forgive me), and so on.",
+                  "It is not appropriate to say “O Most Strong (Yaa Qawiy), forgive me”, because this divine name is not appropriate to the context. By the same token it is not appropriate to say, “O Oft-Forgiving (Yaa Ghafoor), heal me,” and so on.",
+                ],
+              },
+              {
+                n: "f",
+                tone: "teal",
+                paras: [
+                  "Acting in accordance with their meanings",
+                  "This means taking the meanings into account, and committing yourself to what that implies. So if you say ar-Razzaq (the Provider), you should feel confident that Allah will provide, and that provision comes from Allah ﷻ; you should put your trust in Him for provision, so that you will not pin your hopes on any created being. If you say al-Hakeem (the Most Wise), you should submit, surrender and comply with all His commands, because they are all based on wisdom. If you say al-Quddus (the Holy), you should bring to mind the fact that Allah is far above all shortcomings. And the same applies to all the other divine names.",
+                ],
+              },
+            ],
+          },
+        ],
       },
     ],
   },

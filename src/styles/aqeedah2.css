@@ -292,6 +292,8 @@
 .aq2-index-item--gold::before { background: #f0c14b; }
 .aq2-index-item--purple::before { background: #6b4c9a; }
 .aq2-index-item--crimson::before { background: #c7365a; }
+.aq2-index-item--orange::before { background: #f08a24; }
+.aq2-index-item--grey::before { background: #b7b3ae; }
 
 .aq2-index-item div {
   padding: 0.75rem 0.95rem 0.8rem;
