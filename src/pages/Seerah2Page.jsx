@@ -56,25 +56,37 @@ function formatStudyText(text, extraKeys = []) {
   if (!text) return null;
 
   const escapeRe = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const splitter =
-    extraKeys?.length > 0
-      ? new RegExp(`(${extraKeys.map(escapeRe).join("|")})|${KEYWORD_PATTERN.source}`, "gi")
+  const extra = (extraKeys || [])
+    .map((key) => String(key).trim())
+    .filter(Boolean)
+    .sort((a, b) => b.length - a.length);
+  const keywordRe =
+    extra.length > 0
+      ? new RegExp(`\\b(?:${extra.map(escapeRe).join("|")})\\b|${KEYWORD_PATTERN.source}`, "gi")
       : KEYWORD_PATTERN;
 
   const markKeywords = (chunk, keyPrefix) => {
-    const tokens = String(chunk).split(splitter);
-    const matches = String(chunk).match(splitter) ?? [];
+    const source = String(chunk);
+    if (!source) return [];
+
     const out = [];
-    tokens.forEach((token, i) => {
-      if (token) out.push(<span key={`${keyPrefix}-t-${i}`}>{token}</span>);
-      if (matches[i]) {
-        out.push(
-          <mark key={`${keyPrefix}-k-${i}`} className="sr-key">
-            {matches[i]}
-          </mark>,
-        );
+    let last = 0;
+    let n = 0;
+    for (const match of source.matchAll(new RegExp(keywordRe.source, "gi"))) {
+      const start = match.index ?? 0;
+      if (start > last) {
+        out.push(<span key={`${keyPrefix}-t-${n++}`}>{source.slice(last, start)}</span>);
       }
-    });
+      out.push(
+        <mark key={`${keyPrefix}-k-${n++}`} className="sr-key">
+          {match[0]}
+        </mark>,
+      );
+      last = start + match[0].length;
+    }
+    if (last < source.length) {
+      out.push(<span key={`${keyPrefix}-t-${n}`}>{source.slice(last)}</span>);
+    }
     return out;
   };
 
