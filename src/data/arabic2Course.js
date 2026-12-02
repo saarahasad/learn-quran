@@ -24,7 +24,7 @@ export const ARABIC2_META = {
   nameAr: "اللغة العربية",
   tagline: "Numbers, the verb, and the endings — semester 2, lesson by lesson.",
   description:
-    "Arabic Language, semester 2, taught from the first lesson: كم and the dual, the numbers through 1000, diptotes, إن and كان, the past, present and command, the three moods, weak verbs, and the adjective. Each lesson teaches the rule, shows examples, and checks you. The paper at the end covers every lesson.",
+    "Arabic Language, semester 2, taught from the first lesson: كم and the dual, the numbers through 1000, diptotes, إن and كان, the past, present and command, the three states of the present, weak verbs, and the adjective. Each lesson teaches the rule, shows examples, and checks you. The paper at the end covers every lesson.",
   path: "/arabic-2",
   category: "Arabic Language",
   meta: "36 lessons · Checks and a full paper",
@@ -69,7 +69,7 @@ export const ARABIC2_UNITS = [
   },
   {
     id: "u5",
-    title: "5 · Moods, and the whole number",
+    title: "5 · The three states, and the whole number",
     lessons: take(["l21", "l22", "l23", "l24", "l25", "l26", "l27", "l28", "l29"]),
   },
   {

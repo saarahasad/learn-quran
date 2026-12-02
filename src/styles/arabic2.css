@@ -74,6 +74,16 @@
   margin: 0 0 1.25rem;
 }
 
+.ar2-course .ar2-focus-card {
+  background: #f4f8fb;
+  border-left: 4px solid #1b4f72;
+}
+
+.ar2-course .ar2-examples {
+  background: #f7fbf8;
+  border-left: 4px solid #1d6b45;
+}
+
 .ar2-course .ar2-lead {
   margin: 0;
   padding: 0;
@@ -205,9 +215,11 @@
 }
 
 .ar2-say {
-  margin: 0 0 4px;
-  padding: 8px 0 8px 14px;
-  border-left: 3px solid #8a5a12;
+  margin: 0 0 8px;
+  padding: 10px 14px;
+  border-left: 4px solid #8a5a12;
+  border-radius: 10px;
+  background: #f8f3e8;
 }
 
 .ar2-say-label {
@@ -247,8 +259,14 @@
 
 .ar2-lines > li {
   margin: 0;
-  padding: 8px 0;
+  padding: 10px 0;
   border-bottom: 1px solid var(--ar2-rule);
+}
+
+.ar2-lines > li.ar2-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
 }
 
 .ar2-lines > li.ar2-explain-label {
@@ -271,6 +289,73 @@
   line-height: 1.8;
   text-align: right;
   margin: 0;
+}
+
+.ar2-step-n {
+  flex: 0 0 1.65rem;
+  width: 1.65rem;
+  height: 1.65rem;
+  margin-top: 0.15rem;
+  border-radius: 999px;
+  background: #1b4f72;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.65rem;
+  text-align: center;
+}
+
+.ar2-step .ar2-gloss,
+.ar2-step .ar2-plate {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.ar2-rule.ar2-tone-0 { border-left: 4px solid #1b4f72; }
+.ar2-rule.ar2-tone-1 { border-left: 4px solid #9c2f2f; }
+.ar2-rule.ar2-tone-2 { border-left: 4px solid #1d6b45; }
+.ar2-rule.ar2-tone-3 { border-left: 4px solid #8a5a12; }
+.ar2-rule.ar2-tone-4 { border-left: 4px solid #5c4d7a; }
+
+.ar2-tone-0 .ar2-say { background: #e7f1f8; border-left-color: #1b4f72; }
+.ar2-tone-1 .ar2-say { background: #f8ecec; border-left-color: #9c2f2f; }
+.ar2-tone-2 .ar2-say { background: #e7f4ed; border-left-color: #1d6b45; }
+.ar2-tone-3 .ar2-say { background: #f8f3e8; border-left-color: #8a5a12; }
+.ar2-tone-4 .ar2-say { background: #f1eef6; border-left-color: #5c4d7a; }
+
+.ar2-tone-0 .ar2-say-label,
+.ar2-tone-0 .ar2-num,
+.ar2-tone-0 .ar2-explain-label { color: #1b4f72; }
+.ar2-tone-1 .ar2-say-label,
+.ar2-tone-1 .ar2-num,
+.ar2-tone-1 .ar2-explain-label { color: #9c2f2f; }
+.ar2-tone-2 .ar2-say-label,
+.ar2-tone-2 .ar2-num,
+.ar2-tone-2 .ar2-explain-label { color: #1d6b45; }
+.ar2-tone-3 .ar2-say-label,
+.ar2-tone-3 .ar2-num,
+.ar2-tone-3 .ar2-explain-label { color: #8a5a12; }
+.ar2-tone-4 .ar2-say-label,
+.ar2-tone-4 .ar2-num,
+.ar2-tone-4 .ar2-explain-label { color: #5c4d7a; }
+
+.ar2-tone-0 .ar2-step-n { background: #1b4f72; }
+.ar2-tone-1 .ar2-step-n { background: #9c2f2f; }
+.ar2-tone-2 .ar2-step-n { background: #1d6b45; }
+.ar2-tone-3 .ar2-step-n { background: #8a5a12; }
+.ar2-tone-4 .ar2-step-n { background: #5c4d7a; }
+
+.ar2-tone-0,
+.ar2-tone-1,
+.ar2-tone-2,
+.ar2-tone-3,
+.ar2-tone-4,
+.ar2-say,
+.ar2-step-n,
+.ar2-ex,
+.ar2-note {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
 }
 
 .ar2-num {
@@ -363,9 +448,11 @@
 .ar2-ex {
   counter-increment: ex;
   position: relative;
-  margin: 0 0 16px;
-  padding: 2px 0 6px 1.6rem;
-  border-left: 2px solid #c4a574;
+  margin: 0 0 10px;
+  padding: 8px 12px 8px 2rem;
+  border-left: 4px solid #1d6b45;
+  border-radius: 10px;
+  background: #f4faf6;
   max-width: 100%;
   min-width: 0;
   direction: ltr;
@@ -382,8 +469,10 @@
 
 .ar2-note {
   margin: 26px 0 8px;
-  padding: 2px 0 4px 16px;
-  border-left: 2px solid #8a5a12;
+  padding: 12px 14px 12px 16px;
+  border-left: 4px solid #9c2f2f;
+  border-radius: 10px;
+  background: #fdf6f4;
 }
 
 .ar2-note .ar2-section {
@@ -517,6 +606,14 @@
   line-height: 1.85;
   direction: rtl;
   text-align: right;
+}
+
+.ar2-i-marfoo,
+.ar2-i-mansoob,
+.ar2-i-majroor,
+.ar2-i-oblique,
+.ar2-i-sukoon {
+  font-weight: 700;
 }
 
 .ar2-i-marfoo,

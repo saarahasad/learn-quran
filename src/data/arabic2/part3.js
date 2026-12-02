@@ -83,15 +83,15 @@ export const ARABIC2_PART3 = [
     rules: [
       {
         title: "يُرِيدُ",
-        body: "Count the letters of the past. If the past has four letters, the present prefix takes a ضَمَّة instead of a فَتْحَة.\nأَرَادَ, he wanted, has four letters, so the present is يُرِيدُ, he wants. The ي has a ضَمَّة.\nWhen an ending with a vowel is added, the middle أَلِف drops. أَرَدْتَ is you wanted. أَرَدْتُ is I wanted.",
+        body: "The present letters أ، ت، ي، and ن usually take a فَتْحَة. On يُرِيدُ the letter takes a ضَمَّة.\nCount the past. أَرَادَ has four letters: أ ر ا د. A past of four letters puts the ضَمَّة on the present letter. A past of three letters keeps the فَتْحَة, as in يَذْهَبُ.\nهُوَ is يُرِيدُ. هِيَ is تُرِيدُ. هُمْ are يُرِيدُونَ. هُنَّ are يُرِدْنَ.\nأَنْتَ is تُرِيدُ. أَنْتِ is تُرِيدِينَ. أَنْتُمْ are تُرِيدُونَ. أَنْتُنَّ are تُرِدْنَ.\nأَنَا is أُرِيدُ. نَحْنُ is نُرِيدُ.\nThe past drops the middle أَلِف once an ending with a vowel is added. هُوَ is أَرَادَ. أَنْتَ is أَرَدْتَ. أَنَا is أَرَدْتُ.",
       },
       {
         title: "Three kinds of مَا",
-        body: "مَا is one shape with three jobs. You tell them apart from the sentence around it.\nA question: مَا اسْمُكَ؟ means what is your name?\nA past negation: مَا أَكَلْتُ شَيْئًا means I did not eat anything.\nThat which: أَشْرَبُ مَا تَشْرَبُ means I drink what you drink. Here مَا is the thing, not a question and not a negation.",
+        body: "مَا is one shape with three jobs. The words around it tell you which job it has.\nA question opens the sentence. مَا اسْمُكَ؟ means what is your name?\nA negation sits in front of a past verb. مَا أَكَلْتُ شَيْئًا means I did not eat anything. The verb stays past.\nThe third مَا means that which. It names a thing. أَشْرَبُ مَا تَشْرَبُ means I drink the thing that you drink. أَكْتُبُ مَا سَمِعْتُ means I write the thing that I heard. It is not a question, and it is not “did not”.",
       },
       {
         title: "Colours, ذُو, and two Umars",
-        body: "The feminine of a colour on the pattern أَفْعَلُ is فَعْلَاء, and that feminine is a diptote. It takes no تَنْوِين.\nأَبْيَضُ is white, a man or a masculine thing. بَيْضَاءُ is white, feminine. The same pairs are أَسْوَدُ سَوْدَاءُ, black, أَحْمَرُ حَمْرَاءُ, red, and أَصْفَرُ صَفْرَاءُ, yellow.\nThe منصوب of ذُو, possessor of, is ذَا. رَأَيْتُ رَجُلًا ذَا عِلْمٍ means I saw a man of knowledge. The man is the object, and ذَا matches him, منصوب.\nآخَر is another, masculine. أُخْرَى is another, feminine. Names on the pattern فُعَل are diptotes: عُمَرُ.\nعَمْرٌو has a silent وَاو, and it does take تَنْوِين. Do not treat that وَاو as a letter you pronounce.\nA badl is the same person said again, in the same case. جَاءَ أَخُوكَ مُحَمَّدٌ means your brother Muhammad came. Muhammad is the brother, so he is مرفوع like أَخُوكَ.\nالمصحف is the written copy. القرآن is the revelation.",
+        body: "A colour on the pattern أَفْعَلُ makes its feminine on فَعْلَاء. Both refuse تَنْوِين.\nأَبْيَضُ is white for a man or a masculine thing. بَيْضَاءُ is white for a woman or a feminine thing. The same pairs are أَسْوَدُ and سَوْدَاءُ, أَحْمَرُ and حَمْرَاءُ, أَصْفَرُ and صَفْرَاءُ.\nThe plural of these colours, for men and for women, is on فُعْل. بِيضٌ is white people or things. سُودٌ is black. حُمْرٌ is red. That plural also refuses تَنْوِين.\nذُو means possessor of. When the person is منصوب, ذُو becomes ذَا. رَأَيْتُ رَجُلًا ذَا عِلْمٍ means I saw a man of knowledge. The man is the object, so ذَا matches him.\nآخَرُ is another, masculine. أُخْرَى is another, feminine. Both refuse تَنْوِين. غَابَ إِبْرَاهِيمُ وَطَالِبٌ آخَرُ means Ibrahim and another student were absent.\nA name on the pattern فُعَل refuses تَنْوِين. عُمَرُ stays عُمَرَ when منصوب or مجرور. There is no كَسْرَة.\nعَمْرٌو is a different name. The وَاو is written and never pronounced. It is there so you do not read the name as عُمَر. When عَمْر is منصوب, the وَاو is left off, because the تَنْوِين already shows which name it is: سَأَلْتُ عَمْرًا.\nA badl is the same person said a second time. It takes the same case, the same gender, and the same number. جَاءَ أَخُوكَ مُحَمَّدٌ means your brother Muhammad came. Muhammad is the brother, so he is مرفوع like أَخُوكَ.\nغَيْر means other than, or not. The word after it is مجرور. مُسْلِمٌ غَيْرُ مُسْلِمٍ means a person who is not a Muslim. وَرَقٌ غَيْرُ مُسَطَّرٍ means unlined paper.\nالمُصْحَف is a written copy you can hold. القُرْآن is the revelation itself. A book on the shelf is a مُصْحَف, not “a Quran” in this sentence. أَشْيَاءُ, things, refuses تَنْوِين.",
       },
     ],
     examples: [
@@ -103,6 +103,11 @@ export const ARABIC2_PART3 = [
       ask("“I wanted” is:", ["أَرَدْتُ", "رَدَدْتُ", "أُرِيدُ", "يُرِيدُ"], 0, "Past of the four-letter verb, first person."),
       ask("أَشْرَبُ مَا تَشْرَبُ. This مَا is:", ["a relative", "a question", "prohibition", "a colour"], 0, "It means “that which”."),
       ask("Feminine of أَحْمَرُ is:", ["حَمْرَاءُ", "حَمْرَةٌ", "أَحْمَرَةٌ", "حَمْرَى"], 0, "The pattern is فعلاء."),
+      ask("“You, men, want” is:", ["تُرِيدُونَ", "تَرِيدُونَ", "تُرِيدُوا", "أَرَدْتُمْ"], 0, "أَرَادَ has four letters, so the present letter takes a ضَمَّة. أَنْتُمْ keep the نُون when no word of نَصْب stands in front."),
+      ask("رَأَيْتُ رَجُلًا … عِلْمٍ.", ["ذَا", "ذُو", "ذِي", "ذَاتَ"], 0, "The man is the object, so he is منصوب. ذُو becomes ذَا."),
+      ask("تُرِيدُ حَقِيبَةً …", ["أُخْرَى", "آخَرَ", "آخَرُ", "أُخْرَىً"], 0, "حقيبة is feminine, so “another” is أُخْرَى. It takes no تَنْوِين."),
+      ask("اِشْتَرَيْتُ مَا طَلَبْتَ. This مَا means:", ["that which", "what? as a question", "did not", "another"], 0, "It names the thing that was asked for. A question مَا would open the sentence."),
+      ask("السَّيَّارَةُ …", ["بَيْضَاءُ", "بَيْضَاءٌ", "أَبْيَضُ", "بَيْضَةٌ"], 0, "A feminine colour on فَعْلَاء takes no تَنْوِين. أَبْيَضُ is masculine."),
     ],
     paper: ask(
       "Choose the sentence.",
@@ -120,15 +125,15 @@ export const ARABIC2_PART3 = [
     rules: [
       {
         title: "The interpreted masdar",
-        body: "أَنْ plus a present verb names the action, the way a masdar does. The verb takes a فَتْحَة. That mood is the subjunctive.\nأُرِيدُ أَنْ أَذْهَبَ means I want to go. You can hear it as أُرِيدُ الذَّهَابَ, I want the going. The verb has become the name of the action.\nThat whole phrase can stand where a noun would be مرفوع, منصوب, or مجرور.",
+        body: "أَنْ plus a present verb names the action. The verb takes a فَتْحَة.\nأُرِيدُ أَنْ أَذْهَبَ means I want to go. You can hear the same sentence as أُرِيدُ الذَّهَابَ, I want the going. The verb has become the name of the action. Books call that phrase an interpreted masdar.\nThe phrase sits where a noun would sit. If the noun would be مرفوع, the phrase is in a مرفوع place. يُمْكِنُ أَنْ أَخْرُجَ means going out is possible. The phrase is the thing that is possible.\nIf the noun would be منصوب, the phrase is in a منصوب place. أُرِيدُ أَنْ أَجْلِسَ means I want the sitting.\nIf the noun would be مجرور, the phrase is in a مجرور place. That is the ل of purpose, in the next rule.",
       },
       {
         title: "In order to",
-        body: "The ل of “in order to” also puts a فَتْحَة on the verb. أَنْ is understood even when you do not write it.\nأَدْرُسُ العَرَبِيَّةَ لِأَفْهَمَ القُرْآنَ means I study Arabic in order to understand the Quran. لِأَفْهَمَ has a فَتْحَة because of that purpose.\nيُمْكِنُ means it is possible, and it needs an object. The أَنْ phrase is its subject, the thing that is possible.\nأَرْجُو means I hope, and it is usually followed by أَنْ.",
+        body: "The ل of “in order to” also puts a فَتْحَة on the verb. أَنْ is understood after the ل, even when you do not write it.\nأَدْرُسُ العَرَبِيَّةَ لِأَفْهَمَ القُرْآنَ means I study Arabic in order to understand the Quran. The فَتْحَة on أَفْهَمَ is from that hidden أَنْ.\nخَلَقَنَا اللَّهُ لِنَعْبُدَهُ means Allah created us in order that we worship Him.\nيُمْكِنُ means it is possible. It cannot stand alone. It needs the أَنْ phrase as the thing that is possible. أَيُمْكِنُنِي أَنْ أَجْلِسَ هُنَا؟ means may I sit here?\nأَرْجُو means I hope, and it is followed by أَنْ. سَمَحَ means to let or allow. سَمَحَ لَهُ بِالخُرُوجِ means he let him go out.",
       },
       {
         title: "The verb and a feminine subject",
-        body: "A real feminine, a woman or a girl, forces the verb to be feminine when she is the doer. جَاءَتْ فَاطِمَةُ means Fatimah came. The تْ is required.\nA thing, when the verb comes first, may stay masculine. بَقِيَ ثَلَاثُ دَقَائِقَ means three minutes remained. You may say خَرَجَ السَّيَّارَةُ or خَرَجَتِ السَّيَّارَةُ for the car went out.\nThe seasons are الرَّبِيع spring, الصَّيْف summer, الخَرِيف autumn, and الشِّتَاء winter.\nThe present of رَأَى, he saw, drops the middle letter: يَرَى، تَرَى، أَرَى، نَرَى.\nمُنْذُ is for time only. The noun after it is مجرور.",
+        body: "Look at the doer. If the doer is masculine, the verb is masculine. دَخَلَ مُحَمَّدٌ means Muhammad came in.\nIf the doer is a real feminine, a woman, a girl, or a female animal, the verb must be feminine. ذَهَبَتْ مَرْيَمُ means Maryam went. خَرَجَتِ البَقَرَةُ means the cow went out.\nIf the doer is a thing, not a person and not an animal, the verb may stay masculine. بَقِيَ ثَلَاثُ دَقَائِقَ means three minutes remained. You may also say خَرَجَتِ السَّيَّارَةُ, but خَرَجَ السَّيَّارَةُ is allowed.\nThe seasons are الرَّبِيع spring, الصَّيْف summer, الخَرِيف autumn, and الشِّتَاء winter.\nThe present of رَأَى, he saw, drops the middle letter. يَرَى is هُوَ. تَرَى is هِيَ or أَنْتَ. أَرَى is أَنَا. نَرَى is نَحْنُ.\nمُنْذُ means since, and it is for time only. It is a preposition, so the noun after it is مجرور. مَا رَأَيْتُهُ مُنْذُ يَوْمِ السَّبْتِ means I have not seen him since Saturday.",
       },
     ],
     examples: [
@@ -140,6 +145,10 @@ export const ARABIC2_PART3 = [
       ask("أُرِيدُ أَنْ …", ["أَخْرُجَ", "أَخْرُجُ", "خَرَجْتُ", "اُخْرُجْ"], 0, "أن takes the subjunctive."),
       ask("The lam in لِأَفْهَمَ means:", ["in order to", "by the author", "do not", "the"], 0, "Lam of purpose, verb in the subjunctive."),
       ask("Which subject forces a feminine verb?", ["فَاطِمَةُ", "ثَلَاثُ دَقَائِقَ", "الكِتَابُ", "الطُّلَّابُ"], 0, "A real feminine forces it. A plural of things does not."),
+      ask("أَيْنَ تُرِيدُ أَنْ تَذْهَبَ؟ The verb in the answer is:", ["أَذْهَبَ", "أَذْهَبُ", "ذَهَبْتُ", "اِذْهَبْ"], 0, "The answer is أُرِيدُ أَنْ أَذْهَبَ. أَنْ puts a فَتْحَة on the verb."),
+      ask("“I came out in order to drink” is:", ["خَرَجْتُ لِأَشْرَبَ", "خَرَجْتُ لِأَشْرَبُ", "خَرَجْتُ لِشَرِبْتُ", "خَرَجْتُ أَنْ أَشْرَبُ"], 0, "The ل of purpose puts a فَتْحَة on the present."),
+      ask("يُمْكِنُكَ أَنْ تَخْرُجَ matches:", ["يُمْكِنُكَ الخُرُوجُ", "يُمْكِنُكَ خَرَجْتَ", "يُمْكِنُكَ لِتَخْرُجُ", "يُمْكِنُكَ خَارِجٌ"], 0, "أَنْ plus the verb names the action, the same job as the masdar الخُرُوج."),
+      ask("مَرْيَمُ came. The sentence is:", ["جَاءَتْ مَرْيَمُ", "جَاءَ مَرْيَمُ", "جَاءَتْ مَرْيَمَ", "يَجِيءُ مَرْيَمُ"], 0, "A woman who does the action forces the تْ. She is the doer, so the name stays مرفوع."),
     ],
     paper: ask(
       "Choose the sentence.",
@@ -153,15 +162,15 @@ export const ARABIC2_PART3 = [
     n: "23",
     title: "The five verbs, كُلّ, and likeness",
     titleAr: "الأَفْعَالُ الخَمْسَةُ",
-    focus: "Five present verbs show their ordinary mood by keeping a noon. In the subjunctive that noon drops. The noon of the feminine plural is not one of those five, and it never drops.",
+    focus: "Five present verbs show رَفْع by keeping a نُون. After أَنْ that نُون drops, and the drop is the sign of نَصْب. The نُون of هُنَّ and أَنْتُنَّ is not one of those five, and it stays.",
     rules: [
       {
         title: "The noon",
-        body: "The subjunctive, the mood after أَنْ and لَنْ, puts a فَتْحَة on the verbs that normally end in a ضَمَّة. On the five verbs, it drops the نُون instead.\nأَنْ يَذْهَبَ is هُوَ. The ضَمَّة has become a فَتْحَة. أَنْ يَذْهَبُوا is هُمْ. The نُون is gone. أَنْ تَذْهَبِي is أَنْتِ. The نُون is gone there too.\nThe women’s نُون never drops. يَذْهَبْنَ and تَذْهَبْنَ keep it.\nأَلَّا is أَنْ plus لَا, that he not. The verb after it is still subjunctive.",
+        body: "After أَنْ and after لَنْ, a verb that ended in a ضَمَّة takes a فَتْحَة. يَذْهَبُ is هُوَ when the verb is مرفوع. أَنْ يَذْهَبَ is the same person after أَنْ.\nThe same فَتْحَة comes on تَذْهَبَ, أَذْهَبَ, and نَذْهَبَ.\nFive verbs do not use a ضَمَّة at all. Their sign of رَفْع is a نُون that stays. After أَنْ that نُون drops, and the drop is the sign of نَصْب.\nيَذْهَبُونَ is هُمْ. أَنْ يَذْهَبُوا drops the نُون. The وَاو stays.\nتَذْهَبُونَ is أَنْتُمْ. أَنْ تَذْهَبُوا drops the نُون.\nتَذْهَبِينَ is أَنْتِ. أَنْ تَذْهَبِي drops the نُون. The يَاء stays.\nThe other two of the five are the two-person verbs, in lesson 35. Their نُون drops the same way.\nيَذْهَبْنَ is هُنَّ. تَذْهَبْنَ is أَنْتُنَّ. This نُون is the women. It is not the sign, so it stays after أَنْ and after لَنْ.\nأَلَّا is أَنْ plus لَا, that he not, or that you not. The verb after it still takes the نَصْب ending. أَرْجُو أَلَّا تَأْخُذُوا means I hope that you, men, do not take it.",
       },
       {
         title: "كُلّ، كَـ, and يَا أَيُّهَا",
-        body: "The ك of “like” cannot take a pronoun. You do not say كَهُ. You say مِثْلُهُ, the like of him.\nكُلّ means all, and it agrees with the word it emphasises. كُلُّهُمْ is مرفوع, all of them as the doer or the starting noun. كُلَّهُمْ is منصوب, all of them as the object.\nA noun that already has ال is called with يَا أَيُّهَا. For a woman it is يَا أَيَّتُهَا. You do not put يَا straight onto a noun with ال.\nآهِ is a sound of pain. أُفٍّ is a sound of annoyance. آمِينَ is amen.",
+        body: "The ك of “like” is a preposition, so the noun after it is مجرور. هٰذَا البَيْتُ كَالمَسْجِدِ means this house is like the mosque. سَاعَتِي كَسَاعَتِكَ means my watch is like your watch.\nThat ك cannot hold a pronoun. You do not say كَهُ. You say مِثْلُهُ, the like of him. أَنَا مِثْلُهُ means I am like him.\nكُلّ means all, and it agrees with the word it emphasises. It is joined to a pronoun of that word. حَضَرَ الطُّلَّابُ كُلُّهُمْ means the students came, all of them. The students are مرفوع, so كُلّ is مرفوع. قَرَأْتُ الكِتَابَ كُلَّهُ means I read the book, all of it. The book is منصوب, so كُلّ is منصوب.\nيَا calls someone. If the noun has no ال, يَا sits on it: يَا بِلَالُ. If the noun already has ال, you say يَا أَيُّهَا. يَا أَيُّهَا الطُّلَّابُ means O students. For a woman, or a feminine noun, it is يَا أَيَّتُهَا.\nآهِ is a sound of pain. أُفٍّ is a sound of annoyance. آمِينَ is amen.",
       },
     ],
     examples: [
@@ -173,6 +182,11 @@ export const ARABIC2_PART3 = [
       ask("أُرِيدُ أَنْ … “you (masculine plural) go”", ["تَذْهَبُوا", "تَذْهَبُونَ", "تَذْهَبْنَ", "ذَهَبْتُمْ"], 0, "Subjunctive drops this noon."),
       ask("“I am like him” is:", ["أَنَا مِثْلُهُ", "أَنَا كَهُ", "أَنَا كِهُ", "أَنَا مِثْلِهِ"], 0, "مثل carries the pronoun, and it is the مرفوع khabar."),
       ask("رَأَيْتُ الطُّلَّابَ …", ["كُلَّهُمْ", "كُلُّهُمْ", "كُلِّهِمْ", "كُلُّهُنَّ"], 0, "كل matches the منصوب object."),
+      ask("هُمْ after أَنْ is:", ["يَذْهَبُوا", "يَذْهَبُونَ", "يَذْهَبْنَ", "ذَهَبُوا"], 0, "أَنْ يَذْهَبُوا. The نُون drops. The وَاو of هُمْ stays."),
+      ask("أَنْتِ after أَنْ is:", ["تَذْهَبِي", "تَذْهَبِينَ", "تَذْهَبْنَ", "ذَهَبْتِ"], 0, "أَنْ تَذْهَبِي. The نُون drops. The يَاء of أَنْتِ stays."),
+      ask("“I hope that you, men, do not take it” is:", ["أَرْجُو أَلَّا تَأْخُذُوا", "أَرْجُو أَلَّا تَأْخُذُونَ", "أَرْجُو أَنْ لَا تَأْخُذُونَ", "أَرْجُو لَمْ تَأْخُذُوا"], 0, "أَلَّا is أَنْ plus لَا. The verb stays منصوب, so this نُون drops."),
+      ask("Calling the students, the noun already has ال:", ["يَا أَيُّهَا الطُّلَّابُ", "يَا الطُّلَّابُ", "يَا أَيَّتُهَا الطُّلَّابُ", "يَا طَالِبُونَ"], 0, "يَا does not sit directly on a noun with ال. أَيَّتُهَا is for a woman."),
+      ask("جَاءَ الطُّلَّابُ …", ["كُلُّهُمْ", "كُلَّهُمْ", "كُلِّهِمْ", "كَهُمْ"], 0, "The students are مرفوع, so كُلّ is مرفوع. The ك of “like” cannot hold a pronoun."),
     ],
     paper: ask(
       "Which noon stays after لَنْ?",
@@ -190,11 +204,11 @@ export const ARABIC2_PART3 = [
     rules: [
       {
         title: "Three particles",
-        body: "Three particles negate three times. Learn which time each one owns.\nمَا negates the past. مَا دَرَسْتُ means I did not study. The verb stays past.\nلَا negates the present and leaves the ضَمَّة. لَا أَدْرُسُ means I do not study.\nلَنْ negates the future and puts a فَتْحَة on the verb. لَنْ أَدْرُسَ means I will not study. After لَنْ the نُون of the five verbs drops.\nNever put س and لَنْ on the same verb. لَنْ already means the future.",
+        body: "Arabic does not use one word for “not”. The time chooses the word.\nمَا negates the past. مَا دَرَسْتُ means I did not study. The verb stays past.\nلَا negates the present and leaves the ضَمَّة. لَا أَدْرُسُ means I do not study. A later lesson uses another لَا, the one that means “do not” and puts a سُكُون on the verb.\nلَنْ negates the future and puts a فَتْحَة on the verb. لَنْ أَدْرُسَ means I will not study. سَأَذْهَبُ غَدًا means I shall go tomorrow. The negative of that future is لَنْ أَذْهَبَ, not مَا and not لَا.\nAfter لَنْ the نُون of the five verbs drops, the same way it drops after أَنْ. لَنْ يَذْهَبُوا is هُمْ. لَنْ تَذْهَبِي is أَنْتِ. The نُون of هُنَّ and أَنْتُنَّ stays: لَنْ يَذْهَبْنَ.\nA question can join the hamza to لَنْ. أَلَنْ تَذْهَبِي؟ means will you, a woman, not go?\nس and لَنْ never sit on the same verb. س affirms a future. لَنْ negates a future. One verb cannot be both.",
       },
       {
         title: "Never",
-        body: "أَبَدًا means never, and it belongs with the future. قَطُّ means never, and it belongs with the past.\nلَنْ أَشْرَبَ الخَمْرَ أَبَدًا means I will never drink wine. The future negation is لَنْ, so the “never” is أَبَدًا.\nمَا كَتَبْتُ إِلَيْهِ قَطُّ means I never wrote to him. The past negation is مَا, so the “never” is قَطُّ. قَطُّ is built on a ضَمَّة. It does not decline.",
+        body: "أَبَدًا strengthens a future “not”. It belongs with لَنْ. لَنْ أَشْرَبَ الخَمْرَ أَبَدًا means I will never drink wine. لَنْ أَكْتُبَ إِلَيْهِ أَبَدًا means I will never write to him.\nقَطُّ strengthens a past “not”. It belongs with مَا. مَا كَتَبْتُ إِلَيْهِ قَطُّ means I never wrote to him. قَطُّ is built on a ضَمَّة. It does not change for case.\nDo not swap them. أَبَدًا does not sit with مَا, and قَطُّ does not sit with لَنْ.",
       },
     ],
     examples: [
@@ -206,6 +220,11 @@ export const ARABIC2_PART3 = [
       ask("“I will not write” is:", ["لَنْ أَكْتُبَ", "لَا أَكْتُبَ", "مَا أَكْتُبُ", "لَنْ كَتَبْتُ"], 0, "Future, subjunctive fatḥa."),
       ask("قَطُّ goes with:", ["the past", "the future", "the command", "كَمْ"], 0, "أبدًا is for the future."),
       ask("Which is impossible?", ["لَنْ سَيَذْهَبُ", "لَنْ يَذْهَبَ", "مَا ذَهَبَ", "لَا يَذْهَبُ"], 0, "س and لن do not combine."),
+      ask("أَتَذْهَبُونَ إِلَى المَلْعَبِ؟ “No” is:", ["لَا، لَنْ نَذْهَبَ", "لَا، لَنْ نَذْهَبُ", "لَا، لَنْ نَذْهَبُونَ", "لَا، مَا نَذْهَبُ"], 0, "A future “no” is لَنْ plus a فَتْحَة. نَحْنُ has no extra نُون to drop."),
+      ask("Put لَنْ on يَرْجِعُ:", ["لَنْ يَرْجِعَ", "لَنْ يَرْجِعُ", "لَنْ رَجَعَ", "لَنْ سَيَرْجِعُ"], 0, "لَنْ puts a فَتْحَة on a verb that had a ضَمَّة. س does not join لَنْ."),
+      ask("لَنْ أَتْرُكَ الصَّلَاةَ …", ["أَبَدًا", "قَطُّ", "لَمَّا", "مَا"], 0, "أَبَدًا is “never” for the future, beside لَنْ. قَطُّ belongs with the past."),
+      ask("The sisters will not go. The verb is:", ["لَنْ يَذْهَبْنَ", "لَنْ يَذْهَبُوا", "لَنْ يَذْهَبْنَا", "لَنْ ذَهَبْنَ"], 0, "هُنَّ keep their نُون after لَنْ. That نُون is the women."),
+      ask("The brothers will not leave. The verb is:", ["لَنْ يَخْرُجُوا", "لَنْ يَخْرُجُونَ", "لَنْ يَخْرُجْنَ", "لَنْ خَرَجُوا"], 0, "هُمْ after لَنْ lose the نُون. The وَاو stays."),
     ],
     paper: ask(
       "“Will you (feminine) not go?”",

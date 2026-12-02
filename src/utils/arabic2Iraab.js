@@ -56,9 +56,10 @@ function scan(word) {
 }
 
 function caseName(skel) {
-  if (skel === "مرفوع") return "marfoo";
-  if (skel === "منصوب") return "mansoob";
-  if (skel === "مجرور") return "majroor";
+  if (skel === "مرفوع" || skel === "رفع" || skel === "ضمة") return "marfoo";
+  if (skel === "منصوب" || skel === "نصب" || skel === "فتحة") return "mansoob";
+  if (skel === "مجرور" || skel === "جر" || skel === "كسرة") return "majroor";
+  if (skel === "مجزوم" || skel === "جزم" || skel === "سكون") return "sukoon";
   return "";
 }
 

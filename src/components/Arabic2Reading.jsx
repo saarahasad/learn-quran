@@ -20,21 +20,11 @@ export function ColoredArabic({ text }) {
 function CaseKey() {
   return (
     <p className="ar2-case-key">
-      <span>
-        <b className="ar2-i-marfoo">مرفوع</b> blue
-      </span>
-      <span>
-        <b className="ar2-i-mansoob">منصوب</b> red
-      </span>
-      <span>
-        <b className="ar2-i-majroor">مجرور</b> green
-      </span>
-      <span>
-        <b className="ar2-i-oblique">ين</b> gold, and a feminine plural’s kasra
-      </span>
-      <span>
-        <b className="ar2-i-sukoon">يَكْتُبْ</b> purple, a present on sukoon
-      </span>
+      <span className="ar2-pill is-marfoo">مرفوع</span>
+      <span className="ar2-pill is-mansoob">منصوب</span>
+      <span className="ar2-pill is-majroor">مجرور</span>
+      <span className="ar2-pill is-oblique">ين</span>
+      <span className="ar2-pill is-sukoon">سُكُون</span>
     </p>
   );
 }
@@ -123,12 +113,12 @@ export function Rich({ text }) {
       continue;
     }
     const words = arabicWords(part);
-    const before = parts[index - 1] ?? "";
     const next = parts[index + 1] ?? "";
     const list = /،/.test(part);
-    const englishAround = /[A-Za-z]/.test(before) && /[A-Za-z]/.test(next);
-    const phrase = words.length >= 2 && !isLetterList(words) && !list && !englishAround;
-    if (phrase && /^[.!?،,\s]*$/.test(next)) index += 1;
+    const englishAfter = /[A-Za-z]/.test(next);
+    const phrase = words.length >= 2 && !isLetterList(words) && !list && !englishAfter;
+    const moreAfter = parts.slice(index + 2).some((part) => part.trim());
+    if (phrase && /^[.!?،,\s]*$/.test(next) && !moreAfter) index += 1;
     if (list) {
       nodes.push(
         <span key={index}>
@@ -296,7 +286,7 @@ export function LessonReading({ lesson, running, variant = "book" }) {
         const lines = ruleLines(rule.body);
         const [say, ...points] = lines;
         return (
-          <Frame key={rule.title} course={course} className="ar2-rule">
+          <Frame key={rule.title} course={course} className={`ar2-rule ar2-tone-${index % 5}`}>
             <h3>
               <span className="ar2-num">Rule {index + 1}.</span>{" "}
               {hasArabic(rule.title) ? <Rich text={rule.title} /> : rule.title}
@@ -310,8 +300,9 @@ export function LessonReading({ lesson, running, variant = "book" }) {
             {points.length > 0 ? (
               <ul className="ar2-lines">
                 <li className="ar2-explain-label">How it works</li>
-                {points.map((line) => (
-                  <li key={line}>
+                {points.map((line, pointIndex) => (
+                  <li key={`${pointIndex}-${line}`} className="ar2-step">
+                    <span className="ar2-step-n" aria-hidden="true">{pointIndex + 1}</span>
                     <RuleLine line={line} />
                   </li>
                 ))}

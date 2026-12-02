@@ -10,19 +10,19 @@ export const ARABIC2_PART4 = [
     n: "30",
     title: "كَانَ, father, and brother",
     titleAr: "كَانَ وَالأَبُ وَالأَخُ",
-    focus: "كَانَ keeps the subject مرفوع and makes a single-word predicate منصوب.",
+    focus: "كَانَ steps in front of a nominal sentence. The starting noun stays مرفوع. If the news about it is one word, that word becomes منصوب.",
     rules: [
       {
         title: "كَانَ and لَا يَزَالُ",
-        body: "كَانَ and لَا يَزَالُ: ism مرفوع. A single-word khabar is منصوب.\nبِلَالٌ مَرِيضٌ becomes كَانَ بِلَالٌ مَرِيضًا.\nA phrase stays a phrase: كَانَ المُعَلِّمُ فِي الفَصْلِ.\nA clause stays a clause: كَانَتْ زَيْنَبُ تَقْرَأُ.",
+        body: "كَانَ comes in front of a sentence that started with a noun. The starting noun is now called the ism of كَانَ, and it stays مرفوع. The news about it is called the khabar of كَانَ.\nIf that news is one word, the word becomes منصوب. المَاءُ بَارِدٌ means the water is cold. كَانَ المَاءُ بَارِدًا means the water was cold. بِلَالٌ مَرِيضٌ becomes كَانَ بِلَالٌ مَرِيضًا.\nIf the news is a phrase, the phrase stays as it is. المُعَلِّمُ فِي الفَصْلِ becomes كَانَ المُعَلِّمُ فِي الفَصْلِ. Nothing inside the phrase changes.\nIf the news is a verb sentence, that sentence stays. كَانَتْ زَيْنَبُ تَقْرَأُ means Zaynab was reading. A feminine ism takes كَانَتْ.\nلَا يَزَالُ is a sister of كَانَ. It means still, and it does the same work. لَا يَزَالُ بِلَالٌ مَرِيضًا means Bilal is still ill.",
       },
       {
         title: "Father and brother",
-        body: "أَب and أَخ in idafa: waw, alif, yaa.\nمرفوع أَبُوكَ. منصوب أَبَاكَ. مجرور أَبِيكَ.\nذُو is the same family: ذُو، ذَا، ذِي.",
+        body: "When أَب or أَخ is joined to a noun or a pronoun, a letter is added, and that letter is the case.\nThe وَاو is مرفوع. أَيْنَ أَبُوكَ؟ means where is your father? أَيْنَ ذَهَبَ أَخُوهَا؟ means where did her brother go?\nThe أَلِف is منصوب. أَعْرِفُ أَبَاكَ means I know your father. أَرَأَيْتَ أَخَاهَا؟ means have you seen her brother?\nThe يَاء is مجرور. سَلَّمْتُ عَلَى أَبِيكَ means I greeted your father. أَخَذْتُ المَالَ مِنْ أَخِيكَ means I took the money from your brother.\nذُو is the same family. ذُو is مرفوع. ذَا is منصوب. ذِي is مجرور.",
       },
       {
         title: "قَبْلُ and the plural فَعْلَى",
-        body: "When قبل or بعد loses its noun, it is built on damma: مِنْ قَبْلُ، مِنْ بَعْدُ.\nWith the noun present it is ordinary: قَبْلَ الأَذَانِ.\nThe plural فَعْلَى is a diptote: مَرْضَى، قَتْلَى، أَسْرَى، جَرْحَى.",
+        body: "قَبْل and بَعْد are normally joined to a noun. ذَهَبْتُ قَبْلَ الأَذَانِ means I went before the adhan. The noun is there, so قَبْل is ordinary and منصوب.\nWhen that noun is dropped, قَبْل and بَعْد are built on a ضَمَّة. مِنْ قَبْلُ was مِنْ قَبْلِ ذٰلِكَ, from before that, and ذٰلِكَ was left out. مِنْ بَعْدُ was مِنْ بَعْدِهِ, from after it.\nأَذْهَبُ إِلَى المَكْتَبَةِ الآنَ، وَسَأَذْهَبُ إِلَى المَسْجِدِ مِنْ بَعْدُ means I am going to the library now, and I will go to the mosque afterwards.\nA plural on the pattern فَعْلَى refuses تَنْوِين. مَرْضَى is the plural of مَرِيض. The same pattern gives قَتْلَى the slain, أَسْرَى the captives, and جَرْحَى the wounded.",
       },
     ],
     examples: [
@@ -37,6 +37,11 @@ export const ARABIC2_PART4 = [
       ask("كَانَتْ زَيْنَبُ …", ["مَرِيضَةً", "مَرِيضَةٌ", "مَرِيضَةٍ", "مَرِيضَةُ"], 0, "Single-word khabar of kaana is منصوب."),
       ask("“I know your father” is:", ["أَعْرِفُ أَبَاكَ", "أَعْرِفُ أَبُوكَ", "أَعْرِفُ أَبِيكَ", "أَعْرِفُ أَبَكَ"], 0, "منصوب of أب in idafa is أبا."),
       ask("مَرْضَى takes no tanween because it is:", ["a diptote plural on فَعْلَى", "the dual of مريض", "a verb", "after ال"], 0, "This plural pattern is a diptote."),
+      ask("Put كَانَ on المَاءُ بَارِدٌ:", ["كَانَ المَاءُ بَارِدًا", "كَانَ المَاءَ بَارِدٌ", "كَانَ المَاءُ بَارِدٌ", "كَانَ المَاءِ بَارِدًا"], 0, "The noun of كَانَ stays مرفوع. A single-word khabar becomes منصوب."),
+      ask("Put كَانَ on النَّافِذَةُ مُغْلَقَةٌ:", ["كَانَتِ النَّافِذَةُ مُغْلَقَةً", "كَانَ النَّافِذَةُ مُغْلَقَةً", "كَانَتِ النَّافِذَةَ مُغْلَقَةٌ", "كَانَتِ النَّافِذَةُ مُغْلَقَةٌ"], 0, "A feminine noun takes كَانَتْ. The noun stays مرفوع and the single-word news is منصوب."),
+      ask("أَيْنَ ذَهَبَ … ؟ “your father”", ["أَبُوكَ", "أَبَاكَ", "أَبِيكَ", "أَبُكَ"], 0, "Father is the doer, so he is مرفوع. In idafa that is أَبُوكَ."),
+      ask("أَخَذْتُ المَالَ مِنْ … “your brother”", ["أَخِيكَ", "أَخُوكَ", "أَخَاكَ", "أَخِكَ"], 0, "After مِنْ the brother is مجرور. In idafa that is أَخِيكَ."),
+      ask("The noun after قبل is gone, so the phrase is:", ["مِنْ قَبْلُ", "مِنْ قَبْلِ", "مِنْ قَبْلَ", "قَبْلَ الأَذَانِ"], 0, "When قَبْل loses its noun it is built on a ضَمَّة. With the noun present it stays قَبْلَ."),
     ],
     paper: ask(
       "Choose the sentence.",
@@ -50,29 +55,30 @@ export const ARABIC2_PART4 = [
     n: "31",
     title: "Weak verbs, and the mithaal",
     titleAr: "الفِعْلُ المِثَالُ",
-    focus: "Name the weak letter’s seat. If it is the first letter, the present usually drops it.",
+    focus: "Every verb is three root letters. Their names come from فَعَلَ: the first is the ف, the middle is the ع, and the last is the ل. If one of them is و or ي, the verb is weak. This lesson is the weak first letter.",
     rules: [
       {
-        title: "Faa, ayn, lam",
-        body: "Name the root from فَعَلَ: faa, ayn, lam. Waw or yaa in the root makes the verb weak.\nFirst letter: وَقَفَ، وَزَنَ.\nMiddle letter: قَالَ، سَارَ.\nLast letter: دَعَا، بَكَى.\nMiddle and last: رَوَى.",
+        title: "Four seats for the weak letter",
+        body: "A weak letter is و or ي sitting in the root. Name the seat, and you know the family.\nThe first letter is the ف. If that letter is weak, the verb is المِثَال. وَزَنَ and وَقَفَ.\nThe middle letter is the ع. If that letter is weak, the verb is الأَجْوَف. قَالَ and سَارَ.\nThe last letter is the ل. If that letter is weak, the verb is النَّاقِص. دَعَا and بَكَى.\nIf the middle and the last are both weak, the verb is اللَّفِيف. رَوَى. This lesson stops at the first seat.",
       },
       {
-        title: "The mithaal present",
-        body: "A weak first letter drops in the present.\nوَزَنَ يَزِنُ. وَقَفَ يَقِفُ.\nThe command needs no hamzat al-wasl: زِنْ، قِفْ، ضَعْ.",
+        title: "Why the present drops the و",
+        body: "The present of a mithaal verb drops the و. The word then starts with a vowel, so the command needs no joining هَمْزَة.\nوَزَنَ would have made يَوْزِنُ, on the pattern of يَجْلِسُ. The و is dropped, so you say يَزِنُ.\nوَقَفَ would have made يَوْقِفُ. The present is يَقِفُ. وَجَدَ is يَجِدُ. وَضَعَ is يَضَعُ.\nThe command is that present with the prefix gone. يَزِنُ gives زِنْ. يَقِفُ gives قِفْ. يَضَعُ gives ضَعْ.\nDo not write a joining ا in front. The first letter already has a vowel, so the word can start by itself.",
       },
       {
-        title: "The diminutive",
-        body: "The diminutive makes a noun small: وَلَدٌ وُلَيْدٌ.\nهَا هُوَ ذَا here he is. هَا هِيَ ذِي here she is. هَا أَنَا ذَا here I am.\nذَهَابٌ is the masdar of ذَهَبَ.",
+        title: "A small noun, and a merged comparative",
+        body: "A noun can be made small to show that it is little, or that you are fond of it. The pattern puts a ضَمَّة on the first letter and a ي after the second.\nوَلَدٌ becomes وُلَيْدٌ. نَهْرٌ becomes نُهَيْرٌ. عَبْدٌ becomes عُبَيْدٌ. حَسَنٌ becomes حُسَيْنٌ.\nهَا هُوَ ذَا means here he is, and you say it when you find him suddenly. هَا هِيَ ذِي is here she is. هَا أَنَا ذَا is here I am.\nOne masdar pattern is فَعَال. ذَهَابٌ is the masdar of ذَهَبَ. Another is فِعَال. إِيَابٌ is the coming back.\nأَقَلُّ was أَلْقَلُ, on the pattern of أَجْمَلُ. The two identical letters merge, and the vowel moves back onto the ق, so the comparative is أَقَلُّ.\nيَجِبُ means must, and it cannot stand alone. أَنْ plus the verb is the thing that must happen, and it is the doer. يَجِبُ عَلَيْنَا أَنْ نَفْهَمَ. لَا يَجِبُ means it is not required.",
       },
     ],
     examples: [
-      { ar: "قِفْ هُنَا، وَضَعِ الكِتَابَ.", en: "Commands of mithaal verbs. No wasl alif." },
+      { ar: "قِفْ هُنَا، وَضَعِ الكِتَابَ.", en: "Commands of mithaal verbs. The و is already gone, so there is no joining ا." },
       { ar: "هَا أَنَا ذَا.", en: "Here I am." },
+      { ar: "يَجِبُ عَلَيْنَا أَنْ نَفْهَمَ.", en: "The أَنْ phrase is the doer of يجب. It sits where a مرفوع noun would sit." },
     ],
     traps: ["يَوْزِنُ. The waw of this mithaal does not stay in the present.", "اِزِنْ. The command is زِنْ."],
     checks: [
-      ask("وَقَفَ is weak in:", ["the first root letter", "the second", "the third", "all three"], 0, "That is the mithaal."),
-      ask("The present of وَزَنَ is:", ["يَزِنُ", "يَوْزِنُ", "يَزْنُ", "وَزَنَ"], 0, "The waw drops."),
+      ask("وَقَفَ is weak in:", ["the first root letter", "the second", "the third", "all three"], 0, "That is the mithaal. The weak letter is the ف."),
+      ask("The present of وَزَنَ is:", ["يَزِنُ", "يَوْزِنُ", "يَزْنُ", "وَزَنَ"], 0, "The present drops the و. The original shape was يَوْزِنُ."),
       ask("The diminutive of وَلَدٌ is:", ["وُلَيْدٌ", "أَوْلَادٌ", "وِلْدٌ", "وَلِيدٌ"], 0, "The diminutive is a small or affectionate form, not the plural."),
     ],
     paper: ask(
@@ -87,32 +93,32 @@ export const ARABIC2_PART4 = [
     n: "32",
     title: "Hollow verbs",
     titleAr: "الفِعْلُ الأَجْوَفُ",
-    focus: "The middle weak letter drops when the ending has a vowel. The first letter then shows which family the verb is.",
+    focus: "The middle letter of a hollow verb is و or ي, and you usually see it as an أَلِف. That أَلِف drops when a vowel ending would leave two letters with no vowel in a row. The first letter then shows which family the verb is.",
     rules: [
       {
-        title: "Where they come from",
-        body: "A vowelled ending drops the middle letter of a hollow verb.\nPresent with damma: the first letter takes damma. قُلْتُ.\nOtherwise the first letter takes kasra: سِرْتُ، نِمْتُ.\nAn unvowelled ending keeps the alif: قَالُوا، قَالَتْ.",
+        title: "Why the middle letter drops",
+        body: "قَالَ was قَوَلَ, and the و became an أَلِف. سَارَ was سَيَرَ. نَامَ was نَوِمَ. You see the أَلِف only while the ending has no vowel.\nA vowel ending is تُ، تَ، تِ، نَا, and the ن of the women. In front of those, the middle letter drops. Two letters with no vowel would otherwise meet.\nIf the present has a ضَمَّة, the past takes a ضَمَّة on the first letter. يَقُولُ gives قُلْتُ. This is the family of نَصَرَ يَنْصُرُ.\nIf the present has a كَسْرَة or a فَتْحَة, the past takes a كَسْرَة. يَسِيرُ gives سِرْتُ. يَنَامُ gives نِمْتُ.\nAn ending with no vowel keeps the أَلِف. قَالَ، قَالَتْ، قَالُوا.\nThe women are the exception you can already see in the present. The middle letter is gone there too, because their ن sits on a سُكُون: يَقُلْنَ، تَقُلْنَ.",
       },
       {
-        title: "Jussive and command",
-        body: "Jussive and command drop the middle letter: لَمْ يَقُلْ، قُلْ.\nThe same four forms: يَقُلْ، تَقُلْ، أَقُلْ، نَقُلْ.\nFeminine plurals keep it: يَقُلْنَ.\nظَنَّ takes two objects: ظَنَنْتُ الجَوَّ بَارِدًا.",
+        title: "مجزوم, the command, and two objects",
+        body: "لَمْ يَقُلْ was لَمْ يَقُولْ. The و and the ل would both have had no vowel, so the weak letter drops and a short vowel is left.\nThe same four forms: يَقُلْ، تَقُلْ، أَقُلْ، نَقُلْ. سَارَ gives لَمْ يَسِرْ. نَامَ gives لَمْ يَنَمْ.\nThe command drops the present letter and the middle letter. It needs no joining هَمْزَة, because the first letter already has a vowel: قُلْ، سِرْ، نَمْ.\nظَنَّ takes two objects, and both are منصوب. Without it you say الجَوُّ جَمِيلٌ. With it you say ظَنَنْتُ الجَوَّ جَمِيلًا.\nAfter an oath, a past verb is strengthened with لَقَدْ. وَاللهِ لَقَدْ رَأَيْتُهُ. The و of the oath is a preposition, so the name is مجرور. A negated past does not take لَقَدْ: وَاللهِ مَا أَكَلْتُ شَيْئًا.\nمَاتَ has two pasts. مُتُّ follows the ضَمَّة family. مِتُّ follows the كَسْرَة family. The present is only يَمُوتُ.",
       },
     ],
     examples: [
-      { ar: "قُلْتُ، وَسِرْتُ، وَنِمْتُ.", en: "Damma only for the يقول family." },
-      { ar: "لَمْ يَقُلْ شَيْئًا.", en: "Jussive hollow: the alif is gone." },
+      { ar: "قُلْتُ، وَسِرْتُ، وَنِمْتُ.", en: "A ضَمَّة on the first letter only for the يَقُولُ family. The other two take a كَسْرَة." },
+      { ar: "لَمْ يَقُلْ شَيْئًا.", en: "مجزوم of a hollow verb. The أَلِف is gone." },
     ],
-    traps: ["قَالْتُ. The alif cannot stay in front of a vowelled ending.", "لَمْ يَقُولْ. The jussive drops the waw."],
+    traps: ["قَالْتُ. The alif cannot stay in front of a vowelled ending.", "لَمْ يَقُولْ. مجزوم drops the waw."],
     checks: [
-      ask("“I said” is:", ["قُلْتُ", "قَلْتُ", "قِلْتُ", "قَالْتُ"], 0, "يقول has damma, so the past with ت takes damma."),
-      ask("“I walked” is:", ["سِرْتُ", "سُرْتُ", "سَرْتُ", "سَارْتُ"], 0, "يسير has kasra, so the first letter takes kasra."),
+      ask("“I said” is:", ["قُلْتُ", "قَلْتُ", "قِلْتُ", "قَالْتُ"], 0, "يقول has a ضَمَّة, so the past with ت takes a ضَمَّة."),
+      ask("“I walked” is:", ["سِرْتُ", "سُرْتُ", "سَرْتُ", "سَارْتُ"], 0, "يسير has a كَسْرَة, so the first letter takes a كَسْرَة."),
       ask("The command of يَنَامُ is:", ["نَمْ", "اِنَمْ", "نَامْ", "يَنَمْ"], 0, "The middle letter drops, and the word already starts with a vowel."),
     ],
     paper: ask(
       "Choose the set.",
       ["قُلْتُ / سِرْتُ / لَمْ يَقُلْ", "قِلْتُ / سُرْتُ / لَمْ يَقُولْ", "قَالْتُ / سَارْتُ / لَمْ قَالَ", "قُلْتَ meaning “I” / نَامْتُ / يَقُلْنَ with the waw deleted"],
       0,
-      "Damma for قال, kasra for سار, and the jussive drops the weak letter.",
+      "A ضَمَّة for قال, a كَسْرَة for سار, and مجزوم drops the weak letter.",
     ),
   },
   {
@@ -120,35 +126,35 @@ export const ARABIC2_PART4 = [
     n: "33",
     title: "Defective verbs",
     titleAr: "الفِعْلُ النَّاقِصُ",
-    focus: "A weak last letter becomes alif in the past, and it drops whenever it would have sukoon.",
+    focus: "The last letter is و or ي. In the past you usually see an أَلِف. That letter comes back when the ending has a vowel, and it drops whenever it would have had a سُكُون.",
     rules: [
       {
         title: "The past",
-        body: "Before a vowelled ending, the weak letter comes back.\nدَعَوْتُ. بَكَيْتُ. نَسِيتُ.\nThey, men, drop it: دَعَوْا، بَكَوْا، نَسُوا.\nShe drops it: دَعَتْ، بَكَتْ.",
+        body: "دَعَا was دَعَوَ. The و is written as a standing أَلِف. بَكَى was بَكَيَ. That ي is written as ى.\nA vowel ending brings the weak letter back. دَعَوْتُ. بَكَيْتُ. نَسِيتُ. نَسِيَ keeps the ي, because the letter before it already has a كَسْرَة.\nهُمْ drops the weak letter. The و of the plural has no vowel, so two quiet letters would meet. دَعَوْا was دَعَوُوا. بَكَوْا.\nIf the letter before that و had a كَسْرَة, the كَسْرَة becomes a ضَمَّة. نَسُوا was نَسِيُوا. You do not say نَسِوُا.\nهِيَ drops it too. دَعَتْ was دَعَاتْ. بَكَتْ. The أَلِف goes so the تْ can sit.",
       },
       {
-        title: "The present, jussive, and command",
-        body: "Present: يَدْعُو، يَبْكِي، يَنْسَى.\nJussive and command drop the weak letter and leave a short vowel.\nلَمْ يَدْعُ، اُدْعُ. لَمْ يَبْكِ، اِبْكِ. لَمْ يَنْسَ، اِنْسَ.",
+        title: "The present, مجزوم, and the command",
+        body: "The ordinary present keeps a long vowel. يَدْعُو، يَبْكِي، يَنْسَى.\nمجزوم and the command drop that vowel and leave the short one. لَمْ يَدْعُ leaves a ضَمَّة, and the command is اُدْعُ.\nلَمْ يَبْكِ leaves a كَسْرَة, and the command is اِبْكِ. لَمْ يَنْسَ leaves a فَتْحَة, and the command is اِنْسَ.\nBefore the ي of أَنْتِ the long vowel does not stay. تَدْعِينَ، تَبْكِينَ، تَنْسَيْنَ.\nأَرِنِي means show me. It is already a command, so the weak letter is gone, and نِي is me.\nAfter a negation, بَعْدُ means not yet, up to this moment. مَا رَأَيْتُهُ بَعْدُ means I have not seen him yet.",
       },
     ],
     examples: [
-      { ar: "دَعَوْتُ اللهَ، وَلَمْ يَنْسَنِي.", en: "The weak letter returns with ت, and drops in the jussive." },
-      { ar: "اُدْعُ رَبَّكَ.", en: "Command. The waw is gone. A damma remains." },
+      { ar: "دَعَوْتُ اللهَ، وَلَمْ يَنْسَنِي.", en: "The weak letter returns with تُ, and it drops when the verb is مجزوم." },
+      { ar: "اُدْعُ رَبَّكَ.", en: "Command. The waw is gone. A short ضَمَّة remains." },
     ],
     traps: [
-      "لَمْ يَدْعُوْ with the waw still written. The jussive ends in a short damma.",
-      "نَسِوُا. The kasra cannot sit before the plural waw. The vowel becomes damma: نَسُوا.",
+      "لَمْ يَدْعُوْ with the waw still written. مجزوم ends in a short ضَمَّة.",
+      "نَسِوُا. The kasra cannot sit before the plural waw. The vowel becomes a ضَمَّة: نَسُوا.",
     ],
     checks: [
-      ask("“She wept” is:", ["بَكَتْ", "بَكَاتْ", "بَكَيْتْ", "بَكْتُ"], 0, "Feminine singular past drops the weak letter."),
-      ask("Jussive of يَبْكِي is:", ["لَمْ يَبْكِ", "لَمْ يَبْكِي", "لَمْ يَبْكُ", "لَمْ بَكَى"], 0, "The yaa drops and a kasra remains."),
-      ask("“I forgot” is:", ["نَسِيتُ", "نَسَوْتُ", "نَسُوتُ", "نَسْتُ"], 0, "With a vowelled ending the yaa returns, because the middle vowel was kasra."),
+      ask("“She wept” is:", ["بَكَتْ", "بَكَاتْ", "بَكَيْتْ", "بَكْتُ"], 0, "هِيَ drops the weak letter, because the تْ has no vowel."),
+      ask("مجزوم of يَبْكِي is:", ["لَمْ يَبْكِ", "لَمْ يَبْكِي", "لَمْ يَبْكُ", "لَمْ بَكَى"], 0, "The yaa drops and a short كَسْرَة remains."),
+      ask("“I forgot” is:", ["نَسِيتُ", "نَسَوْتُ", "نَسُوتُ", "نَسْتُ"], 0, "With a vowelled ending the yaa returns, because the middle vowel was a كَسْرَة."),
     ],
     paper: ask(
       "Choose the command set.",
       ["اُدْعُ / اِبْكِ / اِنْسَ", "اُدْعُو / اِبْكِي / اِنْسَى", "دَعَا / بَكَى / نَسِيَ", "اِدْعُ / اُبْكِ / اُنْسَ"],
       0,
-      "The weak letter drops. Damma remains for the waw-verb, kasra for the yaa-verb, fatḥa for the alif-verb.",
+      "The weak letter drops. A ضَمَّة remains for the waw-verb, a كَسْرَة for the yaa-verb, a فَتْحَة for the alif-verb.",
     ),
   },
   {
@@ -156,30 +162,30 @@ export const ARABIC2_PART4 = [
     n: "34",
     title: "The doubled verb",
     titleAr: "الفِعْلُ المُضَعَّفُ",
-    focus: "The second and third root letters are the same. They separate in front of a vowelled ending.",
+    focus: "The second and third root letters are the same. They merge when the ending has no vowel, and they separate again in front of a vowel ending.",
     rules: [
       {
-        title: "What it is",
-        body: "A doubled verb merges two identical letters: حَجَّ was حَجَجَ.\nA vowelled ending separates them: حَجَجْتُ. شَمِمْتُ.\nAn unvowelled ending keeps them merged: حَجُّوا.",
+        title: "Why the two letters merge",
+        body: "حَجَّ was حَجَجَ. The two identical letters merge, and you hear one letter with a شَدَّة.\nA vowel ending separates them again. حَجَجْتُ is I performed Hajj. The ت has a vowel, so the two ج letters both appear.\nIf the past had a كَسْرَة on the middle letter, that كَسْرَة comes back when the letters separate. شَمِمْتُ is I smelled. The present of that family is يَشَمُّ.\nAn ending with no vowel keeps the merge. حَجُّوا. حَجَّتْ.",
       },
       {
-        title: "Jussive and command",
-        body: "Jussive of a doubled verb takes fatḥa, not sukoon: لَمْ يَحُجَّ.\nCommand: the same fatḥa, and no hamzat al-wasl. حُجَّ.\nFeminine plural separates the letters: يَحْجُجْنَ.",
+        title: "مجزوم and the command",
+        body: "A سُكُون would force the doubled verb to split, so مجزوم takes a فَتْحَة instead. لَمْ يَحُجَّ.\nThe command takes the same فَتْحَة, and it needs no joining هَمْزَة. The first letter already has a vowel: حُجَّ.\nهُنَّ separates the letters, because their ending puts a سُكُون before the ن. يَحْجُجْنَ.\nشَمَّ as a command looks like شَمَّ in the past. The sentence tells you which one it is.",
       },
       {
         title: "When, never, and thanks",
-        body: "لَمَّا plus a past verb can mean when. With a present, “when” is عِنْدَمَا.\nقَطُّ strengthens a past negation. أَبَدًا strengthens a future negation.\nThe polite refusal keeps the thanks: لَا، وَشُكْرًا.",
+        body: "لَمَّا in front of a past verb means when. This is a different word from the لَمَّا that means not yet.\nلَمَّا دَخَلْتُ جَلَسْتُ means when I entered, I sat. This لَمَّا wants the past only.\nWith a present verb, “when” is عِنْدَمَا. عِنْدَمَا أَذْهَبُ أَجْلِسُ.\nقَطُّ strengthens a past negation, and it does not change its ending. مَا كَتَبْتُ إِلَيْهِ قَطُّ means I have never written to him.\nأَبَدًا strengthens a future negation. Do not swap the two.\nThe polite refusal is لَا، وَشُكْرًا. The و keeps the thanks. لَا شُكْرًا would cancel the thanks.",
       },
     ],
     examples: [
-      { ar: "حَجَجْتُ، وَلَمْ يَحُجَّ، وَحُجَّ.", en: "Separated past, fatḥa in the jussive, fatḥa in the command." },
-      { ar: "لَا، وَشُكْرًا.", en: "No, and thank you." },
+      { ar: "حَجَجْتُ، وَلَمْ يَحُجَّ، وَحُجَّ.", en: "Separated past, a فَتْحَة when the verb is مجزوم, and a فَتْحَة in the command." },
+      { ar: "لَا، وَشُكْرًا.", en: "No, and thank you. The thanks stays." },
     ],
-    traps: ["لَمْ يَحْجُجْ with sukoon if the paper wants the merged form. This course uses لَمْ يَحُجَّ.", "لَا شُكْرًا. That negates the thanks."],
+    traps: ["لَمْ يَحْجُجْ with a سُكُون, if you want the merged form. This course uses لَمْ يَحُجَّ.", "لَا شُكْرًا. That negates the thanks."],
     checks: [
       ask("“I performed Hajj” is:", ["حَجَجْتُ", "حَجَّتُ", "حَجَجُوا", "حُجَّتُ"], 0, "A vowelled ending separates the two letters."),
-      ask("“He has not performed Hajj” is:", ["لَمْ يَحُجَّ", "لَمْ يَحُجُّ", "لَمْ حَجَّ", "لَمْ يَحْجُجُ"], 0, "Jussive of a doubled verb takes fatḥa, not sukoon."),
-      ask("“When I entered, I sat” uses:", ["لَمَّا with the past", "لَمَّا with the meaning “not yet”", "عِنْدَمَا only", "لَمْ"], 0, "This lamma means “when”, and it takes the past. Not-yet lamma takes the jussive present."),
+      ask("“He has not performed Hajj” is:", ["لَمْ يَحُجَّ", "لَمْ يَحُجُّ", "لَمْ حَجَّ", "لَمْ يَحْجُجُ"], 0, "مجزوم of a doubled verb takes a فَتْحَة, not a سُكُون."),
+      ask("“When I entered, I sat” uses:", ["لَمَّا with the past", "لَمَّا with the meaning “not yet”", "عِنْدَمَا only", "لَمْ"], 0, "This لَمَّا means when, and it takes the past. Not-yet لَمَّا takes the present مجزوم."),
     ],
     paper: ask(
       "Choose the polite refusal.",
@@ -193,45 +199,45 @@ export const ARABIC2_PART4 = [
     n: "35",
     title: "The dual pronouns",
     titleAr: "ضَمَائِرُ المُثَنَّى",
-    focus: "One second-person dual for masculine and feminine. The dual noon drops in the subjunctive and the jussive.",
+    focus: "Two people share one “you”. أَنْتُمَا is a man and a woman both. The dual ن drops when the verb is منصوب or مجزوم, so those two states look the same.",
     rules: [
       {
         title: "Past and present",
-        body: "Two people: one أَنْتُمَا for a man and a woman.\nهُمَا went: ذَهَبَا. هُمَا, two women: ذَهَبَتَا. أَنْتُمَا: ذَهَبْتُمَا.\nThere is no separate “we two”. Use نَحْنُ.\nPresent: يَذْهَبَانِ and تَذْهَبَانِ. Command: اِذْهَبَا.",
+        body: "In the dual, one second-person form serves a man and a woman. You do not learn a separate feminine “you two”.\nهُمَا, two men, went: ذَهَبَا. هُمَا, two women: ذَهَبَتَا. أَنْتُمَا, you two: ذَهَبْتُمَا.\nThere is no separate “we two”. Two speakers say نَحْنُ, the same word as “we”.\nThe ordinary present adds انِ. يَذْهَبَانِ is the two men. تَذْهَبَانِ is you two, and it is also the two women.\nThe command is one word for both: اِذْهَبَا. اِذْهَبَا يَا أَخَوَانِ, and اِذْهَبَا يَا أُخْتَانِ.",
       },
       {
         title: "The five verbs, completed",
-        body: "The five verbs keep their noon when ordinary, and drop it in the subjunctive and the jussive.\nيَذْهَبُونَ، تَذْهَبُونَ، تَذْهَبِينَ، يَذْهَبَانِ، تَذْهَبَانِ.\nأَنْ يَذْهَبَا. لَمْ يَذْهَبَا. Those two look the same.",
+        body: "The five verbs are the present forms whose sign of رَفْع is a ن that stays. You already know three. The dual adds the other two.\nيَذْهَبُونَ is هُمْ. تَذْهَبُونَ is أَنْتُمْ. تَذْهَبِينَ is أَنْتِ. يَذْهَبَانِ is the two men. تَذْهَبَانِ is you two.\nWhen the verb is منصوب or مجزوم, that ن drops. أَنْ يَذْهَبَا. لَمْ يَذْهَبَا.\nThose two look the same. The word in front is the difference: أَنْ makes it منصوب, and لَمْ makes it مجزوم.",
       },
       {
         title: "The loose dual pronouns",
-        body: "Loose dual pronouns take the case of their job.\nمرفوع: هُمَا، أَنْتُمَا. First person, two speakers: نَحْنُ.\nمجرور: كِتَابُهُمَا. منصوب: رَأَيْتُهُمَا.\nمَا اسْمَاكُمَا؟ asks two people their names.",
+        body: "A loose pronoun is a separate word, and it takes the case of its job.\nمرفوع, the doer: هُمَا for the two of them, a man or a woman. أَنْتُمَا for you two. Two speakers stay نَحْنُ.\nمجرور, the owner: كِتَابُهُمَا is their book. أَبُوكُمَا is your father, you two. أَبُونَا is our father.\nمنصوب, the object: رَأَيْتُهُمَا is I saw them both. رَأَيْتُكُمَا is I saw you both.\nمَا اسْمَاكُمَا؟ asks two people their names. A person has one name, so the two names may be said as a plural: أَسْمَاء.",
       },
     ],
     table: {
       headers: ["", "هُمَا", "هُمَا feminine / أَنْتُمَا"],
       rows: [
         ["Past", "ذَهَبَا", "ذَهَبَتَا / ذَهَبْتُمَا"],
-        ["Present", "يَذْهَبَانِ", "تَذْهَبَانِ"],
-        ["Subjunctive or jussive", "يَذْهَبَا", "تَذْهَبَا"],
+        ["مرفوع", "يَذْهَبَانِ", "تَذْهَبَانِ"],
+        ["منصوب or مجزوم", "يَذْهَبَا", "تَذْهَبَا"],
         ["Command", "—", "اِذْهَبَا"],
       ],
     },
     examples: [
       { ar: "اِذْهَبَا يَا أَخَوَانِ، وَاذْهَبَا يَا أُخْتَانِ.", en: "One command for both." },
-      { ar: "لَمْ تَذْهَبَا.", en: "You two did not go. The noon is gone." },
+      { ar: "لَمْ تَذْهَبَا.", en: "You two did not go. The noon is gone, and the verb is مجزوم." },
     ],
     traps: ["A separate feminine “you two” in the past. أَنْتُمَا has one verb: ذَهَبْتُمَا."],
     checks: [
-      ask("“You two went”, feminine, is:", ["ذَهَبْتُمَا", "ذَهَبْتُنَّ", "ذَهَبَتَا", "تَذْهَبَانِ"], 0, "Second person dual is one form. ذهبتا is “they”, feminine."),
-      ask("لَمْ … “the two students go”", ["يَذْهَبَا", "يَذْهَبَانِ", "يَذْهَبُوا", "ذَهَبَا"], 0, "Jussive drops the dual noon."),
-      ask("“I saw them both” is:", ["رَأَيْتُهُمَا", "رَأَيْتُهُمْ", "رَأَيْتُكُمَا", "هُمَا رَأَيْتُ"], 0, "Third person dual object is هما."),
+      ask("“You two went”, feminine, is:", ["ذَهَبْتُمَا", "ذَهَبْتُنَّ", "ذَهَبَتَا", "تَذْهَبَانِ"], 0, "Second person dual is one form. ذهبتا is they, two women."),
+      ask("لَمْ … “the two students go”", ["يَذْهَبَا", "يَذْهَبَانِ", "يَذْهَبُوا", "ذَهَبَا"], 0, "مجزوم drops the dual noon."),
+      ask("“I saw them both” is:", ["رَأَيْتُهُمَا", "رَأَيْتُهُمْ", "رَأَيْتُكُمَا", "هُمَا رَأَيْتُ"], 0, "The object pronoun for the two of them is هما."),
     ],
     paper: ask(
-      "Which pair is indicative, then subjunctive?",
+      "Which pair is مرفوع, then منصوب?",
       ["يَكْتُبَانِ / أَنْ يَكْتُبَا", "يَكْتُبَا / أَنْ يَكْتُبَانِ", "يَكْتُبُونَ / أَنْ يَكْتُبَانِ", "كَتَبَا / يَكْتُبَا"],
       0,
-      "The noon is the indicative. أن removes it.",
+      "The noon is the sign of رَفْع. أَنْ removes it, and the verb is منصوب.",
     ),
   },
   {
@@ -239,16 +245,16 @@ export const ARABIC2_PART4 = [
     n: "36",
     title: "The adjective",
     titleAr: "النَّعْتُ",
-    focus: "The adjective follows the noun, and it matches it in four things.",
+    focus: "The adjective is the نَعْت. The noun it describes is the مَنْعُوت. Arabic puts the noun first, and the adjective copies it in four things.",
     rules: [
       {
         title: "The four matches",
-        body: "The adjective follows the noun and matches it: definite or not, gender, number, and case.\nهٰذَا كِتَابٌ جَدِيدٌ.\nهٰذَا الكِتَابُ الجَدِيدُ.\nرَأَيتُ المُعَلِّمَ الجَدِيدَ.\nA dual noun takes a dual adjective: أَخَوَانِ كَبِيرَانِ.",
+        body: "The noun comes first. The adjective comes after it. English often does the opposite, so say the noun, then the describing word.\nDefinite or not. كِتَابٌ جَدِيدٌ is a new book, and neither word has ال. الكِتَابُ الجَدِيدُ is the new book, and both words have ال.\nGender. A feminine noun takes a feminine adjective. الطَّالِبَةُ الجَدِيدَةُ.\nNumber. One noun takes one adjective. Two nouns take a dual adjective. أَخَوَانِ كَبِيرَانِ. لِي أَخٌ كَبِيرٌ وَأُخْتٌ كَبِيرَةٌ.\nCase. The adjective takes the same job ending as the noun. The new teacher, مرفوع, is المُعَلِّمُ الجَدِيدُ. I asked him, so both are منصوب: سَأَلْتُ المُعَلِّمَ الجَدِيدَ. After مِنْ, both are مجرور: مِنَ المُعَلِّمِ الجَدِيدِ.",
       },
     ],
     examples: [
       { ar: "الطَّالِبَةُ الجَدِيدَةُ فِي الفَصْلِ.", en: "Definite, feminine, singular, مرفوع. All four match." },
-      { ar: "سَأَلْتُ المُعَلِّمَةَ الجَدِيدَةَ.", en: "Both منصوب." },
+      { ar: "سَأَلْتُ المُعَلِّمَةَ الجَدِيدَةَ.", en: "Both are منصوب, because she is the object." },
     ],
     traps: [
       "Putting the adjective first, as in English.",
@@ -257,7 +263,7 @@ export const ARABIC2_PART4 = [
     checks: [
       ask("“A new teacher”, object of “I saw”:", ["مُعَلِّمًا جَدِيدًا", "مُعَلِّمٌ جَدِيدٌ", "المُعَلِّمَ الجَدِيدَ", "جَدِيدًا مُعَلِّمًا"], 0, "Indefinite, masculine, singular, منصوب, noun first."),
       ask("مِنَ المُعَلِّمِ …", ["الجَدِيدِ", "الجَدِيدَ", "الجَدِيدُ", "جَدِيدٍ"], 0, "The noun is definite and مجرور, so the adjective is too."),
-      ask("The adjective in Arabic:", ["follows the noun", "precedes the noun", "is always منصوب", "never agrees in case"], 0, "The noun comes first."),
+      ask("The adjective in Arabic:", ["follows the noun", "precedes the noun", "is always منصوب", "never agrees in case"], 0, "The noun, the منعوت, comes first."),
     ],
     paper: ask(
       "Choose the phrase.",
@@ -401,15 +407,15 @@ export const ARABIC2_PART4 = [
         ],
       },
       {
-        title: "9. The present, in three moods",
+        title: "9. The present, in three states",
         titleAr: "أَحْوَالُ المُضَارِع",
         align: "start",
-        headers: ["Mood · الحَالَة", "The sign · العَلَامَة", "Example · مِثَال"],
+        headers: ["The state · الحَالَة", "The sign · العَلَامَة", "Example · مِثَال"],
         rows: [
           ["The prefix · حَرْفُ المُضَارَعَة", "أَ، تَ، يَ، or نَ", "يَكْتُبُ"],
-          ["Indicative · الرَّفْع", "A ضَمَّة, or the نُون stays", "يَكْتُبُونَ"],
-          ["Subjunctive · النَّصْب", "A فَتْحَة, or the نُون drops. After أَنْ and لَنْ", "لَنْ يَكْتُبَ"],
-          ["Jussive · الجَزْم", "A سُكُون, or the نُون drops. After لَمْ and لَا of prohibition", "لَمْ يَكْتُبْ"],
+          ["مرفوع · الرَّفْع", "A ضَمَّة, or the نُون stays", "يَكْتُبُونَ"],
+          ["منصوب · النَّصْب", "A فَتْحَة, or the نُون drops. After أَنْ and لَنْ", "لَنْ يَكْتُبَ"],
+          ["مجزوم · الجَزْم", "A سُكُون, or the نُون drops. After لَمْ and لَا of prohibition", "لَمْ يَكْتُبْ"],
           ["Feminine plural · نُونُ النِّسْوَة", "The نُون never drops", "يَكْتُبْنَ"],
           ["The five verbs · الأَفْعَالُ الخَمْسَة", "The نُون drops in النَّصْب and الجَزْم", "لَمْ يَكْتُبُوا"],
         ],
@@ -474,7 +480,7 @@ export const ARABIC2_PART4 = [
     traps: ["Opening the paper on the first option that looks familiar. Name the rule, then choose."],
     checks: [
       ask("Singular منصوب noun belongs to:", ["11–99", "3–10", "100 and 1000", "1 and 2 only"], 0, "3–10 are plural مجرور. 100 and 1000 are singular مجرور."),
-      ask("The نُون that never drops is:", ["the feminine plural نُون", "the نُون of يذهبون", "the نُون of the dual", "نُون الوِقَايَة only"], 0, "يذهبن and تذهبن keep the نُون in every mood."),
+      ask("The نُون that never drops is:", ["the feminine plural نُون", "the نُون of يذهبون", "the نُون of the dual", "نُون الوِقَايَة only"], 0, "يذهبن and تذهبن keep the نُون in every state."),
       ask("A diptote after إِلَى, with no ال and no idafa, ends in:", ["a single فَتْحَة", "تَنْوِين with a كَسْرَة", "a ضَمَّة", "the dual ان"], 0, "That is the مجرور of a diptote."),
     ],
     paper: ask(
