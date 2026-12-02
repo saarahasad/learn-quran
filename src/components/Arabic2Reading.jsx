@@ -291,6 +291,12 @@ export function LessonReading({ lesson, running, variant = "book" }) {
               <span className="ar2-num">Rule {index + 1}.</span>{" "}
               {hasArabic(rule.title) ? <Rich text={rule.title} /> : rule.title}
             </h3>
+            {rule.nameAr ? (
+              <p className="ar2-formal">
+                <span className="ar2-formal-label">The name</span>
+                <span className="ar2-formal-ar" lang="ar" dir="rtl">{rule.nameAr}</span>
+              </p>
+            ) : null}
             {say ? (
               <p className="ar2-say">
                 <span className="ar2-say-label">Remember</span>
@@ -364,8 +370,16 @@ export function LessonReading({ lesson, running, variant = "book" }) {
       {[...(lesson.tables || []), ...(lesson.table ? [lesson.table] : [])].map((table, tableIndex, tables) => {
         const prose = table.align === "start";
         const firstProse = prose && tables.findIndex((item) => item.align === "start") === tableIndex;
+        const showBab = table.babAr && tables[tableIndex - 1]?.babAr !== table.babAr;
         return (
-        <Frame key={table.title || table.headers.join("|")} course={course} className="ar2-table-wrap">
+        <div key={table.title || table.headers.join("|")} className="ar2-chart">
+        {showBab ? (
+          <header className="ar2-bab">
+            <p className="ar2-bab-kicker">{table.bab}</p>
+            <p className="ar2-bab-ar" lang="ar" dir="rtl">{table.babAr}</p>
+          </header>
+        ) : null}
+        <Frame course={course} className="ar2-table-wrap">
           {firstProse ? (
             <p className="ar2-chart-key">
               <span className="ar2-pill is-marfoo">مرفوع</span>
@@ -422,6 +436,7 @@ export function LessonReading({ lesson, running, variant = "book" }) {
             </table>
           </div>
         </Frame>
+        </div>
         );
       })}
       {lesson.examples?.length > 0 && (

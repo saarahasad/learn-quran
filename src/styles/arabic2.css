@@ -205,6 +205,39 @@
   margin: 1.7rem 0 0;
 }
 
+.ar2-formal {
+  margin: 0 0 10px;
+}
+
+.ar2-formal-label {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.ar2-formal-ar {
+  display: block;
+  font-family: var(--ar2-uthman);
+  font-size: 1.7rem;
+  line-height: 1.7;
+  text-align: right;
+  direction: rtl;
+}
+
+.ar2-tone-0 .ar2-formal-label,
+.ar2-tone-0 .ar2-formal-ar { color: #1b4f72; }
+.ar2-tone-1 .ar2-formal-label,
+.ar2-tone-1 .ar2-formal-ar { color: #9c2f2f; }
+.ar2-tone-2 .ar2-formal-label,
+.ar2-tone-2 .ar2-formal-ar { color: #1d6b45; }
+.ar2-tone-3 .ar2-formal-label,
+.ar2-tone-3 .ar2-formal-ar { color: #8a5a12; }
+.ar2-tone-4 .ar2-formal-label,
+.ar2-tone-4 .ar2-formal-ar { color: #5c4d7a; }
+
 .ar2-rule h3,
 .pub-key-lesson h3,
 .ar2-result h3 {
@@ -644,6 +677,30 @@
 
 .ar2-table-wrap {
   margin: 26px 0 8px;
+}
+
+.ar2-bab {
+  margin: 2.2rem 0 0.75rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid #1b4f72;
+}
+
+.ar2-bab-kicker {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #1b4f72;
+}
+
+.ar2-bab-ar {
+  margin: 0;
+  font-family: var(--ar2-uthman);
+  font-size: 2rem;
+  line-height: 1.6;
+  text-align: right;
+  color: #14283c;
 }
 
 .ar2-table-wrap .ar2-section {

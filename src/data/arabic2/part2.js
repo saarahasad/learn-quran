@@ -14,14 +14,17 @@ export const ARABIC2_PART2 = [
     rules: [
       {
         title: "Comparative and superlative",
+        nameAr: "اسْمُ التَّفْضِيل",
         body: "أَفْعَلُ مِنْ means more than someone else. The person you compare with comes after مِنْ, and that word is مجرور.\nThe word on the pattern أَفْعَلُ refuses تَنْوِين. You use the same shape for a man, a woman, one person, or many.\nبِلَالٌ أَطْوَلُ مِنْ آمِنَةَ. Bilal is taller than Aminah. بِلَالٌ is مرفوع because the sentence starts with him. أَطْوَلُ is the news, and it has a ضَمَّة with no تَنْوِين. آمِنَةَ is after مِنْ, so it is مجرور, and because it is a name it shows that with one فَتْحَة.\nWith a pronoun you say أَطْوَلُ مِنِّي, taller than me, or أَطْوَلُ مِنْكَ, taller than you.\nDrop مِنْ and join أَفْعَلُ to an indefinite noun, and the meaning becomes the most. فَاطِمَةُ أَكْبَرُ طَالِبَةٍ فِي الفَصْلِ means Fatimah is the oldest student in the class. طَالِبَةٍ is مجرور because it belongs to أَكْبَرُ.",
       },
       {
         title: "كَأَنَّ and لٰكِنَّ",
-        body: "كَأَنَّ and لٰكِنَّ are sisters of إِنَّ. The noun they talk about is منصوب. The news about that noun is مرفوع.\nكَأَنَّ means as if. كَأَنَّ الإِمَامَ مَرِيضٌ means it is as if the imam is ill. الإِمَامَ is the noun, so it takes a فَتْحَة. مَرِيضٌ is the news, so it stays مرفوع.\nلٰكِنَّ means but. لٰكِنَّ حَامِدًا كَسْلَانُ means but Hamid is lazy. حَامِدًا is منصوب. كَسْلَانُ is مرفوع, and it has no تَنْوِين because that pattern refuses it.\nأَلَيْسَ كَذٰلِكَ؟ means is it not so? أَيُّهُمَا means which of the two?",
+        nameAr: "إِنَّ وَأَخَوَاتُهَا",
+        body: "كَأَنَّ and لٰكِنَّ belong to إِنَّ وَأَخَوَاتُهَا, with إِنَّ، أَنَّ، and لَعَلَّ. The noun they talk about is منصوب. The news about that noun is مرفوع.\nكَأَنَّ means as if. كَأَنَّ الإِمَامَ مَرِيضٌ means it is as if the imam is ill. الإِمَامَ is the noun, so it takes a فَتْحَة. مَرِيضٌ is the news, so it stays مرفوع.\nلٰكِنَّ means but. لٰكِنَّ حَامِدًا كَسْلَانُ means but Hamid is lazy. حَامِدًا is منصوب. كَسْلَانُ is مرفوع, and it has no تَنْوِين because that pattern refuses it.\nأَلَيْسَ كَذٰلِكَ؟ means is it not so? أَيُّهُمَا means which of the two?",
       },
       {
         title: "11 to 19 with a masculine noun",
+        nameAr: "العَدَدُ المُرَكَّب",
         body: "From 11 to 19 with a masculine noun, you count one single thing, and that thing is منصوب.\n11 and 12 agree with the noun in both halves. From 13 to 19 the first half takes ة, because the thing is masculine, and the second half is عَشَرَ.\nBoth halves sit on a فَتْحَة. They do not change for the job of the sentence. The only exception is the first half of 12.\nأَحَدَ عَشَرَ طَالِبًا is eleven male students. Both halves agree, and طَالِبًا is one student, منصوب. ثَلَاثَةَ عَشَرَ طَالِبًا is thirteen. Three has taken ة.\n12 when the whole number is مرفوع is اِثْنَا عَشَرَ. When the number is منصوب or مجرور it is اِثْنَيْ عَشَرَ. عَشَرَ never leaves the فَتْحَة.\nFirst and second, as ordinary describing words, are الطَّالِبُ الأَوَّلُ and الطَّالِبَةُ الأُولَى.",
       },
     ],
@@ -74,14 +77,17 @@ export const ARABIC2_PART2 = [
     rules: [
       {
         title: "The hidden subject",
+        nameAr: "الفِعْلُ المَاضِي",
         body: "On a past verb, the ending is the person who did the action. You do not need a separate word for he or she.\nذَهَبَ already means هُوَ went. The هُوَ is hidden inside the verb. There is no extra letter.\nذَهَبَتْ already means هِيَ went. The تْ at the end is what makes it feminine.\nIf a noun comes after the verb, that noun is the one who did it, and the verb has already agreed with it. ذَهَبَتْ فَاطِمَةُ means Fatimah went. The تْ matches Fatimah, and فَاطِمَةُ is مرفوع.",
       },
       {
         title: "Endings you can see",
+        nameAr: "الضَّمَائِرُ المُتَّصِلَة",
         body: "When the ending is ت, the little vowel on that ت tells you which person. The letters look alike. The vowel is the difference.\nذَهَبْتَ, with a فَتْحَة, is أَنْتَ. ذَهَبْتِ, with a كَسْرَة, is أَنْتِ. ذَهَبْتُ, with a ضَمَّة, is أَنَا.\nA group adds more letters after that. ذَهَبْتُمْ is أَنْتُمْ. ذَهَبْتُنَّ is أَنْتُنَّ. ذَهَبْنَا is نَحْنُ.\nذَهَبُوا is هُمْ. The أَلِف written after the وَاو is silent. You do not pronounce it. ذَهَبْنَ is هُنَّ.",
       },
       {
         title: "مَا, نَعَمْ, بَلَى, لِأَنَّ",
+        nameAr: "مَا النَّافِيَة",
         body: "مَا in front of a past verb means it did not happen. مَا ذَهَبَ means he did not go. The verb stays past. Nothing about its ending changes.\nبَلَى and نَعَمْ are both yes, and they do different jobs. نَعَمْ agrees with what was said. بَلَى overturns a negative question.\nIf someone asks أَلَسْتَ مُسْلِمًا؟, are you not a Muslim?, a Muslim answers بَلَى. That yes cancels the “not”.\nلِأَنَّ means because. It governs like إِنَّ, so the noun after it is منصوب. In the course sentence, الجَوَّ is that منصوب noun.",
       },
     ],
@@ -115,14 +121,17 @@ export const ARABIC2_PART2 = [
     rules: [
       {
         title: "The subject",
+        nameAr: "الفَاعِل",
         body: "The doer, the person who does the action, is مرفوع. If that person is named after the verb, the verb stays singular even when the doer is plural.\nذَهَبَ الطُّلَّابُ means the students went. The verb is still the “he” form, because the noun comes after it. الطُّلَّابُ is مرفوع. ذَهَبَتِ الطَّالِبَاتُ is the same for female students. The كَسْرَة on the ت is only so the word can be pronounced before ال.\nذَهَبُوا الطُّلَّابُ is wrong. The و and the noun would both be claiming to be the doer.\nIf the noun comes first, the verb may show the plural. الطُّلَّابُ ذَهَبُوا means the students, they went.",
       },
       {
         title: "The object",
+        nameAr: "المَفْعُولُ بِهِ",
         body: "The object is the thing the action lands on, and it is منصوب.\nفَتَحَ الوَلَدُ البَابَ means the boy opened the door. الوَلَدُ did it, so he is مرفوع. البَابَ is what was opened, so it is منصوب. You can see the فَتْحَة on the door.\nA pronoun can be the object, and it sticks to the verb. رَأَيْتُهُ means I saw him. The ه is him.\nIn رَأَيْتُ أُمَّهُ the object is أُمَّ, his mother, and that word is منصوب. The ه only means his. It is not a second object.",
       },
       {
         title: "A kasra that helps pronunciation",
+        nameAr: "اِلْتِقَاءُ السَّاكِنَيْن",
         body: "Arabic does not like two سُكُون letters in a row. تَنْوِين is a noon you hear, and it has no vowel. If the next word starts with ال, that noon is given a كَسْرَة so you can pronounce it.\nYou see شَرِبَ حَامِدٌ المَاءَ written with a ضَمَّة and تَنْوِين on Hamid. You say it حَامِدُنِ المَاءَ. The نِ is only for the mouth. Hamid is still مرفوع.\nThe meaning is Hamid drank the water. المَاءَ is what he drank, so it is منصوب.",
       },
     ],
@@ -154,14 +163,17 @@ export const ARABIC2_PART2 = [
     rules: [
       {
         title: "ذَهَبْتِ",
+        nameAr: "تَاءُ الفَاعِل",
         body: "Four people share the letter ت. Only the vowel, or the missing vowel, tells them apart.\nذَهَبْتَ with a فَتْحَة is أَنْتَ. ذَهَبْتِ with a كَسْرَة is أَنْتِ.\nذَهَبْتُ with a ضَمَّة is أَنَا. ذَهَبَتْ with no vowel on the ت is هِيَ.\nSay the vowel out loud before you choose. The letters alone are not enough.",
       },
       {
         title: "11 to 19, feminine noun",
+        nameAr: "العَدَدُ المُرَكَّب",
         body: "From 11 to 19 with a feminine noun, you still count one thing, and that thing is منصوب. 11 and 12 agree with her. From 13 the first half drops ة, the opposite of the masculine teen.\nإِحْدَى عَشْرَةَ طَالِبَةً is eleven female students. Both halves agree, and طَالِبَةً is one student, منصوب. ثَلَاثَ عَشْرَةَ طَالِبَةً is thirteen. Three has no ة.\nThe second half is عَشْرَة, and the ش has a سُكُون. The masculine ten, عَشَرَ, has a فَتْحَة on the ش. That is how you hear which one you are saying.\nEighteen keeps the يَاء with no vowel: ثَمَانِي عَشْرَةَ.\n12 when مرفوع is اِثْنَتَا عَشْرَةَ. When منصوب or مجرور it is اِثْنَتَيْ عَشْرَةَ.",
       },
       {
         title: "أَيٌّ، أَنَّ، ظَنَّ",
+        nameAr: "أَنَّ مِنْ إِنَّ وَأَخَوَاتِهَا",
         body: "أَيٌّ means which, and it takes the ending of whatever job it is doing. It is not stuck on one vowel.\nAs the noun a sentence starts with, it is مرفوع: أَيُّهُمْ, which of them. As the object, it is منصوب: أَيَّ كِتَابٍ, which book. After a preposition it is مجرور: بِأَيِّ قَلَمٍ, with which pen.\nAfter قَالَ, he said, the word “that” has a كَسْرَة: إِنَّ. After other verbs it has a فَتْحَة: أَنَّ.\nظَنَّ means he thought, and it takes two objects. Both are منصوب. ظَنَنْتُ البَيْتَ قَرِيبًا means I thought the house was near.\nلِمَ paused on its own, with nothing after it, is said لِمَهْ.",
       },
     ],
@@ -218,6 +230,7 @@ export const ARABIC2_PART2 = [
       },
       {
         title: "Attached objects",
+        nameAr: "ضَمِيرُ النَّصْبِ المُتَّصِل",
         body: "The object pronoun is not a separate word. It sticks to the end of the verb. رَأَيْتُهُ means أَنَا saw هُوَ. تُ is أَنَا, and ه is هُوَ.\nIf the letter before the ه has a كَسْرَة, the ه takes a كَسْرَة too. رَأَيْتِهِ means أَنْتِ saw هُوَ.\nAfter a short vowel the ه is long: رَأَيْتُهُ and بِهِ. After a سُكُون or a long vowel it is short: مِنْهُ and فِيهِ.\nBefore ال, the م of تُمْ takes a ضَمَّة so two silent letters do not meet: كَتَبْتُمُ الدَّرْسَ. A feminine ت takes a كَسْرَة for the same reason: ذَهَبَتِ البِنْتُ.",
       },
       {
@@ -251,14 +264,17 @@ export const ARABIC2_PART2 = [
     rules: [
       {
         title: "Sound feminine plural",
+        nameAr: "جَمْعُ المُؤَنَّثِ السَّالِم",
         body: "A feminine plural that ends in ات does not use a فَتْحَة for منصوب. It uses a كَسْرَة for منصوب, and the same كَسْرَة for مجرور.\nمرفوع is still a ضَمَّة. الطَّالِبَاتُ means the female students, as the doer or the starting noun.\nرَأَيْتُ الطَّالِبَاتِ means I saw the female students. They are the object, but the ending is a كَسْرَة, not a فَتْحَة. مَرَرْتُ بِالطَّالِبَاتِ is after a preposition, and the ending looks the same. إِنَّ الطَّالِبَاتِ is the same كَسْرَة, because the noun of إِنَّ is منصوب.",
       },
       {
         title: "Noon of protection, and wonder",
+        nameAr: "نُونُ الوِقَايَة",
         body: "“Me” as the object of a verb is ـنِي. The ن is called the noon of protection. It sits between the verb and the ي so the verb’s ending is not swallowed.\nرَأَيْتَنِي means أَنْتَ saw me. رَأَيْتِنِي means أَنْتِ saw me. The vowel on the ت is still the person. The نِي is me.\nWonder has its own pattern, مَا أَفْعَلَهُ. مَا أَجْمَلَ هٰذِهِ السَّيَّارَةَ means how beautiful this car is. The verb after مَا sits on a فَتْحَة.",
       },
       {
         title: "Calling, كَمْ after a preposition, relatives",
+        nameAr: "النِّدَاء",
         body: "When you call one single name, you put يَا in front and give the name one ضَمَّة, with no تَنْوِين. يَا مُحَمَّدُ means O Muhammad.\nIf the name is two words joined together, the one you call is منصوب. يَا عَبْدَ اللهِ means O Abdullah. يَا أَبَا بَكْرٍ means O Abu Bakr. عَبْدَ and أَبَا are منصوب because they are joined to the next noun.\nAfter a preposition, كَمْ may be منصوب or مجرور. The thing you count is still one word.\nThe relatives are الَّذِي for a man, الَّتِي for a woman, الَّذِينَ for men, and اللَّاتِي or اللَّائِي for women.\nمَا drops its أَلِف after a preposition. You write لِمَ، بِمَ، عَمَّ، مِمَّ.",
       },
     ],
@@ -292,14 +308,17 @@ export const ARABIC2_PART2 = [
     rules: [
       {
         title: "Three tenses",
+        nameAr: "الفِعْلُ المُضَارِع",
         body: "Every present verb starts with one of four letters.\nأ is أَنَا. The verb is أَذْهَبُ.\nت is أَنْتَ or هِيَ. The verb is تَذْهَبُ. ت with ينَ is أَنْتِ.\nي is هُوَ. The verb is يَذْهَبُ. ي with ونَ is هُمْ. ي with نَ is هُنَّ.\nن is نَحْنُ. The verb is نَذْهَبُ.\nThe past says the action is finished. The present says it is happening now, or it is still ahead. The command asks someone to do it.",
       },
       {
         title: "Four patterns",
+        nameAr: "أَبْوَابُ الثُّلَاثِيّ",
         body: "You learn a verb as a pair: the past, then the present. The vowel in the middle of the present is part of that pair. You cannot guess it from the English.\nنَصَرَ يَنْصُرُ and كَتَبَ يَكْتُبُ have a ضَمَّة in the present. ضَرَبَ يَضْرِبُ and جَلَسَ يَجْلِسُ have a كَسْرَة. فَتَحَ يَفْتَحُ and سَمِعَ يَسْمَعُ have a فَتْحَة.\nسَمِعَ is heard as يَسْمَعُ, with a فَتْحَة, not a كَسْرَة. The pair is the rule.",
       },
       {
         title: "21 to 30, masculine, and لَعَلَّ",
+        nameAr: "أَلْفَاظُ العُقُود",
         body: "Twenty, thirty, and the rest of the tens behave like a masculine plural. ون means the ten is مرفوع. ين means it is منصوب or مجرور. The thing you count is one word, and that word is منصوب.\nمرفوع is عِشْرُونَ. منصوب and مجرور are عِشْرِينَ.\n21 and 22 agree with the noun. وَاحِدٌ وَعِشْرُونَ طَالِبًا is twenty-one male students. وَاحِدٌ matches طَالِبًا, the ten is مرفوع, and the student is one word, منصوب.\nFrom 23 to 29, masculine, the first half takes ة. ثَلَاثَةٌ وَعِشْرُونَ طَالِبًا is twenty-three. Three has ة because the student is male.\nلَعَلَّ is hope or concern, and either way it governs like إِنَّ: the noun is منصوب and the news is مرفوع.\nإِلَّا picks out an exception, and the word it picks out is منصوب.",
       },
     ],
@@ -356,10 +375,12 @@ export const ARABIC2_PART2 = [
       },
       {
         title: "Future and negation",
+        nameAr: "لَا النَّافِيَة",
         body: "سَ stuck to the front of a present verb pins it to the future. سَيَذْهَبُ means he will go. Do not put س inside a question in this course.\nThe question is مَتَى تَذْهَبُ؟, when do you go? Not مَتَى سَتَذْهَبُ.\nمَا in front of a past verb means did not. لَا in front of a present verb means does not, and the ضَمَّة stays. لَا يَذْهَبُ means he does not go. The verb is still ordinary present, مرفوع.",
       },
       {
         title: "The masdar, and أَخٌ لِي",
+        nameAr: "المَصْدَر",
         body: "A verb tells you the time and who did it. A masdar is the noun that names the action itself. It has no time, and it does not say who did it.\nدَخَلَ means he entered. The action is finished, and “he” is inside the verb. يَدْخُلُ means he enters, now or later.\nدُخُولٌ means entering. That is the masdar. It can sit where a noun sits, and it takes مرفوع, منصوب, or مجرور like any noun.\nأَخٌ لِي means a brother of mine, some brother, not a named one. The noun stays indefinite, so the تَنْوِين stays on أَخٌ. لِي means of mine.",
       },
     ],
@@ -393,14 +414,17 @@ export const ARABIC2_PART2 = [
     rules: [
       {
         title: "أَنْتِ، أَنْتُنَّ، نَحْنُ",
+        nameAr: "الأَفْعَالُ الخَمْسَة",
         body: "تَذْهَبِينَ is أَنْتِ. تَذْهَبْنَ is أَنْتُنَّ. نَذْهَبُ is نَحْنُ.\nتَذْهَبِينَ ends with ينَ. That person is أَنْتِ.\nتَذْهَبُ keeps تَ and has no ينَ. That person is أَنْتَ.\nتَذْهَبْنَ ends with نَ. That person is أَنْتُنَّ.\nيَذْهَبْنَ ends with the same نَ, and it starts with يَ. That person is هُنَّ.\nنَذْهَبُ starts with نَ and ends with a ضَمَّة. That person is نَحْنُ.\nأَنْتُمَا and هُمَا are the two-person pronouns. Their ending is in lesson 35.",
       },
       {
         title: "The adverb of time",
+        nameAr: "المَفْعُولُ فِيهِ",
         body: "A word that answers “when?” is منصوب. It is an adverb of time.\nرَجَعَ بِلَالٌ يَوْمَ الأَحَدِ means Bilal returned on Sunday. رَجَعَ is he returned. بِلَالٌ is the one who returned, so he is مرفوع. يَوْمَ answers when, so it is منصوب. You can see the فَتْحَة on يَوْمَ.\nThe name of the day is joined to يَوْمَ, so الأَحَدِ is مجرور. The منصوب ending belongs to يَوْمَ, not to Sunday.\nThe seven days are الأَحَد، الاِثْنَيْن، الثُّلَاثَاء، الأَرْبِعَاء، الخَمِيس، الجُمُعَة، السَّبْت.",
       },
       {
         title: "Kasra or fatḥa",
+        nameAr: "كَسْرُ هَمْزَةِ إِنَّ وَفَتْحُهَا",
         body: "After قَالَ, he said, the word “that” is إِنَّ. The هَمْزَة has a كَسْرَة. After any other verb it is أَنَّ, and the هَمْزَة has a فَتْحَة.\nقَالَ إِنَّهُ مَرِيضٌ means he said that he is ill. Saying is قَالَ, so the hamza is broken.\nعَرَفْتُ أَنَّهُ مَرِيضٌ means I knew that he is ill. Knowing is not saying, so the hamza is open.\nEither way, the noun being talked about is منصوب and the news is مرفوع. Here the noun is the attached ه, and مَرِيضٌ is the news, so it stays مرفوع.",
       },
     ],
@@ -435,6 +459,7 @@ export const ARABIC2_PART2 = [
       },
       {
         title: "The sign of رَفْع",
+        nameAr: "الأَفْعَالُ الخَمْسَة",
         body: "Nothing stands in front of the verb, so the verb is مرفوع. The sign is a ضَمَّة, or a نُون that stays.\nيَذْهَبُ is هُوَ. Nothing stands in front of it. The last letter has a ضَمَّة. That ضَمَّة is the sign of رَفْع.\nA word of نَصْب, such as أَنْ, changes this sign later. A word of جَزْم, such as لَمْ, changes it too. Neither word is in this table, so the verb stays مرفوع.\nتَذْهَبُ is هِيَ or أَنْتَ. أَذْهَبُ is أَنَا. نَذْهَبُ is نَحْنُ. Each of these has the same ضَمَّة, so each one is مرفوع.\nيَذْهَبُونَ is هُمْ. The ending is ونَ. There is no ضَمَّة on it. The نُون that stays is the sign of رَفْع.\nتَذْهَبُونَ is أَنْتُمْ. The sign is that same نُون.\nتَذْهَبِينَ is أَنْتِ. The ending is ينَ. The sign is that the نُون stays.\nArabic books call يَذْهَبُونَ, تَذْهَبُونَ, and تَذْهَبِينَ three of the five verbs, الأَفْعَالُ الخَمْسَة. The other two are the two-person verbs, in lesson 35. On all five, the sign of رَفْع is the نُون staying.\nيَذْهَبْنَ is هُنَّ. تَذْهَبْنَ is أَنْتُنَّ. This نُون is the women themselves. It is not the sign of رَفْع. The letter before it has a سُكُون. When the نُون of the five verbs drops, this one stays.",
       },
     ],

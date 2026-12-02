@@ -15,6 +15,7 @@ export const ARABIC2_PART1 = [
     rules: [
       {
         title: "مرفوع، منصوب، مجرور",
+        nameAr: "الإِعْرَاب",
         body: "A noun does a job in the sentence, and the last vowel tells you the job.\nمرفوع uses a ضَمَّة. That is the person who does the action, the noun a sentence starts with, and the khabar, which is the news you give about that noun.\nمنصوب uses a فَتْحَة. That is the thing the action lands on, the word after كَمْ, the noun إِنَّ is talking about, and a one-word khabar of كَانَ or لَيْسَ.\nمجرور uses a كَسْرَة. That is a noun after a small word such as فِي or بِ, and the second noun when one noun belongs to the next.\nFrom 3 to 10 the thing you count is a plural, and that plural is مجرور. The number itself takes whatever job the sentence gives it.",
       },
       {
@@ -71,10 +72,12 @@ export const ARABIC2_PART1 = [
       },
       {
         title: "كَمْ",
+        nameAr: "كَمْ وَالتَّمْيِيز",
         body: "كَمْ means how many. The noun after it is one single thing, it has no ال, and it is منصوب.\nكَمْ كِتَابًا؟ means how many books. Even if the true answer is twenty, you still say one book. You never put a plural after كَمْ.\nThat منصوب ending is a تَنْوِين with a فَتْحَة, and it usually grows an أَلِف so you can hear it: كِتَابًا. If the word already ends in ة, there is no extra أَلِف: سَيَّارَةً.\n“These two” for feminine things follows the same two-ending rule: هَاتَانِ when the pair is مرفوع, and هَاتَيْنِ when it is منصوب or مجرور.",
       },
       {
         title: "Dual endings",
+        nameAr: "إِعْرَابُ المُثَنَّى",
         body: "Exactly two has only two endings. ان means the pair is مرفوع. ين means the pair is منصوب or مجرور.\nUse ان when the two things do the action, or when the sentence starts with them: كِتَابَانِ and أَخَوَانِ.\nUse ين when the two things are what the action lands on, or when they come after a word like بِ or إِلَى: كِتَابَيْنِ and أَخَوَيْنِ.\nأَخٌ means a brother. When it becomes two, a وَاو appears before the ending: أَخَوَانِ.",
       },
     ],
@@ -108,14 +111,17 @@ export const ARABIC2_PART1 = [
     rules: [
       {
         title: "The two words",
+        nameAr: "العَدَدُ وَالمَعْدُود",
         body: "From 3 to 10 you say the number first, then the thing you are counting.\nThe number is the عَدَد. The thing you count is the مَعْدُود. When that thing is masculine, the number itself grows a ة. The ة is not on the students. It is on the number, and it is there because the students are male.\nThree male students therefore begin ثَلَاثَة, not ثَلَاث.",
       },
       {
         title: "1 and 2",
+        nameAr: "مُطَابَقَةُ وَاحِدٍ وَاثْنَيْنِ",
         body: "One and two do not come before the noun. They follow it, and they match its gender and its ending, the way a describing word does.\nOne male student is طَالِبٌ وَاحِدٌ. You name the student first, then say one. Two is طَالِبَانِ اثْنَانِ.\nطَالِبَانِ already means two students. The ان is the dual. اثْنَانِ only repeats “two”, the way you might say both of them.\nIf those students are منصوب or مجرور, one and two copy that ending. They do not keep a vowel of their own.",
       },
       {
         title: "3 to 10",
+        nameAr: "المُخَالَفَة",
         body: "From 3 to 10 the number comes first, and the thing you count is a plural in the مجرور.\nثَلَاثَةُ طُلَّابٍ is three male students. خَمْسَةُ كُتُبٍ is five books. عَشَرَةُ أَقْلَامٍ is ten pens. The number is مرفوع here because it is what you have. The plural after it is مجرور.\nThe ش of عَشَرَة has a فَتْحَة. Eight is ثَمَانِيَةُ, and the ة stays, because the thing is masculine.\nThe number takes the job of the sentence. You have them, so the number is مرفوع: عِنْدِي خَمْسَةُ كُتُبٍ. You saw them, so it is منصوب: رَأَيْتُ خَمْسَةَ كُتُبٍ. You passed them, so it is مجرور: مَرَرْتُ بِخَمْسَةِ كُتُبٍ.\nThe books stay a plural مجرور in all three. Only the number changes.",
       },
     ],
@@ -169,10 +175,12 @@ export const ARABIC2_PART1 = [
     rules: [
       {
         title: "1 and 2",
+        nameAr: "مُطَابَقَةُ وَاحِدٍ وَاثْنَيْنِ",
         body: "With a feminine noun, one and two still come after the noun and match it.\nOne is وَاحِدَة. Two, when the pair is مرفوع, is اثْنَتَانِ. When the pair is منصوب or مجرور, two is اثْنَتَيْنِ.\nOne female student is طَالِبَةٌ وَاحِدَةٌ. Two, مرفوع, are طَالِبَتَانِ اثْنَتَانِ. The noun is said first. The number agrees with it.",
       },
       {
         title: "3 to 10",
+        nameAr: "المُخَالَفَة",
         body: "From 3 to 10, a feminine thing makes the number drop ة. This is the opposite of the masculine. The thing you count is still a plural, and it is still مجرور.\nثَلَاثُ طَالِبَاتٍ is three female students. There is no ة on three. خَمْسُ سَيَّارَاتٍ is five cars. عَشْرُ كَلِمَاتٍ is ten words.\nHear the ten. The ش of عَشْر has a سُكُون. The masculine ten, عَشَرَة, has a فَتْحَة on the ش and keeps the ة.\nEight drops ة and leaves the يَاء with no vowel: ثَمَانِي طَالِبَاتٍ.",
       },
     ],
@@ -261,10 +269,12 @@ export const ARABIC2_PART1 = [
     rules: [
       {
         title: "What “no tanween” means",
-        body: "Most indefinite nouns take تَنْوِين, the extra noon you hear at the end. A diptote refuses that noon even when it is indefinite and has no ال.\nAn ordinary noun takes it: كِتَابٌ, a book.\nتَنْوِين also drops for ordinary reasons: after ال, when the noun belongs to another noun, and after يَا. That is not what makes a diptote.\nالممنوع من الصرف drops تَنْوِين with none of those reasons. The shape of the word is enough.",
+        nameAr: "المَمْنُوعُ مِنَ الصَّرْف",
+        body: "Books call a noun that refuses تَنْوِين المَمْنُوعُ مِنَ الصَّرْف. Most indefinite nouns take تَنْوِين, the extra noon you hear at the end. This noun refuses that noon even when it is indefinite and has no ال.\nAn ordinary noun takes it: كِتَابٌ, a book.\nتَنْوِين also drops for ordinary reasons: after ال, when the noun belongs to another noun, and after يَا. That is not what makes a diptote.\nالممنوع من الصرف drops تَنْوِين with none of those reasons. The shape of the word is enough.",
       },
       {
         title: "The kinds",
+        nameAr: "عِلَلُ المَنْعِ مِنَ الصَّرْف",
         body: "You recognise a diptote by its shape. The shape, not the meaning, is what refuses the تَنْوِين.\nA feminine name: فَاطِمَةُ، مَكَّةُ، زَيْنَبُ. A masculine name that ends in ة: حَمْزَةُ، مُعَاوِيَةُ.\nA name on أَلِف and نُون: عُثْمَانُ، رَمَضَانُ. An adjective on فَعْلَان: عَطْشَانُ.\nThe pattern أَفْعَلُ, whether a name or an adjective: أَحْمَدُ، أَحْمَرُ، أَكْبَرُ.\nMany foreign names: إِبْرَاهِيمُ.\nBroken plurals on the patterns مَفَاعِل and مَفَاعِيل: مَسَاجِدُ، مَفَاتِيحُ، أَطِبَّاءُ.",
       },
       {
@@ -306,10 +316,12 @@ export const ARABIC2_PART1 = [
       },
       {
         title: "The sign changes",
+        nameAr: "الجَرُّ بِالفَتْحَة",
         body: "A diptote with no ال, and not joined to another noun, does not show مجرور with a كَسْرَة. It shows it with one فَتْحَة, and there is still no تَنْوِين.\nمَرَرْتُ بِعُثْمَانَ means I passed by Uthman. بِ should make the name مجرور, but you see a فَتْحَة, not a كَسْرَة, and no تَنْوِين.\nصَلَّيْتُ فِي مَسَاجِدَ means I prayed in mosques. ذَهَبْتُ إِلَى مَكَّةَ means I went to Makkah. Same sign: one فَتْحَة.",
       },
       {
         title: "When the kasra returns",
+        nameAr: "عَوْدَةُ الكَسْرَةِ مَعَ أَلْ وَالإِضَافَة",
         body: "If the diptote takes ال, or if it is itself joined to a following noun, the مجرور كَسْرَة comes back. The تَنْوِين still does not.\nWith ال: فِي المَسَاجِدِ. The mosques are definite, so the كَسْرَة returns.\nAs the first noun of an idafa: فِي مَسَاجِدِ المَدِينَةِ. The mosques belong to the city, so again you hear a كَسْرَة. You still do not hear تَنْوِين.",
       },
     ],
@@ -342,14 +354,17 @@ export const ARABIC2_PART1 = [
     rules: [
       {
         title: "Two sentences",
+        nameAr: "الجُمْلَةُ الاِسْمِيَّةُ وَالفِعْلِيَّة",
         body: "If the sentence starts with a noun, it is a nominal sentence. If it starts with a verb, it is a verbal sentence.\nThe noun it starts with is the mubtada, the thing you are going to talk about. What you say about it is the khabar, the news. Both are مرفوع.\nالكِتَابُ سَهْلٌ means the book is easy. The book is the starting noun. Easy is the news.\nخَرَجَ بِلَالٌ means Bilal went out. The verb comes first. بِلَالٌ is the doer, and he is مرفوع.",
       },
       {
         title: "إِنَّ",
-        body: "إِنَّ means indeed, or that. It keeps the news مرفوع, and it makes the noun it talks about منصوب.\nالكِتَابُ سَهْلٌ is the book is easy. After إِنَّ it becomes إِنَّ الكِتَابَ سَهْلٌ. The book has taken a فَتْحَة. Easy is still مرفوع.\nA pronoun can be the noun, stuck to إِنَّ. إِنَّكَ غَنِيٌّ means indeed you are rich. The ك is you, and it is منصوب in meaning. غَنِيٌّ is the news.\nI is إِنِّي or إِنَّنِي. We is إِنَّا or إِنَّنَا.",
+        nameAr: "إِنَّ وَأَخَوَاتُهَا",
+        body: "Books call إِنَّ، أَنَّ، كَأَنَّ، لٰكِنَّ، and لَعَلَّ one family: إِنَّ وَأَخَوَاتُهَا. Each one makes its noun منصوب and keeps the news مرفوع.\nإِنَّ means indeed, or that. It keeps the news مرفوع, and it makes the noun it talks about منصوب.\nالكِتَابُ سَهْلٌ is the book is easy. After إِنَّ it becomes إِنَّ الكِتَابَ سَهْلٌ. The book has taken a فَتْحَة. Easy is still مرفوع.\nA pronoun can be the noun, stuck to إِنَّ. إِنَّكَ غَنِيٌّ means indeed you are rich. The ك is you, and it is منصوب in meaning. غَنِيٌّ is the news.\nI is إِنِّي or إِنَّنِي. We is إِنَّا or إِنَّنَا.",
       },
       {
         title: "لَعَلَّ، ذُو، أَمْ",
+        nameAr: "لَعَلَّ مِنْ إِنَّ وَأَخَوَاتِهَا",
         body: "لَعَلَّ works like إِنَّ. The noun is منصوب and the news is مرفوع. Here it means hope, or sometimes concern.\nلَعَلَّ الجَوَّ جَمِيلٌ means perhaps the weather is beautiful. الجَوَّ is منصوب. جَمِيلٌ is the news, مرفوع.\nذُو means possessor of, someone who has the next thing. The next noun is مجرور. One man is ذُو. One woman is ذَاتُ. Men are ذَوُو. Women are ذَوَاتُ.\nأَمْ is or inside a question. أَوْ is or inside a statement.\nمِئَةٌ is 100 and أَلْفٌ is 1000. Their full rules are in lesson 29.",
       },
     ],
@@ -378,12 +393,13 @@ export const ARABIC2_PART1 = [
     id: "l08",
     n: "8",
     title: "لَيْسَ, and the alif of ابْن",
-    titleAr: "لَيْسَ وَأَلِفُ ابْن",
+    titleAr: "لَيْسَ مِنْ كَانَ وَأَخَوَاتِهَا",
     focus: "لَيْسَ means “is not”. It keeps the subject مرفوع and makes a single-word predicate منصوب.",
     rules: [
       {
         title: "لَيْسَ",
-        body: "لَيْسَ means is not. Its noun, the thing that is not, stays مرفوع. If the news is one word, that word is منصوب.\nلَيْسَ الطَّالِبُ مُهَنْدِسًا means the student is not an engineer. الطَّالِبُ is مرفوع. مُهَنْدِسًا is one word of news, so it is منصوب.\nYou may instead put بِ on that news and make it مجرور: لَيْسَ الطَّالِبُ بِمُهَنْدِسٍ. The meaning is the same.\nIf the news is already a phrase, do not add another بِ. لَسْتُ مِنَ الهِنْدِ means I am not from India. مِنَ الهِنْدِ is the news as it stands.",
+        nameAr: "كَانَ وَأَخَوَاتُهَا",
+        body: "لَيْسَ belongs to كَانَ وَأَخَوَاتُهَا, together with كَانَ and لَا يَزَالُ. The noun stays مرفوع. A one-word news becomes منصوب.\nلَيْسَ means is not. Its noun, the thing that is not, stays مرفوع. If the news is one word, that word is منصوب.\nلَيْسَ الطَّالِبُ مُهَنْدِسًا means the student is not an engineer. الطَّالِبُ is مرفوع. مُهَنْدِسًا is one word of news, so it is منصوب.\nYou may instead put بِ on that news and make it مجرور: لَيْسَ الطَّالِبُ بِمُهَنْدِسٍ. The meaning is the same.\nIf the news is already a phrase, do not add another بِ. لَسْتُ مِنَ الهِنْدِ means I am not from India. مِنَ الهِنْدِ is the news as it stands.",
       },
       {
         title: "Agreement",
@@ -391,6 +407,7 @@ export const ARABIC2_PART1 = [
       },
       {
         title: "إِنَّ with the ism delayed, and ابْن",
+        nameAr: "تَقْدِيمُ خَبَرِ إِنَّ",
         body: "The noun of إِنَّ is منصوب even when it does not sit immediately after إِنَّ.\nإِنَّ فِي الفَصْلِ طُلَّابًا means indeed in the classroom there are students. فِي الفَصْلِ is a phrase that came first. طُلَّابًا is still the noun of إِنَّ, so it is منصوب.\nBetween a man’s name and his father’s name, drop the أَلِف of ابْن and drop the تَنْوِين of the first name. عُمَرُ بْنُ الخَطَّابِ is Umar son of al-Khattab. You write بْنُ, not ابْنُ.",
       },
     ],

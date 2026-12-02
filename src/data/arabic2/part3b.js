@@ -14,6 +14,7 @@ export const ARABIC2_PART3B = [
     rules: [
       {
         title: "The endings",
+        nameAr: "إِعْرَابُ المُثَنَّى",
         body: "A singular noun shows case with a vowel. A ضَمَّة means مرفوع. A فَتْحَة means منصوب. A كَسْرَة means مجرور.\nThe dual does not use those vowels. It has two endings of its own.\nانِ means the dual is مرفوع. لِي أَخَوَانِ means I have two brothers. أَيْنَ المُعَلِّمَانِ؟ means where are the two teachers? هٰذَانِ الرِّيَالانِ means these two riyals.\nينِ means the dual is منصوب or مجرور. The two endings share this one form. أُرِيدُ رِيَالَيْنِ means I want two riyals. The riyals are the object, so they are منصوب. اِشْتَرَيْتُهُ بِرِيَالَيْنِ means I bought it for two riyals. After ب they are مجرور, and the ending is the same ينِ.\nسَلَّمْتُ عَلَى المُعَلِّمَيْنِ means I greeted the two teachers. After عَلَى the dual is مجرور.",
       },
       {
@@ -46,19 +47,22 @@ export const ARABIC2_PART3B = [
     id: "l26",
     n: "26",
     title: "لَمْ and لَمَّا, the three states",
-    titleAr: "جَزْمُ المُضَارِعِ",
+    titleAr: "الجَوَازِم",
     focus: "لَمْ does two things at once. It turns the time into the past, and it makes the verb مجزوم. لَمَّا does the same ending, and it means not yet.",
     rules: [
       {
         title: "What لَمْ does",
-        body: "لَمْ is a “not” that only sits in front of a present verb. It changes two things.\nThe time becomes the past. يَذْهَبُ means he goes. لَمْ يَذْهَبْ means he did not go.\nThe ending becomes مجزوم. On يَذْهَبُ، تَذْهَبُ، أَذْهَبُ، and نَذْهَبُ the ضَمَّة drops and a سُكُون is left. لَمْ أَذْهَبْ is أَنَا. لَمْ نَذْهَبْ is نَحْنُ.\nOn the five verbs the نُون drops, the same way it drops after أَنْ. لَمْ يَذْهَبُوا is هُمْ. لَمْ تَذْهَبِي is أَنْتِ. The وَاو and the يَاء stay.\nOn يَذْهَبْنَ and تَذْهَبْنَ nothing drops. That نُون is هُنَّ and أَنْتُنَّ. لَمْ يَذْهَبْنَ still ends in نَ.\nYou can see the difference between نَصْب and جَزْم only on the four verbs that take a vowel. أَنْ يَذْهَبَ has a فَتْحَة. لَمْ يَذْهَبْ has a سُكُون. On the five verbs both of them only drop the نُون, so the word in front is what tells you which one it is.\nIf the next word starts with ال, a سُكُون cannot sit in front of it. The last letter takes a كَسْرَة. لَمْ أَفْهَمِ الدَّرْسَ means I did not understand the lesson.",
+        nameAr: "لَمْ مِنَ الجَوَازِم",
+        body: "لَمْ، لَمَّا، and the لَا that means “do not” are the الجَوَازِم in this course. Each one makes the present مجزوم. لَمْ is a “not” that only sits in front of a present verb. It changes two things.\nThe time becomes the past. يَذْهَبُ means he goes. لَمْ يَذْهَبْ means he did not go.\nThe ending becomes مجزوم. On يَذْهَبُ، تَذْهَبُ، أَذْهَبُ، and نَذْهَبُ the ضَمَّة drops and a سُكُون is left. لَمْ أَذْهَبْ is أَنَا. لَمْ نَذْهَبْ is نَحْنُ.\nOn the five verbs the نُون drops, the same way it drops after أَنْ. لَمْ يَذْهَبُوا is هُمْ. لَمْ تَذْهَبِي is أَنْتِ. The وَاو and the يَاء stay.\nOn يَذْهَبْنَ and تَذْهَبْنَ nothing drops. That نُون is هُنَّ and أَنْتُنَّ. لَمْ يَذْهَبْنَ still ends in نَ.\nYou can see the difference between نَصْب and جَزْم only on the four verbs that take a vowel. أَنْ يَذْهَبَ has a فَتْحَة. لَمْ يَذْهَبْ has a سُكُون. On the five verbs both of them only drop the نُون, so the word in front is what tells you which one it is.\nIf the next word starts with ال, a سُكُون cannot sit in front of it. The last letter takes a كَسْرَة. لَمْ أَفْهَمِ الدَّرْسَ means I did not understand the lesson.",
       },
       {
         title: "لَمَّا",
+        nameAr: "لَمَّا الجَازِمَة",
         body: "لَمَّا is another “not”, and the ending is the same as لَمْ. The meaning is not yet, up to now.\nلَمَّا أَشْرَبِ القَهْوَةَ means I have not drunk the coffee yet. The verb is present, the time is past, and the ending is مجزوم. The كَسْرَة is there because القَهْوَة starts with ال.\nYou may stop after لَمَّا. هَلْ رَجَعَ أَبُوكَ؟ لَمَّا. That answer means not yet. The verb رَجَعَ is understood and left out.\nلَمَّا in front of a past verb is a different word. لَمَّا رَجَعَ means when he returned. Not yet needs the present verb, or لَمَّا alone as the answer.",
       },
       {
         title: "The three states",
+        nameAr: "أَحْوَالُ المُضَارِع",
         body: "A present verb has three states. Learn the sign, then the word that causes it.\nNothing stands in front: the verb is مرفوع. The sign is a ضَمَّة, or the نُون of the five stays. يَذْهَبُ. يَذْهَبُونَ.\nأَنْ, لَنْ, or the ل of purpose stands in front: the verb is منصوب. The sign is a فَتْحَة, or the نُون drops. أَنْ يَذْهَبَ. أَنْ يَذْهَبُوا.\nلَمْ, لَمَّا, or the لَا of “do not” stands in front: the verb is مجزوم. The sign is a سُكُون, or the نُون drops. لَمْ يَذْهَبْ. لَمْ يَذْهَبُوا.\nOn the five verbs, منصوب and مجزوم look the same. The word in front is the difference.",
       },
     ],
@@ -104,6 +108,7 @@ export const ARABIC2_PART3B = [
     rules: [
       {
         title: "Three kinds",
+        nameAr: "أَقْسَامُ الكَلِمَة",
         body: "Every Arabic word is one of three kinds. Name the kind before you name the case.\nA noun names a person or a thing, or it stands in for one. كِتَابٌ, قَلَمٌ, أَنَا, هٰذَا, and هُوَ are nouns. A noun can take تَنْوِين, or ال, or a preposition in front of it.\nA verb has a time and a doer. كَتَبَ is past. يَكْتُبُ is present. اُكْتُبْ is a command.\nA particle needs another word, and it has no time of its own. فِي, مِنْ, مَا, لَا, لَمْ, and س are particles. فِي means nothing until a noun follows it.\nA sentence that starts with a noun is a nominal sentence. الكِتَابُ عَلَى المَكْتَبِ. The first noun is the mubtada, the thing you start with. What is said about it is the khabar.\nA sentence that starts with a verb is a verbal sentence. يَقْرَأُ الوَلَدُ القِصَّةَ. The verb is يَقْرَأُ. The doer is الوَلَدُ.",
       },
       {
@@ -141,10 +146,12 @@ export const ARABIC2_PART3B = [
     rules: [
       {
         title: "The plural",
+        nameAr: "جَمْعُ المُذَكَّرِ السَّالِم",
         body: "A sound masculine plural is a group of men, and the singular is still visible inside the word. مُعَلِّم becomes مُعَلِّمُونَ.\nThe ending is the whole sign. There is no ضَمَّة, no فَتْحَة, and no كَسْرَة on top of it.\nونَ means مرفوع. خَرَجَ المُعَلِّمُونَ means the teachers went out. They are the doer.\nينَ means منصوب and it also means مجرور. The two cases share one ending, as the dual does. رَأَيْتُ المُعَلِّمِينَ means I saw the teachers. ذَهَبْتُ إِلَى المُعَلِّمِينَ means I went to the teachers.\nمُسْلِمُونَ, مُهَنْدِسُونَ, and فَلَّاحُونَ are the same pattern.",
       },
       {
         title: "20 to 90",
+        nameAr: "أَلْفَاظُ العُقُود",
         body: "Twenty, thirty, forty, and the rest up to ninety are called أَلْفَاظُ العُقُود, the tens. They are built like the sound masculine plural, so they take the same endings.\nعِشْرُونَ is مرفوع. عِشْرِينَ is منصوب and مجرور. One form serves men and women. A feminine noun does not change the ten.\nThe noun after a ten is one word, and it is منصوب. فِي الفَصْلِ عِشْرُونَ طَالِبًا means there are twenty male students in the class. فِي الفَصْلِ عِشْرُونَ طَالِبَةً is twenty female students. The ten is still عِشْرُونَ.\nرَأَيْتُ عِشْرِينَ كِتَابًا means I read twenty books. The ten is منصوب, so it ends in ينَ.\nبِعِشْرِينَ رِيَالًا means for twenty riyals. After ب the ten is مجرور, and the riyal stays one word and منصوب.",
       },
       {
@@ -223,10 +230,12 @@ export const ARABIC2_PART3B = [
       },
       {
         title: "The counted noun",
+        nameAr: "تَمْيِيزُ العَدَد",
         body: "The range fixes the noun.\n3 to 10: plural, مجرور. خَمْسَةُ كُتُبٍ.\n11 to 99: one word, منصوب. أَحَدَ عَشَرَ كَوْكَبًا.\n100 and 1000: one word, مجرور. مِئَةُ طَالِبٍ. أَلْفُ رِيَالٍ.",
       },
       {
         title: "The number’s own case",
+        nameAr: "إِعْرَابُ العَدَد",
         body: "Last, give the number the case its job needs.\n1 and 2 follow the noun.\n3 to 10 decline normally: خَمْسَةُ، خَمْسَةَ، خَمْسَةِ. The noun stays مجرور.\n11 and 13 to 19 stay on fatḥa.\n12 declines only in the first half: اِثْنَا or اِثْنَيْ. عَشَرَ stays on fatḥa.",
       },
     ],
