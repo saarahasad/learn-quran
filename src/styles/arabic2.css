@@ -42,6 +42,13 @@
   color: var(--edx-text);
   font-size: 1.0625rem;
   line-height: 1.65;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.ar2-course .course-card {
+  max-width: 100%;
+  min-width: 0;
 }
 
 .ar2-course .course-card :is(p, li, h3) {
@@ -54,7 +61,9 @@
 
 .ar2-course .course-card .ar2-plate,
 .ar2-course .course-card .ar2-form-ar,
-.ar2-course .course-card .ar2-inline {
+.ar2-course .course-card .ar2-inline,
+.ar2-course .course-card .ar2-phrase,
+.ar2-course .ar2-table-title-ar {
   color: var(--edx-text);
 }
 
@@ -226,10 +235,25 @@
   padding: 0;
 }
 
+.ar2-explain-label {
+  padding-top: 10px;
+  border-bottom: 0;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8a5a12;
+}
+
 .ar2-lines > li {
   margin: 0;
-  padding: 7px 0;
+  padding: 8px 0;
   border-bottom: 1px solid var(--ar2-rule);
+}
+
+.ar2-lines > li.ar2-explain-label {
+  padding-bottom: 0;
+  border-bottom: 0;
 }
 
 .ar2-lines > li:last-child {
@@ -238,7 +262,7 @@
 
 .ar2-lines .ar2-gloss {
   font-size: 1.05rem;
-  line-height: 1.45;
+  line-height: 1.65;
 }
 
 .ar2-lines .ar2-plate {
@@ -275,6 +299,8 @@
   direction: rtl;
   text-align: center;
   margin: 0.35rem 0 0.15rem;
+  max-width: 100%;
+  overflow-wrap: anywhere;
   color: #10283c;
 }
 
@@ -284,7 +310,11 @@
   margin: 0;
   font-size: 1.08rem;
   line-height: 1.7;
-  text-wrap: pretty;
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: start;
+  max-width: 100%;
+  overflow-wrap: break-word;
 }
 
 .ar2-ex .ar2-gloss + .ar2-gloss {
@@ -303,7 +333,18 @@
   line-height: inherit;
   unicode-bidi: isolate;
   direction: rtl;
-  white-space: nowrap;
+  color: #10283c;
+}
+
+.ar2-phrase {
+  display: block;
+  font-family: var(--ar2-uthman);
+  font-size: 1.45rem;
+  line-height: 1.85;
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: isolate;
+  margin: 0.15rem 0 0.25rem;
   color: #10283c;
 }
 
@@ -325,6 +366,9 @@
   margin: 0 0 16px;
   padding: 2px 0 6px 1.6rem;
   border-left: 2px solid #c4a574;
+  max-width: 100%;
+  min-width: 0;
+  direction: ltr;
 }
 
 .ar2-ex::before {
@@ -509,6 +553,20 @@
   margin-top: 0;
 }
 
+.ar2-table-title-ar {
+  font-family: var(--ar2-uthman);
+  font-size: 1.55rem;
+  line-height: 1.7;
+  text-align: right;
+  margin: 0 0 10px;
+  color: #10283c;
+}
+
+.ar2-table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
 .ar2-table {
   width: 100%;
   border-collapse: collapse;
@@ -539,6 +597,225 @@
   direction: rtl;
   letter-spacing: 0;
   text-transform: none;
+}
+
+.ar2-chart-n {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.55rem;
+  height: 1.55rem;
+  margin-right: 0.45rem;
+  padding: 0 0.35rem;
+  border-radius: 999px;
+  background: #1b4f72;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  vertical-align: 0.05em;
+}
+
+.ar2-chart-key {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin: 0 0 14px;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+
+.ar2-pill {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-family: var(--ar2-uthman);
+  font-size: 1.15rem;
+  line-height: 1.45;
+}
+
+.ar2-pill.is-marfoo { color: #1b4f72; }
+.ar2-pill.is-mansoob { color: #9c2f2f; }
+.ar2-pill.is-majroor { color: #1d6b45; }
+.ar2-pill.is-sukoon { color: #5c4d7a; }
+.ar2-pill.is-oblique { color: #8a5a12; }
+
+.ar2-pill.is-marfoo,
+.ar2-table.is-prose tr.is-marfoo td {
+  background: #e7f1f8;
+}
+
+.ar2-pill.is-mansoob,
+.ar2-table.is-prose tr.is-mansoob td {
+  background: #f8ecec;
+}
+
+.ar2-pill.is-majroor,
+.ar2-table.is-prose tr.is-majroor td {
+  background: #e7f4ed;
+}
+
+.ar2-pill.is-sukoon,
+.ar2-table.is-prose tr.is-sukoon td {
+  background: #f1eef6;
+}
+
+.ar2-pill.is-oblique,
+.ar2-table.is-prose tr.is-oblique td {
+  background: #f8f3e8;
+}
+
+.ar2-pill.is-noon,
+.ar2-table.is-prose tr.is-noon td {
+  background: #e6f4f6;
+}
+
+.ar2-pill.is-diptote,
+.ar2-table.is-prose tr.is-diptote td {
+  background: #f6eadf;
+}
+
+.ar2-pill,
+.ar2-chart-n,
+.ar2-table.is-prose tbody td,
+.ar2-table.is-prose td.is-example {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.ar2-table.is-prose {
+  border-collapse: separate;
+  border-spacing: 0 8px;
+}
+
+.ar2-table.is-prose th,
+.ar2-table.is-prose td {
+  text-align: start;
+  padding: 10px 12px;
+  line-height: 1.45;
+}
+
+.ar2-table.is-prose thead th {
+  border-bottom: 0;
+  padding-bottom: 2px;
+}
+
+.ar2-table.is-prose tbody td {
+  background: #f7f4ee;
+  border-bottom: 0;
+}
+
+.ar2-table.is-prose tbody td:first-child {
+  font-weight: 600;
+  border-left: 4px solid #c4b49a;
+  border-radius: 12px 0 0 12px;
+}
+
+.ar2-table.is-prose tbody td:last-child {
+  border-radius: 0 12px 12px 0;
+}
+
+.ar2-table.is-prose tr.is-marfoo td:first-child { border-left-color: #1b4f72; }
+.ar2-table.is-prose tr.is-mansoob td:first-child { border-left-color: #9c2f2f; }
+.ar2-table.is-prose tr.is-majroor td:first-child { border-left-color: #1d6b45; }
+.ar2-table.is-prose tr.is-sukoon td:first-child { border-left-color: #5c4d7a; }
+.ar2-table.is-prose tr.is-oblique td:first-child { border-left-color: #8a5a12; }
+.ar2-table.is-prose tr.is-noon td:first-child { border-left-color: #1a6a78; }
+.ar2-table.is-prose tr.is-diptote td:first-child { border-left-color: #7a4e2d; }
+
+.ar2-table.is-prose td.is-example {
+  background: #fff6e8;
+  font-family: var(--ar2-uthman);
+  font-size: 1.55rem;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.ar2-table.is-prose tr.is-marfoo td.is-example { background: #d4e6f4; }
+.ar2-table.is-prose tr.is-mansoob td.is-example { background: #f3d6d6; }
+.ar2-table.is-prose tr.is-majroor td.is-example { background: #d3eadf; }
+.ar2-table.is-prose tr.is-sukoon td.is-example { background: #e3dced; }
+.ar2-table.is-prose tr.is-oblique td.is-example { background: #f0e4cc; }
+.ar2-table.is-prose tr.is-noon td.is-example { background: #d2ebef; }
+.ar2-table.is-prose tr.is-diptote td.is-example { background: #edd9c4; }
+
+.ar2-table.is-prose td:lang(ar) {
+  font-size: 1.35rem;
+  font-weight: 400;
+  text-align: right;
+}
+
+.ar2-table.is-prose td.is-example:lang(ar) {
+  font-size: 1.65rem;
+}
+
+@media (max-width: 700px) {
+  .ar2-table.is-prose thead {
+    display: none;
+  }
+
+  .ar2-table.is-prose {
+    border-spacing: 0;
+  }
+
+  .ar2-table.is-prose tbody tr {
+    display: block;
+    margin: 0 0 10px;
+    padding: 8px 12px 10px 14px;
+    border-left: 4px solid #c4b49a;
+    border-radius: 14px;
+    background: #f7f4ee;
+  }
+
+  .ar2-table.is-prose tr.is-marfoo { background: #e7f1f8; border-left-color: #1b4f72; }
+  .ar2-table.is-prose tr.is-mansoob { background: #f8ecec; border-left-color: #9c2f2f; }
+  .ar2-table.is-prose tr.is-majroor { background: #e7f4ed; border-left-color: #1d6b45; }
+  .ar2-table.is-prose tr.is-sukoon { background: #f1eef6; border-left-color: #5c4d7a; }
+  .ar2-table.is-prose tr.is-oblique { background: #f8f3e8; border-left-color: #8a5a12; }
+  .ar2-table.is-prose tr.is-noon { background: #e6f4f6; border-left-color: #1a6a78; }
+  .ar2-table.is-prose tr.is-diptote { background: #f6eadf; border-left-color: #7a4e2d; }
+
+  .ar2-table.is-prose td {
+    display: block;
+    width: auto;
+    border: 0;
+    border-radius: 0;
+    padding: 2px 0 8px;
+    text-align: start;
+    background: transparent;
+  }
+
+  .ar2-table.is-prose td::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 2px;
+    font-family: inherit, var(--ar2-uthman);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ar2-muted);
+  }
+
+  .ar2-table.is-prose td:lang(ar) {
+    text-align: right;
+  }
+
+  .ar2-table.is-prose td.is-example {
+    margin-top: 2px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: #fff6e8;
+  }
+
+  .ar2-table.is-prose tr.is-marfoo td.is-example { background: #d4e6f4; }
+  .ar2-table.is-prose tr.is-mansoob td.is-example { background: #f3d6d6; }
+  .ar2-table.is-prose tr.is-majroor td.is-example { background: #d3eadf; }
+  .ar2-table.is-prose tr.is-sukoon td.is-example { background: #e3dced; }
+  .ar2-table.is-prose tr.is-oblique td.is-example { background: #f0e4cc; }
+  .ar2-table.is-prose tr.is-noon td.is-example { background: #d2ebef; }
+  .ar2-table.is-prose tr.is-diptote td.is-example { background: #edd9c4; }
 }
 
 .ar2-questions {
@@ -1011,6 +1288,10 @@ body.ar2-publishing {
 
   .pub-lesson {
     break-inside: auto;
+  }
+
+  .ar2-table-scroll {
+    overflow: visible;
   }
 
   .ar2-ex,

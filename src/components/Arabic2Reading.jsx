@@ -74,8 +74,8 @@ function beats(text) {
       let cursor = 0;
       for (const match of sentence.matchAll(PHRASE)) {
         const phrase = match[0];
-        const words = phrase.trim().split(/\s+/).filter(Boolean);
-        if (words.length < 2 || !liftPhrase(sentence, phrase, match.index)) continue;
+        const words = arabicWords(phrase);
+        if (words.length < 2 || isLetterList(words) || !liftPhrase(sentence, phrase, match.index)) continue;
         const before = sentence.slice(cursor, match.index).replace(/:\s*$/, "");
         gloss += before;
         plates.push(phrase.trim());
@@ -97,17 +97,40 @@ function beats(text) {
 const ARABIC_RUN =
   /([\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+(?:\s+[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+)*)/;
 
+function arabicWords(text) {
+  return String(text).trim().split(/\s+/).filter(Boolean);
+}
+
+function isLetterList(words) {
+  return words.every((word) => word.replace(/[^\u0621-\u064A]/g, "").length <= 1);
+}
+
 export function Rich({ text }) {
   const parts = String(text).split(ARABIC_RUN);
-  return parts.map((part, index) =>
-    hasArabic(part) ? (
-      <span key={index} className="ar2-inline" lang="ar" dir="rtl">
-        <ColoredArabic text={part} />
-      </span>
-    ) : (
-      <span key={index}>{part}</span>
-    ),
-  );
+  const nodes = [];
+  for (let index = 0; index < parts.length; index += 1) {
+    const part = parts[index];
+    if (!hasArabic(part)) {
+      nodes.push(<span key={index}>{part}</span>);
+      continue;
+    }
+    const words = arabicWords(part);
+    const phrase = words.length >= 2 && !isLetterList(words);
+    const next = parts[index + 1] ?? "";
+    if (phrase && /^[.!?،,\s]*$/.test(next)) index += 1;
+    nodes.push(
+      phrase ? (
+        <span key={index} className="ar2-phrase" lang="ar" dir="rtl">
+          <ColoredArabic text={part.trim()} />
+        </span>
+      ) : (
+        <span key={index} className="ar2-inline" lang="ar" dir="rtl">
+          <ColoredArabic text={part} />
+        </span>
+      ),
+    );
+  }
+  return nodes;
 }
 
 function GlossLines({ text }) {
@@ -155,6 +178,42 @@ function ruleLines(body) {
 
 function isArabicLine(line) {
   return hasArabic(line) && !/[A-Za-z]/.test(line);
+}
+
+function rowTone(row) {
+  const label = String(row[0] || "");
+  const blob = row.join(" ");
+  if (label.includes("الرَّفْع") || label.includes("Indicative")) return "marfoo";
+  if (label.includes("النَّصْب") || label.includes("Subjunctive")) return "mansoob";
+  if (label.includes("الجَزْم") || label.includes("Jussive") || label.includes("الأَمْر") || label.includes("أَمْرُ")) return "sukoon";
+  if (label.includes("النِّسْوَة") || label.includes("Feminine plural")) return "oblique";
+  if (label.includes("الخَمْسَة")) return "noon";
+  if (blob.includes("مجرور") && blob.includes("فَتْحَة") && !blob.includes("كَسْرَة") && (blob.includes("تَنْوِين") || blob.includes("one فَتْحَة"))) {
+    return "diptote";
+  }
+  const flags = {
+    marfoo: blob.includes("مرفوع") || (blob.includes("ضَمَّة") && !blob.includes("not have a ضَمَّة")),
+    mansoob: blob.includes("منصوب") || blob.includes("فَتْحَة") || blob.includes("النَّصْب"),
+    majroor: blob.includes("مجرور") || (blob.includes("كَسْرَة") && !blob.includes("pronunciation")),
+    sukoon: (blob.includes("سُكُون") && !blob.includes("not a سُكُون") && !blob.includes("middle سُكُون")) || blob.includes("مجزوم") || blob.includes("الجَزْم") || /\bJussive\b/.test(blob),
+  };
+  const hits = Object.entries(flags).filter(([, on]) => on);
+  return hits.length === 1 ? hits[0][0] : "";
+}
+
+function isExampleHeader(header) {
+  return /Example|مِثَال/.test(String(header || ""));
+}
+
+function ChartHeading({ title }) {
+  const match = String(title || "Table").match(/^(\d+)\.\s*(.*)$/);
+  if (!match) return title || "Table";
+  return (
+    <>
+      <span className="ar2-chart-n">{match[1]}</span>
+      {match[2]}
+    </>
+  );
 }
 
 function RuleLine({ line }) {
@@ -222,12 +281,13 @@ export function LessonReading({ lesson, running, variant = "book" }) {
             </h3>
             {say ? (
               <p className="ar2-say">
-                <span className="ar2-say-label">Say this</span>
+                <span className="ar2-say-label">Remember</span>
                 <RuleLine line={say} />
               </p>
             ) : null}
             {points.length > 0 ? (
               <ul className="ar2-lines">
+                <li className="ar2-explain-label">How it works</li>
                 {points.map((line) => (
                   <li key={line}>
                     <RuleLine line={line} />
@@ -288,37 +348,69 @@ export function LessonReading({ lesson, running, variant = "book" }) {
           ))}
         </Frame>
       )}
-      {lesson.table && (
-        <Frame course={course} className="ar2-table-wrap">
-          <p className="ar2-section">Table</p>
-          <table className="ar2-table">
-            <thead>
-              <tr>
-                {lesson.table.headers.map((header) => (
-                  <th key={header} scope="col">
-                    {hasArabic(header) ? <ColoredArabic text={header} /> : header}
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {lesson.table.rows.map((row) => (
-                <tr key={row.join("|")}>
-                  {row.map((cell, cellIndex) => (
-                    <td
-                      key={`${cellIndex}-${cell}`}
-                      lang={hasArabic(cell) ? "ar" : undefined}
-                      dir={hasArabic(cell) && !/[A-Za-z]/.test(cell) ? "rtl" : undefined}
-                    >
-                      {hasArabic(cell) && !/[A-Za-z]/.test(cell) ? <ColoredArabic text={cell} /> : <Rich text={cell} />}
-                    </td>
+      {[...(lesson.tables || []), ...(lesson.table ? [lesson.table] : [])].map((table, tableIndex, tables) => {
+        const prose = table.align === "start";
+        const firstProse = prose && tables.findIndex((item) => item.align === "start") === tableIndex;
+        return (
+        <Frame key={table.title || table.headers.join("|")} course={course} className="ar2-table-wrap">
+          {firstProse ? (
+            <p className="ar2-chart-key">
+              <span className="ar2-pill is-marfoo">مرفوع</span>
+              <span className="ar2-pill is-mansoob">منصوب</span>
+              <span className="ar2-pill is-majroor">مجرور</span>
+              <span className="ar2-pill is-sukoon">سُكُون</span>
+              <span className="ar2-pill is-oblique">ين</span>
+              <span>The shaded word is the example to keep.</span>
+            </p>
+          ) : null}
+          <p className="ar2-section">{prose ? <ChartHeading title={table.title} /> : table.title || "Table"}</p>
+          {table.titleAr ? (
+            <p className="ar2-table-title-ar" lang="ar" dir="rtl">
+              <ColoredArabic text={table.titleAr} />
+            </p>
+          ) : null}
+          <div className="ar2-table-scroll">
+            <table className={table.align === "start" ? "ar2-table is-prose" : "ar2-table"}>
+              <thead>
+                <tr>
+                  {table.headers.map((header) => (
+                    <th key={header} scope="col" lang={hasArabic(header) && !/[A-Za-z]/.test(header) ? "ar" : undefined}>
+                      {hasArabic(header) && !/[A-Za-z]/.test(header) ? (
+                        <ColoredArabic text={header} />
+                      ) : hasArabic(header) ? (
+                        <Rich text={header} />
+                      ) : (
+                        header
+                      )}
+                    </th>
                   ))}
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {table.rows.map((row, rowIndex) => {
+                  const tone = prose ? rowTone(row) : "";
+                  return (
+                  <tr key={`${rowIndex}-${row.join("|")}`} className={tone ? `is-${tone}` : undefined}>
+                    {row.map((cell, cellIndex) => (
+                      <td
+                        key={`${cellIndex}-${cell}`}
+                        className={prose && isExampleHeader(table.headers[cellIndex]) ? "is-example" : undefined}
+                        data-label={table.headers[cellIndex]}
+                        lang={hasArabic(cell) && !/[A-Za-z]/.test(cell) ? "ar" : undefined}
+                        dir={hasArabic(cell) && !/[A-Za-z]/.test(cell) ? "rtl" : undefined}
+                      >
+                        {hasArabic(cell) && !/[A-Za-z]/.test(cell) ? <ColoredArabic text={cell} /> : <Rich text={cell} />}
+                      </td>
+                    ))}
+                  </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
         </Frame>
-      )}
+        );
+      })}
       {lesson.examples?.length > 0 && (
         <Frame course={course} className="ar2-examples">
           <p className="ar2-section">Examples</p>
