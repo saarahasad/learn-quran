@@ -469,12 +469,165 @@
 .aq-body .hd-quote cite { color: #0f766e; }
 .aq-body .hd-matn cite { color: #115e59; }
 
+.hd-match {
+  margin-top: 1.5rem;
+  padding: 1.1rem 1.1rem 1.2rem;
+  border-radius: 18px;
+  background: #f8fafc;
+  border: 1px solid #bae6fd;
+}
+
+.hd-match-head h3 {
+  margin: 0 0 0.35rem;
+  color: #0369a1;
+}
+
+.hd-match-head p,
+.hd-match-score,
+.hd-match-names p,
+.hd-match-miss {
+  margin: 0;
+  color: #0f172a;
+}
+
+.hd-match-score {
+  margin-top: 0.75rem;
+  font-weight: 700;
+}
+
+.hd-match-board {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(12rem, 0.8fr);
+  gap: 1rem;
+  margin: 0.9rem 0;
+}
+
+.hd-match-hadiths {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hd-match-hadith,
+.hd-match-name {
+  width: 100%;
+  text-align: left;
+  border-radius: 14px;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  color: #0f172a;
+  cursor: pointer;
+}
+
+.hd-match-hadith {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  padding: 0.75rem 0.8rem;
+}
+
+.hd-match-hadith strong,
+.hd-match-hadith em {
+  display: block;
+}
+
+.hd-match-hadith strong {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.hd-match-hadith em {
+  margin-top: 0.25rem;
+  font-style: normal;
+  font-weight: 700;
+  color: #0369a1;
+}
+
+.hd-match-n {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 999px;
+  background: #e0f2fe;
+  color: #0369a1;
+  font-weight: 700;
+}
+
+.hd-match-hadith.is-selected {
+  border-color: #0369a1;
+  box-shadow: 0 0 0 3px #bae6fd;
+}
+
+.hd-match-hadith.is-locked {
+  border-color: #86efac;
+  background: #f0fdf4;
+  cursor: default;
+}
+
+.hd-match-names {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.hd-match-name {
+  padding: 0.7rem 0.85rem;
+  font-weight: 700;
+}
+
+.hd-match-name:disabled {
+  cursor: default;
+}
+
+.hd-match-name.is-used {
+  opacity: 0.4;
+}
+
+.hd-match-name.is-miss {
+  border-color: #f43f5e;
+  background: #fff1f2;
+}
+
+.hd-match-miss {
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+  color: #be123c;
+}
+
+.aq-body .hd-match-head h3 {
+  color: #0369a1;
+}
+
+.aq-body .hd-match-head p,
+.aq-body .hd-match-score,
+.aq-body .hd-match-names p,
+.aq-body .hd-match-hadith,
+.aq-body .hd-match-hadith strong,
+.aq-body .hd-match-name {
+  color: #0f172a;
+}
+
+.aq-body .hd-match-hadith em,
+.aq-body .hd-match-n {
+  color: #0369a1;
+}
+
+.aq-body .hd-match-miss {
+  color: #be123c;
+}
+
 @media (max-width: 900px) {
   .hd-flow ol,
   .hd-contents,
   .hd-views,
   .hd-brief,
-  .hd-pair {
+  .hd-pair,
+  .hd-match-board {
     grid-template-columns: 1fr;
   }
 }

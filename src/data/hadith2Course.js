@@ -43,6 +43,17 @@ const UPCOMING = [
   { n: 21, id: "h21", title: "When a person dies, except three", opening: "«When a person dies, his deeds come to an end except three…»" },
 ];
 
+export const HADITH2_NARRATIONS = [
+  { n: 1, narrator: "Abu Hurayrah", opening: "Whoever shows enmity to a close friend of Mine…" },
+  { n: 2, narrator: "Anas ibn Malik", opening: "Whoever turns away from my Sunnah is not of me." },
+  { n: 3, narrator: "Jabir ibn Abdillah", opening: "The likeness of me and you is that of a man who lit a fire…" },
+  { n: 4, narrator: "Anas ibn Malik", opening: "There will come a time when the one who is patient…" },
+  { n: 5, narrator: "Jabir ibn Abdillah", opening: "By Allah, I shall not do anything more than that." },
+  { n: 6, narrator: "Abu Hurayrah", opening: "The five daily prayers, one Jumuah to the next…" },
+  { n: 7, narrator: "Abdullah ibn Mas‘ud", opening: "O young men, whoever among you is able to, let him get married…" },
+  { n: 8, narrator: "Abu Saeed al-Khudri", opening: "This world is sweet and green…" },
+];
+
 export const HADITH2_UNITS = [
   {
     id: "opening",
@@ -389,6 +400,7 @@ export const HADITH2_UNITS = [
               "Explain this issue: the hesitation of Allah ﷻ in taking the soul of His righteous slave.",
             ],
           },
+          { type: "match", through: 1 },
         ],
       },
     ],
@@ -575,6 +587,7 @@ export const HADITH2_UNITS = [
               "What is meant by going to extremes in religion? When may someone be described as such?",
             ],
           },
+          { type: "match", through: 2 },
         ],
       },
     ],
@@ -729,6 +742,7 @@ export const HADITH2_UNITS = [
               "Allah sent the Prophet ﷺ as a bringer of glad tidings and a warner. Write something about that.",
             ],
           },
+          { type: "match", through: 3 },
         ],
       },
     ],
@@ -907,6 +921,7 @@ export const HADITH2_UNITS = [
               "Mention briefly the characteristics of those of this ummah at the end of time who are to be admired and envied [in a positive sense].",
             ],
           },
+          { type: "match", through: 4 },
         ],
       },
     ],
@@ -1063,6 +1078,7 @@ export const HADITH2_UNITS = [
               "In this hadith, the Prophet ﷺ explained an important Islamic principle. State what it is and why it is important.",
             ],
           },
+          { type: "match", through: 5 },
         ],
       },
     ],
@@ -1277,6 +1293,7 @@ export const HADITH2_UNITS = [
               "The scholars differed greatly concerning the definition of major sin. Write a brief essay about that.",
             ],
           },
+          { type: "match", through: 6 },
         ],
       },
     ],
@@ -1502,6 +1519,7 @@ export const HADITH2_UNITS = [
               "There is a story behind Abdullah ibn Mas‘ud’s narration of this hadith. Tell the story, noting the most important things that we learn from it.",
             ],
           },
+          { type: "match", through: 7 },
         ],
       },
     ],
@@ -1659,6 +1677,7 @@ export const HADITH2_UNITS = [
               "Based on this hadith and others, describe how the Prophet ﷺ took care of his ummah.",
             ],
           },
+          { type: "match", through: 8 },
         ],
       },
     ],
@@ -1681,6 +1700,7 @@ export const HADITH2_UNITS = [
     lessons: [
       { id: "flashcards", title: "Flashcards", icon: "🃏", kind: "tool", badge: "76" },
       { id: "quiz", title: "Knowledge Quiz", icon: "✏️", kind: "tool", badge: "56" },
+      { id: "match", title: "Match the narrator", icon: "🔗", kind: "tool", badge: "8" },
     ],
   },
 ];

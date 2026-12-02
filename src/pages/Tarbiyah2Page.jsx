@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import CourseLayout, {
   CourseLessonKicker,
@@ -17,6 +17,7 @@ import {
   TARBIYAH2_UNITS,
   tarbiyah2CoursePath,
 } from "../data/tarbiyah2Course.js";
+import { TARBIYAH2_BOARDS, TARBIYAH2_BOARD_TILES } from "../data/tarbiyah2Boards.js";
 import { LEARN_ISLAM } from "../data/platform.js";
 import "../styles/aqeedah.css";
 
@@ -24,9 +25,67 @@ const DEFAULT_LESSON_ID = TARBIYAH2_STUDY_LESSONS[0]?.id ?? "contents";
 
 const TARBIYAH2_LESSONS_OR_TOOLS = new Set([
   ...TARBIYAH2_STUDY_LESSONS.map((lesson) => lesson.id),
+  "memorize",
+  "boards",
   "flashcards",
   "quiz",
 ]);
+
+const MEMO_STORAGE_KEY = "tarbiyah2_memo_known_v1";
+
+const MEMO_TONES = {
+  heart: "slate",
+  ikhlas: "rose",
+  niyyah: "rose",
+  riya: "rose",
+  taqwa: "amber",
+  khawf: "sky",
+  raja: "teal",
+  mahabbah: "violet",
+  sabr: "orange",
+  shukr: "green",
+  wara: "cyan",
+  rida: "pink",
+  tafakkur: "indigo",
+  muhasabah: "lime",
+  tawakkul: "slate",
+};
+
+function memoKey(card) {
+  return `${card.t}::${card.q}`;
+}
+
+function readMemoKnown() {
+  if (typeof window === "undefined") return new Set();
+  try {
+    const parsed = JSON.parse(window.localStorage.getItem(MEMO_STORAGE_KEY) || "[]");
+    return new Set(Array.isArray(parsed) ? parsed.filter((id) => typeof id === "string") : []);
+  } catch {
+    return new Set();
+  }
+}
+
+function writeMemoKnown(ids) {
+  if (typeof window === "undefined") return;
+  window.localStorage.setItem(MEMO_STORAGE_KEY, JSON.stringify([...ids]));
+}
+
+const BOARD_STORAGE_KEY = "tarbiyah2_boards_known_v1";
+
+function readBoardKnown() {
+  if (typeof window === "undefined") return new Set();
+  try {
+    const parsed = JSON.parse(window.localStorage.getItem(BOARD_STORAGE_KEY) || "[]");
+    return new Set(Array.isArray(parsed) ? parsed.filter((id) => typeof id === "string") : []);
+  } catch {
+    return new Set();
+  }
+}
+
+function writeBoardKnown(ids) {
+  if (typeof window === "undefined") return;
+  window.localStorage.setItem(BOARD_STORAGE_KEY, JSON.stringify([...ids]));
+}
 
 function shuffleArray(items) {
   const arr = [...items];
@@ -536,6 +595,591 @@ function FlashcardsPanel() {
   );
 }
 
+function MemoPeek({ hidden, open, text, label, onToggle }) {
+  if (!hidden) {
+    return <span className="aq-memo-text">{text}</span>;
+  }
+  return (
+    <button
+      type="button"
+      className={`aq-memo-peek${open ? " is-open" : ""}`}
+      onClick={onToggle}
+      aria-pressed={open}
+      aria-label={open ? `Hide ${label}` : `Reveal ${label}`}
+    >
+      {open ? text : "Tap to reveal"}
+    </button>
+  );
+}
+
+function MemorizePanel() {
+  const topics = useMemo(() => TARBIYAH2_TOPICS.filter((item) => item.id !== "all"), []);
+  const [topic, setTopic] = useState("all");
+  const [mode, setMode] = useState("cover");
+  const [known, setKnown] = useState(readMemoKnown);
+  const [peeked, setPeeked] = useState(() => new Set());
+  const [hideKnown, setHideKnown] = useState(false);
+  const [shuffled, setShuffled] = useState(false);
+  const [order, setOrder] = useState([]);
+
+  useEffect(() => {
+    writeMemoKnown(known);
+  }, [known]);
+
+  const topicCards = useMemo(
+    () =>
+      topic === "all"
+        ? TARBIYAH2_FLASHCARDS
+        : TARBIYAH2_FLASHCARDS.filter((card) => card.t === topic),
+    [topic],
+  );
+
+  const visibleCards = useMemo(() => {
+    const filtered = hideKnown
+      ? topicCards.filter((card) => !known.has(memoKey(card)))
+      : topicCards;
+    if (!shuffled || order.length === 0) return filtered;
+    const byKey = new Map(filtered.map((card) => [memoKey(card), card]));
+    const fromOrder = order.map((key) => byKey.get(key)).filter(Boolean);
+    const leftover = filtered.filter((card) => !order.includes(memoKey(card)));
+    return [...fromOrder, ...leftover];
+  }, [hideKnown, known, order, shuffled, topicCards]);
+
+  const groups = useMemo(() => {
+    if (shuffled) {
+      return visibleCards.length
+        ? [{ id: "mixed", label: "Shuffled points", cards: visibleCards }]
+        : [];
+    }
+    const byTopic = new Map();
+    for (const card of visibleCards) {
+      if (!byTopic.has(card.t)) byTopic.set(card.t, []);
+      byTopic.get(card.t).push(card);
+    }
+    const ordered = topic === "all" ? topics : topics.filter((item) => item.id === topic);
+    return ordered
+      .map((item) => ({
+        id: item.id,
+        label: item.label,
+        cards: byTopic.get(item.id) ?? [],
+      }))
+      .filter((group) => group.cards.length > 0);
+  }, [shuffled, topic, topics, visibleCards]);
+
+  const knownTotal = TARBIYAH2_FLASHCARDS.filter((card) => known.has(memoKey(card))).length;
+  const knownInView = topicCards.filter((card) => known.has(memoKey(card))).length;
+
+  const togglePeek = (key) => {
+    setPeeked((current) => {
+      const next = new Set(current);
+      if (next.has(key)) next.delete(key);
+      else next.add(key);
+      return next;
+    });
+  };
+
+  const toggleKnown = (key) => {
+    setKnown((current) => {
+      const next = new Set(current);
+      if (next.has(key)) next.delete(key);
+      else next.add(key);
+      return next;
+    });
+  };
+
+  const changeTopic = (nextTopic) => {
+    setTopic(nextTopic);
+    setPeeked(new Set());
+    setShuffled(false);
+    setOrder([]);
+  };
+
+  const changeMode = (nextMode) => {
+    setMode(nextMode);
+    setPeeked(new Set());
+  };
+
+  const shuffleRows = () => {
+    setShuffled(true);
+    setOrder(shuffleArray(visibleCards.map(memoKey)));
+    setPeeked(new Set());
+  };
+
+  const resetOrder = () => {
+    setShuffled(false);
+    setOrder([]);
+    setPeeked(new Set());
+  };
+
+  const revealGroup = (cards) => {
+    setPeeked((current) => {
+      const next = new Set(current);
+      for (const card of cards) next.add(memoKey(card));
+      return next;
+    });
+  };
+
+  const coverGroup = (cards) => {
+    setPeeked((current) => {
+      const next = new Set(current);
+      for (const card of cards) next.delete(memoKey(card));
+      return next;
+    });
+  };
+
+  const resetKnownInView = () => {
+    setKnown((current) => {
+      const next = new Set(current);
+      for (const card of topicCards) next.delete(memoKey(card));
+      return next;
+    });
+  };
+
+  const hidePrompts = mode === "reverse";
+  const hideAnswers = mode === "cover";
+
+  return (
+    <div className="aq-practice aq-memo">
+      <header className="aq-practice-head">
+        <h2>Memorize</h2>
+        <p>
+          All {TARBIYAH2_FLASHCARDS.length} points from the notes, in one sheet. Cover a column, tap
+          to peek, then mark a point once you can say it without looking.
+        </p>
+      </header>
+
+      <div className="aq-memo-toolbar">
+        <div className="aq-memo-modes" role="group" aria-label="Memorize mode">
+          {[
+            { id: "show", label: "Show all" },
+            { id: "cover", label: "Cover answers" },
+            { id: "reverse", label: "Cover prompts" },
+          ].map((item) => (
+            <button
+              key={item.id}
+              type="button"
+              className={`aq-memo-mode${mode === item.id ? " is-active" : ""}`}
+              aria-pressed={mode === item.id}
+              onClick={() => changeMode(item.id)}
+            >
+              {item.label}
+            </button>
+          ))}
+        </div>
+        <p className="aq-memo-stats">
+          {knownTotal} of {TARBIYAH2_FLASHCARDS.length} known
+          {topic !== "all" ? ` · ${knownInView} of ${topicCards.length} in this topic` : ""}
+        </p>
+      </div>
+
+      <div className="aq-memo-progress" aria-hidden="true">
+        <span style={{ width: `${Math.round((knownTotal / TARBIYAH2_FLASHCARDS.length) * 100)}%` }} />
+      </div>
+
+      <div className="aq-memo-chips" role="tablist" aria-label="Topics">
+        <button
+          type="button"
+          className={`aq-memo-chip${topic === "all" ? " is-active" : ""}`}
+          onClick={() => changeTopic("all")}
+        >
+          All {TARBIYAH2_FLASHCARDS.length}
+        </button>
+        {topics.map((item) => {
+          const count = TARBIYAH2_FLASHCARDS.filter((card) => card.t === item.id).length;
+          const done = TARBIYAH2_FLASHCARDS.filter(
+            (card) => card.t === item.id && known.has(memoKey(card)),
+          ).length;
+          return (
+            <button
+              key={item.id}
+              type="button"
+              className={`aq-memo-chip aq-toc-chapter--${MEMO_TONES[item.id] ?? "teal"}${
+                topic === item.id ? " is-active" : ""
+              }`}
+              onClick={() => changeTopic(item.id)}
+            >
+              {item.label}
+              <span>
+                {done}/{count}
+              </span>
+            </button>
+          );
+        })}
+      </div>
+
+      <div className="aq-practice-btns">
+        <button type="button" className="course-btn ghost" onClick={() => setHideKnown((value) => !value)}>
+          {hideKnown ? "Show known" : "Hide known"}
+        </button>
+        <button type="button" className="course-btn ghost" onClick={shuffled ? resetOrder : shuffleRows}>
+          {shuffled ? "Unshuffle" : "Shuffle"}
+        </button>
+        {knownInView > 0 && (
+          <button type="button" className="course-btn ghost" onClick={resetKnownInView}>
+            Reset known{topic === "all" ? "" : " in topic"}
+          </button>
+        )}
+      </div>
+
+      {groups.length === 0 ? (
+        <p className="aq-intro">Every point in this view is marked known. Show known to see them again.</p>
+      ) : (
+        groups.map((group) => (
+          <section
+            key={group.id}
+            className={`aq-memo-group aq-toc-chapter--${MEMO_TONES[group.id] ?? "teal"}`}
+          >
+            <header className="aq-memo-group-head">
+              <div>
+                <h3>{group.label}</h3>
+                <p>{group.cards.length} points</p>
+              </div>
+              {mode !== "show" && (
+                <div className="aq-memo-group-actions">
+                  <button type="button" className="course-btn ghost" onClick={() => revealGroup(group.cards)}>
+                    Reveal
+                  </button>
+                  <button type="button" className="course-btn ghost" onClick={() => coverGroup(group.cards)}>
+                    Cover
+                  </button>
+                </div>
+              )}
+            </header>
+            <div className="aq-memo-table-wrap">
+              <table className="aq-memo-table">
+                <thead>
+                  <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">Point</th>
+                    <th scope="col">Answer</th>
+                    <th scope="col">Know</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {group.cards.map((card, index) => {
+                    const key = memoKey(card);
+                    const isKnown = known.has(key);
+                    const isPeeked = peeked.has(key);
+                    return (
+                      <tr key={key} className={isKnown ? "is-known" : undefined}>
+                        <td className="aq-memo-n">{index + 1}</td>
+                        <td>
+                          <MemoPeek
+                            hidden={hidePrompts}
+                            open={isPeeked}
+                            text={card.q}
+                            label="prompt"
+                            onToggle={() => togglePeek(key)}
+                          />
+                        </td>
+                        <td>
+                          <MemoPeek
+                            hidden={hideAnswers}
+                            open={isPeeked}
+                            text={card.a}
+                            label="answer"
+                            onToggle={() => togglePeek(key)}
+                          />
+                        </td>
+                        <td>
+                          <button
+                            type="button"
+                            className={`aq-memo-know${isKnown ? " is-on" : ""}`}
+                            aria-pressed={isKnown}
+                            aria-label={isKnown ? "Mark as still learning" : "Mark as known"}
+                            onClick={() => toggleKnown(key)}
+                          >
+                            {isKnown ? "✓" : "○"}
+                          </button>
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        ))
+      )}
+    </div>
+  );
+}
+
+function BoardsPanel() {
+  const [chapterId, setChapterId] = useState(null);
+  const [mode, setMode] = useState("flip");
+  const [flipped, setFlipped] = useState(() => new Set());
+  const [known, setKnown] = useState(readBoardKnown);
+  const [frontOrder, setFrontOrder] = useState([]);
+  const [backOrder, setBackOrder] = useState([]);
+  const [pick, setPick] = useState(null);
+  const [matched, setMatched] = useState(() => new Set());
+  const [miss, setMiss] = useState(null);
+
+  const chapter = TARBIYAH2_BOARDS.find((item) => item.id === chapterId) ?? null;
+  const knownTotal = TARBIYAH2_BOARD_TILES.filter((tile) => known.has(tile.id)).length;
+
+  useEffect(() => {
+    writeBoardKnown(known);
+  }, [known]);
+
+  const openChapter = (id) => {
+    const next = TARBIYAH2_BOARDS.find((item) => item.id === id);
+    const ids = next?.tiles.map((tile) => tile.id) ?? [];
+    setChapterId(id);
+    setMode("flip");
+    setFlipped(new Set());
+    setMatched(new Set());
+    setPick(null);
+    setMiss(null);
+    setFrontOrder(shuffleArray(ids));
+    setBackOrder(shuffleArray(ids));
+  };
+
+  const startMatch = () => {
+    if (!chapter) return;
+    const ids = chapter.tiles.map((tile) => tile.id);
+    setMode("match");
+    setMatched(new Set());
+    setPick(null);
+    setMiss(null);
+    setFrontOrder(shuffleArray(ids));
+    setBackOrder(shuffleArray(ids));
+  };
+
+  const toggleFlip = (id) => {
+    setFlipped((current) => {
+      const next = new Set(current);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  };
+
+  const toggleKnown = (id) => {
+    setKnown((current) => {
+      const next = new Set(current);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  };
+
+  const chooseMatch = (side, id) => {
+    if (matched.has(id) || miss) return;
+    if (!pick || pick.side === side) {
+      setPick({ side, id });
+      return;
+    }
+    if (pick.id === id) {
+      setMatched((current) => new Set(current).add(id));
+      setPick(null);
+      return;
+    }
+    setMiss({ sideA: pick.side, idA: pick.id, sideB: side, idB: id });
+    window.setTimeout(() => {
+      setMiss(null);
+      setPick(null);
+    }, 650);
+  };
+
+  if (!chapter) {
+    return (
+      <div className="aq-practice aq-boards">
+        <header className="aq-practice-head">
+          <h2>Chapter boards</h2>
+          <p>
+            Important points from each chapter, as tiles you can flip — or match prompt to answer.
+            {knownTotal > 0 ? ` ${knownTotal} of ${TARBIYAH2_BOARD_TILES.length} marked known.` : ""}
+          </p>
+        </header>
+        <div className="aq-board-wall">
+          {TARBIYAH2_BOARDS.map((item) => {
+            const done = item.tiles.filter((tile) => known.has(tile.id)).length;
+            return (
+              <button
+                key={item.id}
+                type="button"
+                className={`aq-board-door aq-toc-chapter--${item.tone}`}
+                onClick={() => openChapter(item.id)}
+              >
+                <span className="aq-board-door-ar" dir="rtl" lang="ar">
+                  {item.titleAr}
+                </span>
+                <span className="aq-board-door-en">{item.title}</span>
+                <span className="aq-board-door-meta">
+                  {item.kicker} · {done}/{item.tiles.length}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+    );
+  }
+
+  const allMatched = matched.size === chapter.tiles.length;
+
+  return (
+    <div className={`aq-practice aq-boards aq-toc-chapter--${chapter.tone}`}>
+      <header className="aq-practice-head">
+        <p className="aq-kicker">{chapter.kicker}</p>
+        <h2>
+          {chapter.title}{" "}
+          <span className="aq-board-title-ar" dir="rtl" lang="ar">
+            {chapter.titleAr}
+          </span>
+        </h2>
+        <p>
+          {mode === "flip"
+            ? "Tap a tile to flip it. Mark it once you can say the point without looking."
+            : "Tap a prompt, then tap the matching point."}
+        </p>
+      </header>
+
+      <div className="aq-memo-toolbar">
+        <div className="aq-memo-modes" role="group" aria-label="Board mode">
+          <button
+            type="button"
+            className={`aq-memo-mode${mode === "flip" ? " is-active" : ""}`}
+            onClick={() => setMode("flip")}
+          >
+            Flip tiles
+          </button>
+          <button
+            type="button"
+            className={`aq-memo-mode${mode === "match" ? " is-active" : ""}`}
+            onClick={startMatch}
+          >
+            Match pairs
+          </button>
+        </div>
+        <div className="aq-practice-btns">
+          <button type="button" className="course-btn ghost" onClick={() => setChapterId(null)}>
+            All chapters
+          </button>
+          {mode === "flip" && (
+            <>
+              <button
+                type="button"
+                className="course-btn ghost"
+                onClick={() => setFlipped(new Set(chapter.tiles.map((tile) => tile.id)))}
+              >
+                Flip all
+              </button>
+              <button type="button" className="course-btn ghost" onClick={() => setFlipped(new Set())}>
+                Cover all
+              </button>
+            </>
+          )}
+        </div>
+      </div>
+
+      {mode === "flip" && (
+        <div className="aq-board-grid">
+          {chapter.tiles.map((tile) => {
+            const isOpen = flipped.has(tile.id);
+            const isKnown = known.has(tile.id);
+            return (
+              <article
+                key={tile.id}
+                className={`aq-board-tile${isOpen ? " is-flipped" : ""}${isKnown ? " is-known" : ""}`}
+              >
+                <button
+                  type="button"
+                  className="aq-board-tile-face"
+                  onClick={() => toggleFlip(tile.id)}
+                  aria-pressed={isOpen}
+                >
+                  <span className="aq-board-tile-front">
+                    <span className="aq-flip-tag">Point</span>
+                    <p>{tile.front}</p>
+                  </span>
+                  <span className="aq-board-tile-back">
+                    <span className="aq-flip-tag">Remember</span>
+                    <p>{tile.back}</p>
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  className={`aq-memo-know${isKnown ? " is-on" : ""}`}
+                  aria-pressed={isKnown}
+                  aria-label={isKnown ? "Mark as still learning" : "Mark as known"}
+                  onClick={() => toggleKnown(tile.id)}
+                >
+                  {isKnown ? "✓" : "○"}
+                </button>
+              </article>
+            );
+          })}
+        </div>
+      )}
+
+      {mode === "match" && (
+        <div className="aq-board-match">
+          {allMatched ? (
+            <p className="aq-board-match-done">All pairs matched. Open another chapter, or flip the tiles.</p>
+          ) : (
+            <p className="aq-memo-stats">
+              {matched.size} of {chapter.tiles.length} matched
+            </p>
+          )}
+          <div className="aq-board-match-cols">
+            <div>
+              {frontOrder.map((id) => {
+                const tile = chapter.tiles.find((item) => item.id === id);
+                const done = matched.has(id);
+                const active = pick?.side === "front" && pick.id === id;
+                const wrong =
+                  miss &&
+                  ((miss.sideA === "front" && miss.idA === id) ||
+                    (miss.sideB === "front" && miss.idB === id));
+                return (
+                  <button
+                    key={`f-${id}`}
+                    type="button"
+                    className={`aq-board-pair${done ? " is-done" : ""}${active ? " is-active" : ""}${
+                      wrong ? " is-wrong" : ""
+                    }`}
+                    disabled={done}
+                    onClick={() => chooseMatch("front", id)}
+                  >
+                    {tile.front}
+                  </button>
+                );
+              })}
+            </div>
+            <div>
+              {backOrder.map((id) => {
+                const tile = chapter.tiles.find((item) => item.id === id);
+                const done = matched.has(id);
+                const active = pick?.side === "back" && pick.id === id;
+                const wrong =
+                  miss &&
+                  ((miss.sideA === "back" && miss.idA === id) ||
+                    (miss.sideB === "back" && miss.idB === id));
+                return (
+                  <button
+                    key={`b-${id}`}
+                    type="button"
+                    className={`aq-board-pair aq-board-pair--back${done ? " is-done" : ""}${
+                      active ? " is-active" : ""
+                    }${wrong ? " is-wrong" : ""}`}
+                    disabled={done}
+                    onClick={() => chooseMatch("back", id)}
+                  >
+                    {tile.back}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 function QuizPanel({ onReviewLesson }) {
   const [phase, setPhase] = useState("setup");
   const [topic, setTopic] = useState("all");
@@ -754,7 +1398,15 @@ export default function Tarbiyah2Page() {
 
   const breadcrumbLabel =
     activeLesson?.title ??
-    (activeId === "flashcards" ? "Flashcards" : activeId === "quiz" ? "Knowledge Quiz" : "Study");
+    (activeId === "memorize"
+      ? "Memorize"
+      : activeId === "boards"
+        ? "Chapter boards"
+        : activeId === "flashcards"
+          ? "Flashcards"
+          : activeId === "quiz"
+            ? "Knowledge Quiz"
+            : "Study");
 
   return (
     <CourseLayout
@@ -779,6 +1431,8 @@ export default function Tarbiyah2Page() {
           onSelectLesson={selectLesson}
         />
       )}
+      {activeId === "memorize" && <MemorizePanel />}
+      {activeId === "boards" && <BoardsPanel />}
       {activeId === "flashcards" && <FlashcardsPanel />}
       {activeId === "quiz" && (
         <QuizPanel onReviewLesson={() => selectLesson(TARBIYAH2_STUDY_LESSONS[0].id)} />

@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import CourseLayout, {
   CourseLessonKicker,
@@ -11,6 +11,7 @@ import { useCourseProgress } from "../hooks/useCourseProgress.js";
 import {
   HADITH2_FLASHCARDS,
   HADITH2_META,
+  HADITH2_NARRATIONS,
   HADITH2_QUIZ,
   HADITH2_STUDY_LESSONS,
   HADITH2_TOPICS,
@@ -27,6 +28,7 @@ const HADITH2_LESSONS_OR_TOOLS = new Set([
   ...HADITH2_STUDY_LESSONS.map((lesson) => lesson.id),
   "flashcards",
   "quiz",
+  "match",
 ]);
 
 function shuffleArray(items) {
@@ -249,6 +251,10 @@ function HadithSection({ section }) {
     );
   }
 
+  if (section.type === "match") {
+    return <NarratorMatch through={section.through} />;
+  }
+
   if (section.type === "activities") {
     return (
       <section className="aq-activities">
@@ -283,6 +289,127 @@ function HadithSection({ section }) {
   }
 
   return null;
+}
+
+function NarratorMatch({ through }) {
+  const prompts = useMemo(
+    () => HADITH2_NARRATIONS.filter((item) => item.n <= through),
+    [through],
+  );
+  const [round, setRound] = useState(0);
+  const chips = useMemo(
+    () => shuffleArray(prompts.map((item) => ({ key: item.n, name: item.narrator }))),
+    [prompts, round],
+  );
+  const [selected, setSelected] = useState(null);
+  const [locked, setLocked] = useState({});
+  const [used, setUsed] = useState({});
+  const [missKey, setMissKey] = useState(null);
+
+  useEffect(() => {
+    setSelected(null);
+    setLocked({});
+    setUsed({});
+    setMissKey(null);
+  }, [through, round]);
+
+  const matchedCount = prompts.filter((item) => locked[item.n]).length;
+  const done = prompts.length > 0 && matchedCount === prompts.length;
+
+  const chooseHadith = (n) => {
+    if (locked[n]) return;
+    setSelected(n);
+    setMissKey(null);
+  };
+
+  const chooseNarrator = (chip) => {
+    if (used[chip.key] || selected == null) return;
+    const prompt = prompts.find((item) => item.n === selected);
+    if (prompt.narrator === chip.name) {
+      setLocked((prev) => ({ ...prev, [selected]: chip.name }));
+      setUsed((prev) => ({ ...prev, [chip.key]: true }));
+      setSelected(null);
+      setMissKey(null);
+      return;
+    }
+    setMissKey(chip.key);
+  };
+
+  const reset = () => setRound((value) => value + 1);
+
+  return (
+    <section className="hd-match">
+      <header className="hd-match-head">
+        <h3>Match the narrator</h3>
+        <p>
+          Hadiths 1–{through}. Tap a hadith, then tap the Companion who narrated it. The same person
+          can narrate more than one.
+        </p>
+      </header>
+      <p className="hd-match-score" aria-live="polite">
+        {done
+          ? "Every hadith so far is paired with its narrator."
+          : `${matchedCount} of ${prompts.length} matched`}
+      </p>
+      <div className="hd-match-board">
+        <ol className="hd-match-hadiths">
+          {prompts.map((item) => {
+            const isLocked = Boolean(locked[item.n]);
+            const isSelected = selected === item.n;
+            return (
+              <li key={item.n}>
+                <button
+                  type="button"
+                  className={[
+                    "hd-match-hadith",
+                    isSelected ? "is-selected" : "",
+                    isLocked ? "is-locked" : "",
+                  ]
+                    .filter(Boolean)
+                    .join(" ")}
+                  onClick={() => chooseHadith(item.n)}
+                  disabled={isLocked}
+                  aria-pressed={isSelected}
+                >
+                  <span className="hd-match-n">{item.n}</span>
+                  <span>
+                    <strong>{item.opening}</strong>
+                    {isLocked && <em>{locked[item.n]}</em>}
+                  </span>
+                </button>
+              </li>
+            );
+          })}
+        </ol>
+        <div className="hd-match-names">
+          {!done && (
+            <p>{selected == null ? "Tap a hadith first." : "Now tap the narrator."}</p>
+          )}
+          {chips.map((chip) => (
+            <button
+              key={chip.key}
+              type="button"
+              className={[
+                "hd-match-name",
+                used[chip.key] ? "is-used" : "",
+                missKey === chip.key ? "is-miss" : "",
+              ]
+                .filter(Boolean)
+                .join(" ")}
+              onClick={() => chooseNarrator(chip)}
+              disabled={used[chip.key] || selected == null}
+            >
+              {chip.name}
+            </button>
+          ))}
+        </div>
+      </div>
+      {missKey != null && <p className="hd-match-miss">Not this narrator. Try another.</p>}
+      <button type="button" className="course-btn secondary" onClick={reset}>
+        Shuffle and try again
+      </button>
+    </section>
+  );
 }
 
 function LessonPanel({ lesson, onPrev, onNext, hasPrev, hasNext, isDone, onToggleComplete }) {
@@ -630,7 +757,13 @@ export default function Hadith2Page() {
 
   const breadcrumbLabel =
     activeLesson?.title ??
-    (activeId === "flashcards" ? "Flashcards" : activeId === "quiz" ? "Knowledge Quiz" : "Study");
+    (activeId === "flashcards"
+      ? "Flashcards"
+      : activeId === "quiz"
+        ? "Knowledge Quiz"
+        : activeId === "match"
+          ? "Match the narrator"
+          : "Study");
 
   return (
     <CourseLayout
@@ -657,6 +790,19 @@ export default function Hadith2Page() {
       {activeId === "flashcards" && <FlashcardsPanel />}
       {activeId === "quiz" && (
         <QuizPanel onReviewLesson={() => selectLesson("h1-text")} />
+      )}
+      {activeId === "match" && (
+        <article className="aq-lesson">
+          <CourseLessonKicker
+            label="Practice"
+            titleAr="الرواة"
+            title="Match the narrator"
+            subtitle="Every hadith you have studied"
+          />
+          <div className="aq-body">
+            <NarratorMatch through={HADITH2_NARRATIONS.length} />
+          </div>
+        </article>
       )}
     </CourseLayout>
   );

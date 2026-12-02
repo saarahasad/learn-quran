@@ -5663,6 +5663,8 @@ export const TARBIYAH2_UNITS = [
     id: "practice",
     title: "Practice",
     lessons: [
+      { id: "memorize", title: "Memorize", icon: "▦", kind: "tool", badge: "341" },
+      { id: "boards", title: "Chapter boards", icon: "▣", kind: "tool", badge: "76" },
       { id: "flashcards", title: "Flashcards", icon: "🃏", kind: "tool", badge: "341" },
       { id: "quiz", title: "Knowledge Quiz", icon: "✏️", kind: "tool", badge: "201" },
     ],
