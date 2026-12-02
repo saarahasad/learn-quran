@@ -105,6 +105,14 @@ function isLetterList(words) {
   return words.every((word) => word.replace(/[^\u0621-\u064A]/g, "").length <= 1);
 }
 
+function InlineArabic({ text }) {
+  return (
+    <span className="ar2-inline" lang="ar" dir="rtl">
+      <ColoredArabic text={text} />
+    </span>
+  );
+}
+
 export function Rich({ text }) {
   const parts = String(text).split(ARABIC_RUN);
   const nodes = [];
@@ -115,18 +123,32 @@ export function Rich({ text }) {
       continue;
     }
     const words = arabicWords(part);
-    const phrase = words.length >= 2 && !isLetterList(words);
+    const before = parts[index - 1] ?? "";
     const next = parts[index + 1] ?? "";
+    const list = /،/.test(part);
+    const englishAround = /[A-Za-z]/.test(before) && /[A-Za-z]/.test(next);
+    const phrase = words.length >= 2 && !isLetterList(words) && !list && !englishAround;
     if (phrase && /^[.!?،,\s]*$/.test(next)) index += 1;
+    if (list) {
+      nodes.push(
+        <span key={index}>
+          {words.map((word, wordIndex) => (
+            <span key={wordIndex}>
+              {wordIndex > 0 ? " " : ""}
+              <InlineArabic text={word} />
+            </span>
+          ))}
+        </span>,
+      );
+      continue;
+    }
     nodes.push(
       phrase ? (
         <span key={index} className="ar2-phrase" lang="ar" dir="rtl">
           <ColoredArabic text={part.trim()} />
         </span>
       ) : (
-        <span key={index} className="ar2-inline" lang="ar" dir="rtl">
-          <ColoredArabic text={part} />
-        </span>
+        <InlineArabic key={index} text={part} />
       ),
     );
   }

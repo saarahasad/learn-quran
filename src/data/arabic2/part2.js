@@ -292,7 +292,7 @@ export const ARABIC2_PART2 = [
     rules: [
       {
         title: "Three tenses",
-        body: "Every present verb starts with one of four letters. أ is أَنَا. ت is أَنْتَ، أَنْتِ، or هِيَ. ي is هُوَ، هُمْ، or هُنَّ. ن is نَحْنُ.\nأَذْهَبُ is أَنَا. تَذْهَبُ is أَنْتَ or هِيَ. يَذْهَبُ is هُوَ. نَذْهَبُ is نَحْنُ.\nThe past says the action is finished. The present says it is happening now, or it is still ahead. The command asks someone to do it.",
+        body: "Every present verb starts with one of four letters.\nأ is أَنَا. The verb is أَذْهَبُ.\nت is أَنْتَ or هِيَ. The verb is تَذْهَبُ. ت with ينَ is أَنْتِ.\nي is هُوَ. The verb is يَذْهَبُ. ي with ونَ is هُمْ. ي with نَ is هُنَّ.\nن is نَحْنُ. The verb is نَذْهَبُ.\nThe past says the action is finished. The present says it is happening now, or it is still ahead. The command asks someone to do it.",
       },
       {
         title: "Four patterns",
@@ -393,7 +393,7 @@ export const ARABIC2_PART2 = [
     rules: [
       {
         title: "أَنْتِ، أَنْتُنَّ، نَحْنُ",
-        body: "A present verb does not add a separate word for the person. The first letter and the ending are the person.\nتَ at the start is أَنْتَ، أَنْتِ، or هِيَ. نَ at the start is نَحْنُ. يَ at the start is هُوَ، هُمْ، or هُنَّ.\nينَ at the end is أَنْتِ. نَ at the end is أَنْتُنَّ or هُنَّ. A plain ضَمَّة has no extra ending.\nتَذْهَبِينَ is أَنْتِ: تَ plus ينَ. أَنْتَ is تَذْهَبُ, the same تَ with no ينَ.\nتَذْهَبْنَ is أَنْتُنَّ: تَ plus نَ. يَذْهَبْنَ is هُنَّ, the same نَ with يَ. Same ending. The first letter is the difference.\nنَذْهَبُ is نَحْنُ: نَ plus a ضَمَّة.\nTwo people are أَنْتُمَا and هُمَا, with انِ. That ending is lesson 35.",
+        body: "تَذْهَبِينَ is أَنْتِ. تَذْهَبْنَ is أَنْتُنَّ. نَذْهَبُ is نَحْنُ.\nتَذْهَبِينَ ends with ينَ. That person is أَنْتِ.\nتَذْهَبُ keeps تَ and has no ينَ. That person is أَنْتَ.\nتَذْهَبْنَ ends with نَ. That person is أَنْتُنَّ.\nيَذْهَبْنَ ends with the same نَ, and it starts with يَ. That person is هُنَّ.\nنَذْهَبُ starts with نَ and ends with a ضَمَّة. That person is نَحْنُ.\nأَنْتُمَا and هُمَا are the two-person pronouns. Their ending is in lesson 35.",
       },
       {
         title: "The adverb of time",
