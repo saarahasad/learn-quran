@@ -425,17 +425,17 @@ export const ARABIC2_PART2 = [
   {
     id: "l18",
     n: "18",
-    title: "The full present, and the indicative",
+    title: "The full present, when it is مرفوع",
     titleAr: "رَفْعُ المُضَارِعِ",
-    focus: "This is the full present, in its ordinary mood. It ends in a damma, or it keeps its noon. Later lessons will change that ending. Learn this table first, because the other moods are this table with one change.",
+    focus: "This is the present when nothing stands in front of the verb. The verb is then مرفوع. A verb with no extra ending shows a ضَمَّة. A verb of the five shows a نُون that stays. Later a word will stand in front, and that ending will change.",
     rules: [
       {
         title: "The table",
         body: "Say who it is, then say the verb. The first letter and the ending must both match that person.\nهُوَ is يَذْهَبُ. هِيَ is تَذْهَبُ. هُمْ are يَذْهَبُونَ. هُنَّ are يَذْهَبْنَ.\nأَنْتَ is تَذْهَبُ. أَنْتِ is تَذْهَبِينَ. أَنْتُمْ are تَذْهَبُونَ. أَنْتُنَّ are تَذْهَبْنَ.\nأَنَا is أَذْهَبُ. نَحْنُ is نَذْهَبُ.\nThe two-person forms wait until lesson 35.",
       },
       {
-        title: "The sign of the indicative",
-        body: "An ordinary present is مرفوع. On a verb with no extra ending, that sign is a ضَمَّة. On the five verbs that end in a نُون, the sign is that the نُون stays.\nThe ضَمَّة is what you see on يَذْهَبُ، تَذْهَبُ، أَذْهَبُ، and نَذْهَبُ.\nThe نُون stays on يَذْهَبُونَ، تَذْهَبُونَ، and تَذْهَبِينَ. If that نُون drops, the verb is no longer ordinary present.\nThe women’s نُون is different. يَذْهَبْنَ and تَذْهَبْنَ keep it in every mood. It is not the sign that drops.",
+        title: "The sign of رَفْع",
+        body: "Nothing stands in front of the verb, so the verb is مرفوع. The sign is a ضَمَّة, or a نُون that stays.\nيَذْهَبُ is هُوَ. Nothing stands in front of it. The last letter has a ضَمَّة. That ضَمَّة is the sign of رَفْع.\nA word of نَصْب, such as أَنْ, changes this sign later. A word of جَزْم, such as لَمْ, changes it too. Neither word is in this table, so the verb stays مرفوع.\nتَذْهَبُ is هِيَ or أَنْتَ. أَذْهَبُ is أَنَا. نَذْهَبُ is نَحْنُ. Each of these has the same ضَمَّة, so each one is مرفوع.\nيَذْهَبُونَ is هُمْ. The ending is ونَ. There is no ضَمَّة on it. The نُون that stays is the sign of رَفْع.\nتَذْهَبُونَ is أَنْتُمْ. The sign is that same نُون.\nتَذْهَبِينَ is أَنْتِ. The ending is ينَ. The sign is that the نُون stays.\nArabic books call يَذْهَبُونَ, تَذْهَبُونَ, and تَذْهَبِينَ three of the five verbs, الأَفْعَالُ الخَمْسَة. The other two are the two-person verbs, in lesson 35. On all five, the sign of رَفْع is the نُون staying.\nيَذْهَبْنَ is هُنَّ. تَذْهَبْنَ is أَنْتُنَّ. This نُون is the women themselves. It is not the sign of رَفْع. The letter before it has a سُكُون. When the نُون of the five verbs drops, this one stays.",
       },
     ],
     table: {
@@ -449,19 +449,19 @@ export const ARABIC2_PART2 = [
       ],
     },
     examples: [
-      { ar: "أَنْتِ تَكْتُبِينَ، وَهُمْ يَكْتُبُونَ.", en: "The noon is present. Both are indicative." },
+      { ar: "أَنْتِ تَكْتُبِينَ، وَهُمْ يَكْتُبُونَ.", en: "The نُون is there. Both verbs are مرفوع." },
     ],
-    traps: ["Putting a damma on يَذْهَبُونَ as well as the noon. The noon is already the sign."],
+    traps: ["Putting a ضَمَّة on يَذْهَبُونَ as well as the نُون. The نُون is already the sign of رَفْع."],
     checks: [
       ask("“We study” is:", ["نَدْرُسُ", "يَدْرُسُونَ", "تَدْرُسِينَ", "دَرَسْنَا"], 0, "First person plural present begins with noon and ends in damma."),
-      ask("The indicative sign of تَذْهَبِينَ is:", ["the noon remaining", "a final fatḥa", "a sukoon", "the dropping of ya"], 0, "On this pattern the noon is the sign of raf'."),
+      ask("The sign of رَفْع on تَذْهَبِينَ is:", ["the نُون remaining", "a final فَتْحَة", "a سُكُون", "the dropping of the يَاء"], 0, "On تَذْهَبِينَ the نُون is the sign of رَفْع. There is no ضَمَّة as well."),
       ask("تَذْهَبُ can mean:", ["هِيَ, or أَنْتَ", "only هِيَ", "هُمْ", "أَنَا"], 0, "The same form covers هِيَ and أَنْتَ. The noun or the pronoun decides."),
     ],
     paper: ask(
-      "Which verb is indicative?",
+      "Which verb is مرفوع?",
       ["يَكْتُبُونَ الوَاجِبَ", "لَنْ يَكْتُبُوا الوَاجِبَ", "لَمْ يَكْتُبُوا الوَاجِبَ", "أَنْ يَكْتُبَ"],
       0,
-      "The noon is still there, and no nasb or jazm particle is present. The other three have lost the noon or taken fatḥa.",
+      "The نُون is still there, and no word of نَصْب or جَزْم stands in front. لَنْ and أَنْ are نَصْب, so the نُون drops or the ending becomes a فَتْحَة. لَمْ is جَزْم, so the نُون drops.",
     ),
   },
 ];
