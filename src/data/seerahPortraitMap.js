@@ -563,11 +563,19 @@ export const PORTRAIT_TOPICS = [
     group: "topic",
     tone: "moss",
     lessonId: "worship",
-    summary: "Worship, Quran and weeping.",
-    facts: [],
+    summary: "Moderation in worship; tarteel; tenderhearted weeping from compassion.",
+    facts: [
+      "Highest servitude — neither falling short nor going to extremes.",
+      "Persist in deeds; stood long; sat when old; fasting varied.",
+      "Paused verse by verse; tarteel; moderate voice; wavering tone at times.",
+      "Wept in prayer like boiling water; eyes flowed hearing an-Nisa 4:41.",
+      "Wept at deaths from compassion — not panic or loud lament.",
+    ],
     narrations: [],
-    rulings: [],
-    comingSoon: true,
+    rulings: [
+      "Supererogatory: may sit with half reward; obligatory: sit only if unable.",
+      "Weeping in prayer is permissible and does not invalidate it.",
+    ],
   },
   {
     id: "legacy",
@@ -577,11 +585,18 @@ export const PORTRAIT_TOPICS = [
     group: "topic",
     tone: "wine",
     lessonId: "humility-legacy",
-    summary: "Humility, attitude, age, death and legacy.",
-    facts: [],
+    summary: "Humility; khuluq was the Quran; generosity; hayaa; age sixty-three.",
+    facts: [
+      "Chose prophet-slave; served his family; humility without humiliation.",
+      "His character was the Quran; overlook and forgive; gentleness in all matters.",
+      "Never said Uff to Anas; never asked for anything and said no.",
+      "More shy than a virgin in seclusion; too shy to dismiss guests.",
+      "Thirteen years in Makkah, ten in Madinah; died at sixty-three.",
+    ],
     narrations: [],
-    rulings: [],
-    comingSoon: true,
+    rulings: [
+      "Standing up for / to greet: fine; standing over: not permissible (except to annoy polytheists).",
+    ],
   },
 ];
 
