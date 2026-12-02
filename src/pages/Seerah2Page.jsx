@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import CourseLayout, {
   CourseLessonKicker,
@@ -19,6 +19,11 @@ import {
 } from "../data/seerah2Course.js";
 import SeerahPortraitExplorer from "../components/seerah/SeerahPortraitExplorer.jsx";
 import { LEARN_ISLAM } from "../data/platform.js";
+import {
+  buildLessonSpeechChunks,
+  speakLessonChunks,
+  stopLessonSpeech,
+} from "../utils/lessonReadAloud.js";
 import "../styles/aqeedah.css";
 import "../styles/seerah.css";
 import "../styles/seerah-portrait.css";
@@ -602,6 +607,72 @@ function AqeedahSection({ section, onSelectLesson }) {
   return null;
 }
 
+function LessonListenBar({ lesson }) {
+  const [speaking, setSpeaking] = useState(false);
+  const [progress, setProgress] = useState(null);
+  const [error, setError] = useState("");
+
+  const chunks = useMemo(() => buildLessonSpeechChunks(lesson), [lesson]);
+  useEffect(() => {
+    stopLessonSpeech();
+    setSpeaking(false);
+    setProgress(null);
+    setError("");
+    return () => stopLessonSpeech();
+  }, [lesson?.id]);
+
+  const toggle = async () => {
+    if (!chunks.length) return;
+    if (speaking) {
+      stopLessonSpeech();
+      setSpeaking(false);
+      setProgress(null);
+      return;
+    }
+
+    setError("");
+    setSpeaking(true);
+    try {
+      await speakLessonChunks(chunks, {
+        onStatus: ({ speaking: isSpeaking, index, total }) => {
+          setSpeaking(isSpeaking);
+          setProgress(isSpeaking ? { index: index + 1, total } : null);
+        },
+      });
+    } catch (err) {
+      setError(err?.message || "Could not read this lesson aloud.");
+      setSpeaking(false);
+      setProgress(null);
+    }
+  };
+
+  if (!chunks.length) return null;
+
+  return (
+    <div className="sr-listen">
+      <button
+        type="button"
+        className={`sr-listen-btn${speaking ? " is-playing" : ""}`}
+        onClick={toggle}
+        aria-pressed={speaking}
+      >
+        <span className="sr-listen-icon" aria-hidden="true">
+          {speaking ? "■" : "▶"}
+        </span>
+        <span className="sr-listen-copy">
+          <strong>{speaking ? "Stop reading" : "Listen to lesson"}</strong>
+          <small>
+            {speaking && progress
+              ? `Reading ${progress.index} of ${progress.total}`
+              : "Natural voice · reads this lesson aloud"}
+          </small>
+        </span>
+      </button>
+      {error ? <p className="sr-listen-error">{error}</p> : null}
+    </div>
+  );
+}
+
 function LessonPanel({
   lesson,
   onPrev,
@@ -616,6 +687,7 @@ function LessonPanel({
   const isContents = lesson.id === "contents";
   const studyCount = notesLessons.length;
   const lessonNum = notesLessons.findIndex((item) => item.id === lesson.id) + 1;
+  const canListen = lesson.id === "sleeping";
 
   return (
     <article className={`aq-lesson sr-lesson${isContents ? " aq-lesson--toc" : ""}`}>
@@ -630,7 +702,9 @@ function LessonPanel({
               ? `Unit ${lesson.unitNum} · ${lesson.unitTitle}`
               : lesson.unitTitle
         }
-      />
+      >
+        {canListen ? <LessonListenBar lesson={lesson} /> : null}
+      </CourseLessonKicker>
       <div className="aq-body">
         {lesson.sections?.map((section, index) => (
           <AqeedahSection

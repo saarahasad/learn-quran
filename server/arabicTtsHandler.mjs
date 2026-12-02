@@ -1,9 +1,17 @@
 /**
- * Server-side Arabic TTS via Microsoft Edge neural voice.
+ * Server-side TTS via Microsoft Edge neural voice (Arabic),
+ * OpenAI TTS / macOS say (English lessons).
  * Used by Vite dev middleware — avoids browser WebSocket/CORS issues.
  */
 import WebSocket from "ws";
 import crypto from "node:crypto";
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
+import fs from "node:fs/promises";
+import os from "node:os";
+import path from "node:path";
+
+const execFileAsync = promisify(execFile);
 
 const EDGE_TOKEN = "6A5AA1D4EAFF4E9FB37E23D68491D6F4";
 const EDGE_VOICE = "ar-SA-HamedNeural";
@@ -12,6 +20,20 @@ const EDGE_WSS =
 const EDGE_GEC_VERSION = "1-143.0.3650.75";
 const WIN_EPOCH_OFFSET = 11644473600;
 const CHROMIUM_MAJOR = "143";
+
+const ALLOWED_VOICES = new Map([
+  ["ar-SA-HamedNeural", "ar-SA"],
+  ["en-GB-SoniaNeural", "en-GB"],
+  ["en-US-JennyNeural", "en-US"],
+  ["en-US-AriaNeural", "en-US"],
+]);
+
+/** Map lesson voices → OpenAI TTS voice names (more natural English). */
+const OPENAI_VOICE_BY_EDGE = {
+  "en-GB-SoniaNeural": "nova",
+  "en-US-JennyNeural": "coral",
+  "en-US-AriaNeural": "sage",
+};
 
 function generateConnectId() {
   return crypto.randomBytes(16).toString("hex");
@@ -48,17 +70,91 @@ function buildMessage(headers, body) {
   return `${headerLines}\r\n\r\n${body}`;
 }
 
-function createSSML(text) {
-  return `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="ar-SA">
-    <voice name="${EDGE_VOICE}">
-      <prosody rate="-8%" pitch="+0Hz">${escapeXml(text)}</prosody>
+function createSSML(text, voice = EDGE_VOICE, lang = "ar-SA", rate = "-8%") {
+  return `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="${lang}">
+    <voice name="${voice}">
+      <prosody rate="${rate}" pitch="+0Hz">${escapeXml(text)}</prosody>
     </voice>
   </speak>`;
 }
 
-export async function synthesizeArabicMp3(text) {
+function resolveVoice(requested) {
+  const voice = String(requested || EDGE_VOICE).trim();
+  if (ALLOWED_VOICES.has(voice)) {
+    return { voice, lang: ALLOWED_VOICES.get(voice) };
+  }
+  return { voice: EDGE_VOICE, lang: "ar-SA" };
+}
+
+async function synthesizeOpenAiMp3(text, edgeVoice) {
+  const key = String(process.env.OPENAI_API_KEY || process.env.VITE_OPENAI_API_KEY || "").trim();
+  if (!key) throw new Error("OPENAI_API_KEY missing");
+
+  const openaiVoice = OPENAI_VOICE_BY_EDGE[edgeVoice] || "nova";
+  const response = await fetch("https://api.openai.com/v1/audio/speech", {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${key}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      model: "tts-1-hd",
+      voice: openaiVoice,
+      input: text,
+      response_format: "mp3",
+      speed: 0.95,
+    }),
+  });
+
+  if (!response.ok) {
+    const detail = await response.text().catch(() => "");
+    throw new Error(`OpenAI TTS failed (${response.status})${detail ? `: ${detail.slice(0, 180)}` : ""}`);
+  }
+
+  const arrayBuffer = await response.arrayBuffer();
+  return { buffer: Buffer.from(arrayBuffer), contentType: "audio/mpeg" };
+}
+
+/** Local macOS voice — clearer than default browser TTS when cloud voices are unavailable. */
+async function synthesizeMacSayWav(text) {
+  if (process.platform !== "darwin") throw new Error("macOS say unavailable");
+
+  const voice = "Daniel"; // en-GB, clear for study narration
+  const wavPath = path.join(os.tmpdir(), `lesson-tts-${crypto.randomBytes(8).toString("hex")}.wav`);
+  try {
+    await execFileAsync(
+      "say",
+      ["-v", voice, "-r", "168", "-o", wavPath, "--data-format=LEF32@22050", text],
+      { timeout: 60000, maxBuffer: 10 * 1024 * 1024 },
+    );
+    const buffer = await fs.readFile(wavPath);
+    if (!buffer.length) throw new Error("macOS say produced empty audio");
+    return { buffer, contentType: "audio/wav" };
+  } finally {
+    await fs.unlink(wavPath).catch(() => {});
+  }
+}
+
+async function synthesizeEnglishAudio(text, edgeVoice) {
+  try {
+    return await synthesizeOpenAiMp3(text, edgeVoice);
+  } catch {
+    // no credits / offline — try local macOS voice next
+  }
+  try {
+    return await synthesizeMacSayWav(text);
+  } catch {
+    // fall through to Edge neural English
+  }
+  return null;
+}
+
+export async function synthesizeArabicMp3(text, options = {}) {
   const trimmed = String(text ?? "").trim();
   if (!trimmed) throw new Error("Missing text");
+
+  const { voice, lang } = resolveVoice(options.voice);
+  const rate = lang.startsWith("en") ? "-4%" : "-8%";
 
   const connectId = generateConnectId();
   const secMsGEC = await generateSecMsGec();
@@ -110,7 +206,7 @@ export async function synthesizeArabicMp3(text) {
       "X-RequestId": connectId,
       "X-Timestamp": timestamp,
     },
-    createSSML(trimmed),
+    createSSML(trimmed, voice, lang, rate),
   );
 
   return new Promise((resolve, reject) => {
@@ -206,7 +302,19 @@ export async function handleArabicTtsRequest(req, res) {
       return;
     }
 
-    const mp3 = await synthesizeArabicMp3(text);
+    const requested = resolveVoice(body.voice);
+    if (requested.lang.startsWith("en")) {
+      const english = await synthesizeEnglishAudio(text, requested.voice);
+      if (english?.buffer?.length) {
+        res.statusCode = 200;
+        res.setHeader("Content-Type", english.contentType || "audio/mpeg");
+        res.setHeader("Cache-Control", "public, max-age=86400");
+        res.end(english.buffer);
+        return;
+      }
+    }
+
+    const mp3 = await synthesizeArabicMp3(text, { voice: body.voice });
     res.statusCode = 200;
     res.setHeader("Content-Type", "audio/mpeg");
     res.setHeader("Cache-Control", "public, max-age=86400");
