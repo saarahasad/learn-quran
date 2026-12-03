@@ -7,6 +7,7 @@ import { HADITH2_STUDY_LESSONS } from "../data/hadith2Course.js";
 import { SEERAH2_STUDY_LESSONS } from "../data/seerah2Course.js";
 import { ARABIC2_STUDY_LESSONS } from "../data/arabic2Course.js";
 import { FIQH_LESSONS } from "../data/fiqhCourse.js";
+import { FIQH2_STUDY_LESSONS } from "../data/fiqh2Course.js";
 import { getAvailableLandingCourses, LANDING_FORMATS } from "../data/platform.js";
 import { TARBIYAH_CHAPTERS } from "../data/tarbiyahCourse.js";
 import { useDiaryStore } from "../hooks/useDiaryStore.js";
@@ -19,6 +20,7 @@ const COURSE_LESSON_IDS = {
   ajrumiyyah: AJRUMIYYAH_CHAPTERS.map((chapter) => chapter.id),
   tarbiyah: TARBIYAH_CHAPTERS.map((chapter) => chapter.id),
   fiqh: FIQH_LESSONS.filter((lesson) => lesson.id !== "home").map((lesson) => lesson.id),
+  "fiqh-2": FIQH2_STUDY_LESSONS.map((lesson) => lesson.id),
   "aqeedah-2": AQEEDAH2_STUDY_LESSONS.map((lesson) => lesson.id),
   "tarbiyah-2": TARBIYAH2_STUDY_LESSONS.map((lesson) => lesson.id),
   "tafsir-2": TAFSIR2_STUDY_LESSONS.map((lesson) => lesson.id),

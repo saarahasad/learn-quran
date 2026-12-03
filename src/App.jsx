@@ -29,6 +29,8 @@ import Arabic2Page from "./pages/Arabic2Page.jsx";
 import Arabic2BookPage from "./pages/Arabic2BookPage.jsx";
 import FiqhOverviewPage from "./pages/FiqhOverviewPage.jsx";
 import FiqhPage from "./pages/FiqhPage.jsx";
+import Fiqh2OverviewPage from "./pages/Fiqh2OverviewPage.jsx";
+import Fiqh2Page from "./pages/Fiqh2Page.jsx";
 import TarbiyahOverviewPage from "./pages/TarbiyahOverviewPage.jsx";
 import TarbiyahPage from "./pages/TarbiyahPage.jsx";
 import DiaryPage from "./pages/DiaryPage.jsx";
@@ -49,6 +51,8 @@ function AppRoutes() {
       <Route path="/quran" element={<Navigate to="/" replace />} />
       <Route path="/fiqh" element={<FiqhOverviewPage />} />
       <Route path="/fiqh/study" element={<FiqhPage />} />
+      <Route path="/fiqh-2" element={<Fiqh2OverviewPage />} />
+      <Route path="/fiqh-2/study" element={<Fiqh2Page />} />
       <Route path="/ajrumiyyah" element={<AjrumiyyahOverviewPage />} />
       <Route path="/ajrumiyyah/matn" element={<AjrumiyyahMatnPage />} />
       <Route path="/ajrumiyyah/alamat-irab-mindmap" element={<AjrumiyyahAlamatMindMapPage />} />

@@ -1,7 +1,7 @@
 /**
  * Hadith 2 — selected Prophetic narrations.
- * Hadiths 1 to 8 are written in full. Later narrations keep their opening words
- * until their notes are added.
+ * Hadiths 1 to 8 and 11 to 13 are written in full. Hadiths 9, 10, and 14 to 21
+ * keep their opening words until their notes are added.
  */
 
 export const HADITH2_META = {
@@ -13,10 +13,10 @@ export const HADITH2_META = {
     "In this semester, we will study selected Prophetic narrations (Hadiths), starting with the Hadith: “He who becomes an enemy of one of My allies; the five daily prayers; this worldly life is green and sweet; be in this life like a stranger; he whom Allah wills goodness for; shun that which you have doubts about” etc., as well as other narrations which are short in wording but rich in meaning and which comprise of great Islamic meanings. Allah is the Granter of success.",
   path: "/hadith-2",
   category: "Hadith",
-  meta: "47 lessons · Notes, flashcards & quiz",
+  meta: "56 lessons · Notes, flashcards & quiz",
   accent: "teal",
-  topics: ["Awliya of Allah", "Moderation & the Sunnah", "Holding the ember", "Obligations and Paradise", "Expiation of sins", "Marriage and chastity", "This world and fitnah"],
-  units: 10,
+  topics: ["Awliya of Allah", "Moderation & the Sunnah", "Holding the ember", "Obligations and Paradise", "Expiation of sins", "Marriage and chastity", "This world and fitnah", "Just enough provision", "Understanding of religion", "Half a date"],
+  units: 13,
 };
 
 const comingSoon = (title, opening) => [
@@ -30,9 +30,6 @@ const comingSoon = (title, opening) => [
 const UPCOMING = [
   { n: 9, id: "h9", title: "Be in this world as a stranger", opening: "«Be in this world as if you are a stranger…»" },
   { n: 10, id: "h10", title: "Paradise is surrounded with hardships", opening: "«Paradise is surrounded with hardships»" },
-  { n: 11, id: "h11", title: "He has succeeded who becomes Muslim", opening: "«He has succeeded who becomes Muslim …»" },
-  { n: 12, id: "h12", title: "When Allah wills good for someone", opening: "«When Allah wills good for someone …»" },
-  { n: 13, id: "h13", title: "Allah will speak to him", opening: "«There is no one among you but Allah will speak to him…»" },
   { n: 14, id: "h14", title: "In every tasbeehah there is", opening: "«…In every tasbeehah (saying SubhanAllah) there is…»" },
   { n: 15, id: "h15", title: "Purification is half of faith", opening: "«Purification is half of faith»" },
   { n: 16, id: "h16", title: "Charity for every joint", opening: "«For every joint of a person, charity must be given …»" },
@@ -52,6 +49,9 @@ export const HADITH2_NARRATIONS = [
   { n: 6, narrator: "Abu Hurayrah", opening: "The five daily prayers, one Jumuah to the next…" },
   { n: 7, narrator: "Abdullah ibn Mas‘ud", opening: "O young men, whoever among you is able to, let him get married…" },
   { n: 8, narrator: "Abu Saeed al-Khudri", opening: "This world is sweet and green…" },
+  { n: 11, narrator: "Abdullah ibn Amr ibn al-As", opening: "He has succeeded who becomes Muslim…" },
+  { n: 12, narrator: "Muawiyah ibn Abi Sufyan", opening: "When Allah wills good for a person…" },
+  { n: 13, narrator: "Adiy ibn Hatim", opening: "There is no one among you but Allah will speak to him…" },
 ];
 
 export const HADITH2_UNITS = [
@@ -104,7 +104,11 @@ export const HADITH2_UNITS = [
               { n: 6, text: "The five daily prayers…" },
               { n: 7, text: "O young men, whoever among you is able to, let him get married…" },
               { n: 8, text: "This world is sweet and green …" },
-              ...UPCOMING.map((item) => ({ n: item.n, text: item.opening.replace(/^«|»$/g, "") })),
+              ...UPCOMING.filter((item) => item.n < 11).map((item) => ({ n: item.n, text: item.opening.replace(/^«|»$/g, "") })),
+              { n: 11, text: "He has succeeded who becomes Muslim…" },
+              { n: 12, text: "When Allah wills good for a person…" },
+              { n: 13, text: "There is no one among you but Allah will speak to him…" },
+              ...UPCOMING.filter((item) => item.n > 13).map((item) => ({ n: item.n, text: item.opening.replace(/^«|»$/g, "") })),
             ],
           },
         ],
@@ -1683,8 +1687,484 @@ export const HADITH2_UNITS = [
     ],
   },
   {
+    id: "hadith-11",
+    title: "Hadith 11 — He has succeeded who becomes Muslim",
+    titleAr: "الحديث ١١",
+    lessons: [
+      {
+        id: "h11-text",
+        title: "The narration",
+        icon: "1",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Muslim",
+            title: "He has succeeded who becomes Muslim",
+          },
+          {
+            type: "flow",
+            title: "Read it as one path",
+            items: [
+              { title: "Islam", body: "He becomes Muslim." },
+              { title: "Provision", body: "He is given just enough provision." },
+              { title: "Contentment", body: "Allah makes him content with what He has given him." },
+            ],
+          },
+          {
+            type: "matn",
+            kicker: "Abdullah ibn Amr ibn al-As رضي الله عنه",
+            source: "Narrated by Muslim",
+            text: "It was narrated from Abdullah ibn Amr ibn al-As رضي الله عنه that the Prophet ﷺ said: «He has succeeded who becomes Muslim and is given just enough provision, and Allah makes him content with what He has given him.»",
+          },
+          {
+            type: "narrator",
+            title: "The narrator of the hadith",
+            name: "Abdullah ibn Amr ibn al-As",
+            body: "He became Muslim before his father. He strove hard in worship and had a great deal of knowledge. He was one of those Sahabah رضي الله عنهم who narrated a great number of hadiths. He asked the Prophet ﷺ for permission to write down what he heard from him, and he gave him permission, so he wrote them down. That book of his was called as-Sadiqah.",
+          },
+        ],
+      },
+      {
+        id: "h11-phrases",
+        title: "Explanation of phrases",
+        icon: "2",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Word by word",
+            title: "Explanation of phrases",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "He has succeeded",
+                body: "The word translated here as succeeded refers to achieving success and attaining what one seeks in this world and the Hereafter. The hadith refers to both, and in the Quran it says: {Certainly will the believers have succeeded} [al-Mu'minun 23:1] and {He has certainly succeeded who purifies himself} [al-A‘la 87:14]. And Allah says regarding success in this world: {And he has succeeded today who overcomes} [Ta-Ha 20:64].",
+              },
+              {
+                quote: "is given just enough provision",
+                body: "That is sufficient to meet his needs. This refers to provision of which nothing is left over, and it is just as much as a person needs, so that he is neither poor nor rich.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "warning",
+            body: "An-Nawawi said: Just enough provision is what suffices, no more and no less.",
+          },
+          {
+            type: "note",
+            tone: "warning",
+            body: "Al-Qurtubi said: It is that which meets one’s needs and wards off want and poverty.",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "and Allah makes him content",
+                body: "That is, He makes him content with what He has given him, so that he does not ask for more, because he knows that his provision is already decided, and will never go beyond what has been decreed for him.",
+              },
+            ],
+          },
+          {
+            type: "brief",
+            title: "Brief explanation of the hadith",
+            body: "This hadith mentions together three characteristics, and explains that the one who attains these characteristics – by becoming Muslim, being granted provision that suffices him, and being made content with it – will have attained what he wants and will have acquired what he desires in this world and the Hereafter. That is because these three characteristics combine all that is good in both religious and worldly terms.",
+          },
+          {
+            type: "intro",
+            text: "So if a person is guided to Islam, which is the religion of Allah Who accepts no other religion, and it forms the basis for attaining reward and salvation from punishment; and he is granted provision that suffices him and saves him from having to ask of people; then Allah perfects this blessing by making him content with what He has given him, meaning that he is pleased with what he has been given of provision that suffices him, and he does not aspire for anything beyond that – then he has attained all that is good both in this world and the Hereafter.",
+          },
+        ],
+      },
+      {
+        id: "h11-lessons",
+        title: "What we learn",
+        icon: "3",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Hadith 11",
+            title: "What we learn from the hadith",
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 1,
+                title: "The virtue of having just enough",
+                body: "This hadith highlights the virtue of having just enough, and indicates that being in this situation is better than being so poor that one may neglect religious duties and so rich that one commits transgressions.",
+              },
+              {
+                n: 2,
+                title: "Little but just enough",
+                body: "Having too much wealth distracts one from religious duties, and having too little wealth causes one to forget religious duties. So whatever is little but just enough is better than a great deal that distracts one.",
+              },
+              {
+                n: 3,
+                title: "Closer to the poor",
+                body: "The one who is in this situation – the one who has just enough – is closer to the poor, because he does not enjoy the luxuries and pleasures of this world as rich people do, so he is in a similar situation to that of the poor, except for the fact that he is spared mistreatment by other people and the humiliation of having to ask others for help.",
+              },
+              {
+                n: 4,
+                title: "All blessings come from Allah",
+                body: "All blessings come from Allah ﷻ. This person has succeeded by the help and grace of Allah ﷻ, for it is He Who guided him to Islam; it is He Who granted him provision and made his provision just as much as he needs, no more and no less; and, finally, it is He Who blessed him by making him content with his provisions.",
+              },
+              {
+                n: 5,
+                title: "Work, and be content",
+                body: "The hadith does not mean that the individual should stay home and not seek a livelihood. Rather he should work and strive in pursuit of his provision, whilst being content and pleased with what Allah ﷻ gives him.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "h11-activities",
+        title: "Activities",
+        icon: "4",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Write it in your own words",
+            title: "Activities",
+          },
+          {
+            type: "activities",
+            items: [
+              "Explain our urgent need nowadays to be content with what Allah gives us.",
+              "Why are these three things combined needed in order to attain success in this world and the Hereafter?",
+              "Does this hadith contradict the concept of striving to earn a livelihood and seeking to be independent of means? Quote evidence for what you say.",
+            ],
+          },
+          { type: "match", through: 11 },
+        ],
+      },
+    ],
+  },
+  {
+    id: "hadith-12",
+    title: "Hadith 12 — When Allah wills good for a person",
+    titleAr: "الحديث ١٢",
+    lessons: [
+      {
+        id: "h12-text",
+        title: "The narration",
+        icon: "1",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Agreed upon",
+            title: "When Allah wills good for a person",
+          },
+          {
+            type: "flow",
+            title: "Read it as one path",
+            items: [
+              { title: "Understanding", body: "When Allah wills good for a person, He grants him understanding of religion." },
+              { title: "The distributor", body: "The Prophet ﷺ is merely a distributor, and it is Allah Who gives." },
+              { title: "Until the decree", body: "This ummah will continue to adhere to the command of Allah until the decree of Allah comes to pass." },
+            ],
+          },
+          {
+            type: "matn",
+            kicker: "Muawiyah رضي الله عنه",
+            source: "Agreed upon",
+            text: "It was narrated that Muawiyah رضي الله عنه said: I heard the Prophet ﷺ say: «When Allah wills good for a person, He grants him understanding of religion. I am merely a distributor, and it is Allah Who gives. This ummah will continue to adhere to the command of Allah, and those who oppose them will not harm them, until the decree of Allah comes to pass.»",
+          },
+          {
+            type: "narrator",
+            title: "The narrator of the hadith",
+            name: "Muawiyah ibn Abi Sufyan al-Umawi al-Qurashi",
+            body: "One of the scribes of the revelation, the founder of the Umayyad (Umawi) state in Syria, and the first of its caliphs. He became Muslim before the conquest of Makkah. When Abu Bakr as-Siddeeq رضي الله عنه became caliph, he appointed him as the commander of an army under the supreme command of his brother Yazid ibn Abi Sufyan. He passed away in Damascus at the age of 78.",
+          },
+        ],
+      },
+      {
+        id: "h12-phrases",
+        title: "Explanation of phrases",
+        icon: "2",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Word by word",
+            title: "Explanation of phrases",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "He grants him understanding of religion",
+                body: "That is, Allah ﷻ blesses him with understanding, intelligence and deep insight to the extent that he becomes a faqeeh and scholar who has great knowledge of Islamic teachings and rulings, and how to put them into practice. This is the greatest blessing that a person may be given.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "warning",
+            body: "This refers to one for whom understanding has become second nature, or one who understands before others.",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "I am merely a distributor",
+                body: "When he shared out something among them, he divided it equally and equitably among them.",
+              },
+              {
+                quote: "and it is Allah Who gives",
+                body: "The true giver is Allah ﷻ, for all things happen by the will and decree of Allah ﷻ. Thus He gives to each one of His slaves according to His will and decree.",
+              },
+              {
+                quote: "continue to adhere to the command of Allah",
+                body: "In observance of the teachings of Allah's religion, implementing its laws and adhering to them.",
+              },
+              {
+                quote: "until the decree of Allah comes to pass",
+                body: "That is, the Day of Resurrection.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "Using the kunyah Abu'l-Qasim",
+            body: "It was narrated from Abu Hurayrah رضي الله عنه that the Prophet ﷺ said: «You may call yourselves by my name but do not call yourselves by my kunyah.» Agreed upon. What is meant is a prohibition on calling anyone else by his kunyah during his lifetime, lest someone else be addressed by this kunyah and the Prophet ﷺ would think that it was he who was being called. But after his death, the correct view is that that is permissible. Ahmad, Abu Dawud, and al-Hakim (who classed it as sahih) narrated from Ali رضي الله عنه that he said: I said: O Messenger of Allah, if a son is born to me after you are gone, may I call him by your name and give him your kunyah? He said: «Yes.»",
+          },
+          {
+            type: "brief",
+            title: "Brief explanation of the hadith",
+            body: "This hadith indicates that when Allah wills much good and great benefit for a person, He blesses him with knowledge of Islam, and nothing else in the universe comes close to that in virtue, honour and high status, because it is the legacy of the prophets, who never left anything else behind to be inherited. The Messenger ﷺ is merely a distributor and conveyor of Islamic knowledge; he conveyed it from the Lord of Glory, and it is Allah ﷻ Alone Who grants memory and understanding to whomever He wills. There will always be a group of Muslims who adhere to His laws, steadfast in adhering to His religion, and holding fast to it until the Hour begins; those who oppose them and let them down will not harm them.",
+          },
+        ],
+      },
+      {
+        id: "h12-lessons",
+        title: "What we learn",
+        icon: "3",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Hadith 12",
+            title: "What we learn from the hadith",
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 1,
+                title: "The virtue of knowledge",
+                body: "The virtue of knowledge and of devoting one's time to it, learning it, teaching it for the sake of Allah ﷻ, encouraging others to seek it, telling people ways of acquiring it, writing about it and telling people that it leads one to be mindful of Allah ﷻ and fear Him.",
+              },
+              {
+                n: 2,
+                title: "Knowledge of Islam and Sharia",
+                body: "The knowledge of the virtue of which the texts speak is knowledge of Islam and Sharia, not knowledge that has to do with worldly matters. The one who does not seek to acquire knowledge of Islam and learn its basic principles and related matters is deprived of much good. Islamic knowledge is of two types.",
+                parts: [
+                  {
+                    label: "Communal",
+                    body: "Required on a communal basis, so if a sufficient number of people undertake it, it is waived from the others. That includes learning the adhan; enjoining what is right and forbidding what is wrong; and other things by means of which Islamic teachings and Sharia are preserved and protected.",
+                  },
+                  {
+                    label: "Individual",
+                    body: "Required on an individual basis, so each person must learn it. This includes what each person needs to know of religious matters: Tawhid (the oneness of Allah); things that nullify Islam and constitute innovation; and purification, prayer, fasting and so on.",
+                  },
+                ],
+              },
+              {
+                n: 3,
+                title: "Knowledge and action",
+                body: "Proper understanding of Islam is not limited to acquiring and having knowledge only; rather it is knowledge and action. As for the one who learns but does not act upon it, he does not have proper understanding; rather he may be called a “reader” (one who has read and acquired theoretical knowledge only). Hence the early generations warned against having a large number of “readers” (those who have acquired theoretical knowledge only), and a small number of those who truly understand what they have learned. Abdullah ibn Mas‘ud رضي الله عنه said: How will you be when the “readers” among you are many and those who truly understand what they have learned are few?",
+              },
+              {
+                n: 4,
+                title: "Better than supererogatory worship",
+                body: "Devoting time to seeking knowledge is better than being focused on supererogatory acts of worship such as prayer, fasting and tasbeeh (glorifying Allah), because the benefit of knowledge reaches both the one who acquires it and other Muslims too, unlike the supererogatory acts of worship mentioned, the benefit of which is limited to the doer only. Moreover, the scholars are the heirs of the prophets, whereas the one who devotes himself to worship is not like that, because the worshipper has to follow a scholar and emulate him in his worship. Furthermore, the benefit and impact of knowledge remains after the scholar dies, whereas supererogatory acts of worship cease with the death of the worshipper.",
+              },
+              {
+                n: 5,
+                title: "The prevailing group",
+                body: "This ummah will persist in adherence to the path of goodness and truth, and will not be harmed by those who differ from them. That is represented in the prevailing group, who will continue to adhere to the teachings of the Prophet ﷺ and will not drift away from his path by introducing innovations in beliefs or in their practices.",
+              },
+              {
+                n: 6,
+                title: "Understanding accompanied by action",
+                body: "The reason why having understanding of religion is superior if it is accompanied by action is that many of the actions of the one who has understanding of religion will be in accordance with the Sunnah. This is something that is very good, and no one knows how much good there is in it except Allah. No one understands that except the one whom Allah blesses with understanding of religion and enables him to act upon it.",
+              },
+            ],
+          },
+          {
+            type: "intro",
+            text: "Acquiring knowledge of Islamic teachings, acting in accordance with them and spreading them is a kind of jihad in Allah's cause. There is no difference between the mujahid who strives in Allah's cause with his weapon and the seeker of knowledge who strives with his knowledge. Each of them is striving in Allah's cause, seeking to explain the teachings of Islam to the slaves of Allah. However, physical jihad is a means of warding off aggression and spreading the religion of Islam, and it is not an end in and of itself, unlike knowledge, which is an end in and of itself, so it is to be sought at all times.",
+          },
+        ],
+      },
+      {
+        id: "h12-activities",
+        title: "Activities",
+        icon: "4",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Write it in your own words",
+            title: "Activities",
+          },
+          {
+            type: "activities",
+            items: [
+              "Why is devoting time to the pursuit of knowledge better than focusing on doing supererogatory acts of worship?",
+              "Which is better before Allah ﷻ, the scholar or the mujahid who strives in Allah's cause? Why?",
+              "Why is understanding of religion the best thing that a person can acquire in this world?",
+            ],
+          },
+          { type: "match", through: 12 },
+        ],
+      },
+    ],
+  },
+  {
+    id: "hadith-13",
+    title: "Hadith 13 — Allah will speak to him",
+    titleAr: "الحديث ١٣",
+    lessons: [
+      {
+        id: "h13-text",
+        title: "The narration",
+        icon: "1",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Adiy ibn Hatim",
+            title: "Allah will speak to him",
+          },
+          {
+            type: "flow",
+            title: "Read it as one path",
+            items: [
+              { title: "Without an interpreter", body: "Allah will speak to each person, without an interpreter." },
+              { title: "The deeds", body: "On his right and on his left he will see nothing but the deeds that he sent on ahead." },
+              { title: "Half a date", body: "The Fire is in front of him, so he should protect himself even by means of half a date." },
+            ],
+          },
+          {
+            type: "matn",
+            kicker: "Adiy ibn Hatim رضي الله عنه",
+            text: "It was narrated that Adiy ibn Hatim رضي الله عنه said: The Messenger of Allah ﷺ said: «There is no one among you but Allah will speak to him, without an interpreter. He will look to his right and see nothing but the deeds that he sent on ahead; he will look to his left and see nothing but the deeds that he sent on ahead. He will look in front of him and will see nothing but the Fire facing him. So protect yourselves from the Fire, even by means of half a date.» Another report adds: «even by means of a good word.»",
+          },
+          {
+            type: "narrator",
+            title: "The narrator of the hadith",
+            name: "Adiy ibn Hatim at-Ta'i",
+            body: "One of the Companions of the Prophet ﷺ. He was the son of Hatim at-Ta'i whose generosity and kindness were proverbial. He was a Christian, then he became Muslim. He was present at the Battle of the Camel, in which he lost one of his eyes, and he was present at the Battle of Siffeen, in which he lost his other eye. He died in 66 AH.",
+          },
+        ],
+      },
+      {
+        id: "h13-phrases",
+        title: "Explanation of phrases",
+        icon: "2",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Word by word",
+            title: "Explanation of phrases",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "An interpreter",
+                body: "This refers to someone who translates from one language to another.",
+              },
+              {
+                quote: "So protect yourselves from the Fire, even by means of half a date",
+                body: "This is by way of emphasizing the smallness of the deed. Allah ﷻ says: {So whoever does an atom's weight of good will see it} [az-Zalzalah 99:7]. In other words: set up a protective barrier between yourselves and the Fire, by giving charity and doing righteous deeds, even if they are very small. In some versions of the hadith in as-Sahihayn, it is narrated that the Prophet ﷺ mentioned the Fire, and he turned his face away and sought refuge with Allah from it, then he mentioned the Fire and turned his face away and sought refuge with Allah from it, then he said: «Protect yourselves from the Fire even by means of half a date, and whoever cannot find that, then by means of a good word.»",
+              },
+            ],
+          },
+          {
+            type: "brief",
+            title: "Brief explanation of the hadith",
+            body: "In this hadith, the Prophet ﷺ explained that Allah ﷻ will speak to each person on his own on the Day of Resurrection, without any interpreter. He will present his sins to him, to make him admit to them, saying to him: You did such and such, on such and such a day. And when the person admits it and thinks that he is doomed, Allah will say: «I concealed it for you in the former world and I forgive you for it today.» Agreed upon.",
+          },
+          {
+            type: "intro",
+            text: "How many sins have we committed, that no one knows except Allah ﷻ. Allah ﷻ has concealed them, and when the Day of Resurrection comes, He will complete that blessing by forgiving those sins and not punishing us for them. Then the Prophet ﷺ advised us to give charity, even if it is only half a date, and if someone cannot find that, then he should say a good word.",
+          },
+        ],
+      },
+      {
+        id: "h13-lessons",
+        title: "What we learn",
+        icon: "3",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Hadith 13",
+            title: "What we learn from the hadith",
+          },
+          {
+            type: "note",
+            tone: "highlight",
+            body: "This hadith clearly affirms that Allah ﷻ speaks, and that He will speak to the people on the Day of Resurrection, in audible words, in a manner that is befitting to Him. This is a refutation of the innovators who deny the divine attribute of speech, such as the Jahamis, Mutazila and others.",
+          },
+          {
+            type: "intro",
+            text: "The view of Ahl as-Sunnah wa'l-Jama'ah is affirmation of the divine attributes of speech, and that Allah speaks if He wills, whenever He wills, about whatever He wills. He spoke to Musa and will speak to His slaves on the Day of Resurrection. The Quran is the word of Allah and was not created. This includes its letters and its meanings. Allah speaks by His will and whenever He wants.",
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 1,
+                title: "He will speak to them directly",
+                body: "All of creation will meet Allah ﷻ and He will speak to them directly, without any interpreter or intermediary, despite the differences in their languages. He will question them about all of their deeds. Allah ﷻ says: {O mankind, indeed you are laboring toward your Lord with [great] exertion and will meet Him} [al-Inshiqaq 84:6]. Each person will meet his Lord, and He will bring him to account, but there will be glad tidings for the believer.",
+              },
+              {
+                n: 2,
+                title: "Deeds on the right and the left",
+                body: "Each person will be shown his deeds on the Day of Resurrection, so he will not see anything on his right except what he sent forth, and he will not see anything on his left except what he sent forth. Then he will see the Fire in front of him. So each person must protect himself from the Fire, even by means of half a date that he gives for the sake of Allah ﷻ.",
+              },
+              {
+                n: 3,
+                title: "Ibn Hajar on charity",
+                body: "Ibn Hajar said: This hadith urges us to give charity, whether in small or large amounts, and not to think little of what we gave in charity, for even a small amount of charity could protect the giver from the Fire.",
+              },
+              {
+                n: 4,
+                title: "A good word",
+                body: "A good word may be a means of being saved from the Fire. That includes reading Quran, tasbeeh (saying SubhanAllah), tahleel (saying Laa ilaaha illa Allah), enjoining what is right and forbidding what is wrong, and learning and teaching knowledge. The opposite of that is a bad word, for it puts people off, as Allah ﷻ says: {So by mercy from Allah, [O Muhammad], you were lenient with them. And if you had been rude [in speech] and harsh in heart, they would have disbanded from about you} [Aal Imran 3:159].",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "h13-activities",
+        title: "Activities",
+        icon: "4",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Write it in your own words",
+            title: "Activities",
+          },
+          {
+            type: "activities",
+            items: [
+              "Speak about the divine attribute of speech in the light of your study of this hadith. Use other references too.",
+              "The hadith highlights the virtue of giving charity, even if it is little. Write about that.",
+              "Do words have any impact on situations and circumstances? Explain.",
+            ],
+          },
+          { type: "match", through: 13 },
+        ],
+      },
+    ],
+  },
+  {
     id: "remaining",
-    title: "Hadiths 9–21",
+    title: "Hadiths 9–10, 14–21",
     titleAr: "بقية الأحاديث",
     lessons: UPCOMING.map((item) => ({
       id: item.id,
@@ -1698,9 +2178,9 @@ export const HADITH2_UNITS = [
     id: "practice",
     title: "Practice",
     lessons: [
-      { id: "flashcards", title: "Flashcards", icon: "🃏", kind: "tool", badge: "76" },
-      { id: "quiz", title: "Knowledge Quiz", icon: "✏️", kind: "tool", badge: "56" },
-      { id: "match", title: "Match the narrator", icon: "🔗", kind: "tool", badge: "8" },
+      { id: "flashcards", title: "Flashcards", icon: "🃏", kind: "tool", badge: "100" },
+      { id: "quiz", title: "Knowledge Quiz", icon: "✏️", kind: "tool", badge: "74" },
+      { id: "match", title: "Match the narrator", icon: "🔗", kind: "tool", badge: "11" },
     ],
   },
 ];
@@ -1726,6 +2206,9 @@ export const HADITH2_TOPICS = [
   { id: "h6", label: "Hadith 6 — the five prayers" },
   { id: "h7", label: "Hadith 7 — young men" },
   { id: "h8", label: "Hadith 8 — this world" },
+  { id: "h11", label: "Hadith 11 — just enough" },
+  { id: "h12", label: "Hadith 12 — understanding of religion" },
+  { id: "h13", label: "Hadith 13 — half a date" },
 ];
 
 export const HADITH2_FLASHCARDS = [
@@ -2108,6 +2591,126 @@ export const HADITH2_FLASHCARDS = [
     t: "h8",
     q: "Why did the Prophet ﷺ warn against the fitnah of women in particular?",
     a: "It is the greatest and strongest of trials. They are the traps and nets of the Shaytan. The one who takes precautions and seeks Allah’s help can be spared it.",
+  },
+  {
+    t: "h11",
+    q: "Who narrated this hadith, and where is it recorded?",
+    a: "Abdullah ibn Amr ibn al-As رضي الله عنه. Narrated by Muslim.",
+  },
+  {
+    t: "h11",
+    q: "What three characteristics does the hadith join together?",
+    a: "Becoming Muslim, being given just enough provision, and being made content with what Allah has given him.",
+  },
+  {
+    t: "h11",
+    q: "Who was Abdullah ibn Amr ibn al-As, and what was his book called?",
+    a: "He became Muslim before his father, strove hard in worship, and had a great deal of knowledge. He was one of the Sahabah who narrated a great number of hadiths. He wrote what he heard from the Prophet ﷺ with his permission. That book was called as-Sadiqah.",
+  },
+  {
+    t: "h11",
+    q: "What does «He has succeeded» refer to?",
+    a: "Achieving success and attaining what one seeks in this world and the Hereafter. The hadith refers to both.",
+  },
+  {
+    t: "h11",
+    q: "What is just enough provision?",
+    a: "Provision of which nothing is left over, just as much as a person needs, so that he is neither poor nor rich. An-Nawawi: what suffices, no more and no less. Al-Qurtubi: that which meets one’s needs and wards off want and poverty.",
+  },
+  {
+    t: "h11",
+    q: "What does it mean that Allah makes him content?",
+    a: "He does not ask for more, because he knows that his provision is already decided, and will never go beyond what has been decreed for him.",
+  },
+  {
+    t: "h11",
+    q: "Why do these three characteristics combine all that is good?",
+    a: "Islam is the religion Allah accepts, and the basis of reward and salvation. Sufficient provision saves him from asking people. Contentment means he is pleased with that provision and does not aspire beyond it.",
+  },
+  {
+    t: "h11",
+    q: "Does this hadith mean a person should stay home and not seek a livelihood?",
+    a: "No. He should work and strive in pursuit of his provision, whilst being content and pleased with what Allah ﷻ gives him.",
+  },
+  {
+    t: "h12",
+    q: "Who narrated this hadith, and where is it recorded?",
+    a: "Muawiyah رضي الله عنه. Agreed upon.",
+  },
+  {
+    t: "h12",
+    q: "Who was Muawiyah ibn Abi Sufyan?",
+    a: "Muawiyah ibn Abi Sufyan al-Umawi al-Qurashi, one of the scribes of the revelation, the founder of the Umayyad state in Syria, and the first of its caliphs. He became Muslim before the conquest of Makkah. He passed away in Damascus at the age of 78.",
+  },
+  {
+    t: "h12",
+    q: "What does «He grants him understanding of religion» mean?",
+    a: "Allah ﷻ blesses him with understanding, intelligence and deep insight until he becomes a faqeeh and scholar. This is the greatest blessing that a person may be given.",
+  },
+  {
+    t: "h12",
+    q: "What do «I am merely a distributor» and «it is Allah Who gives» mean?",
+    a: "When he shared something out, he divided it equally and equitably. The true giver is Allah ﷻ, Who gives to each slave according to His will and decree.",
+  },
+  {
+    t: "h12",
+    q: "What is «the decree of Allah» in this hadith?",
+    a: "The Day of Resurrection.",
+  },
+  {
+    t: "h12",
+    q: "What is the ruling on using the kunyah Abu'l-Qasim?",
+    a: "During the Prophet’s lifetime it was prohibited, lest he think he was the one being called. After his death, the correct view is that it is permissible. Ali رضي الله عنه was told «Yes.» Ahmad, Abu Dawud, and al-Hakim (who classed it as sahih) narrated that.",
+  },
+  {
+    t: "h12",
+    q: "What are the two types of Islamic knowledge?",
+    a: "Communal: required on a communal basis, such as the adhan and enjoining what is right, so that the Sharia is preserved. Individual: required of each person, such as Tawhid, things that nullify Islam, purification, prayer and fasting.",
+  },
+  {
+    t: "h12",
+    q: "Why does knowledge outlast the worshipper?",
+    a: "Proper understanding is knowledge and action, not reading only. The benefit of knowledge remains after the scholar dies, whereas supererogatory prayer, fasting and tasbeeh cease with the death of the worshipper.",
+  },
+  {
+    t: "h13",
+    q: "What will Allah do for every person, with no interpreter?",
+    a: "There is no one among you but Allah will speak to him, without an interpreter. He will see on his right and his left only the deeds he sent on ahead, and the Fire facing him.",
+  },
+  {
+    t: "h13",
+    q: "How small a deed does the hadith mention as protection from the Fire?",
+    a: "Even half a date. Another report adds: even by means of a good word.",
+  },
+  {
+    t: "h13",
+    q: "Who was Adiy ibn Hatim, and when did he die?",
+    a: "Adiy ibn Hatim at-Ta'i, son of Hatim at-Ta'i. He was a Christian, then he became Muslim. He lost one eye at the Battle of the Camel and the other at the Battle of Siffeen. He died in 66 AH.",
+  },
+  {
+    t: "h13",
+    q: "What does «an interpreter» mean?",
+    a: "Someone who translates from one language to another.",
+  },
+  {
+    t: "h13",
+    q: "Which verse is quoted for a deed as small as an atom’s weight?",
+    a: "{So whoever does an atom's weight of good will see it} [az-Zalzalah 99:7].",
+  },
+  {
+    t: "h13",
+    q: "What do Ahl as-Sunnah wa'l-Jama'ah say about Allah’s speech?",
+    a: "They affirm the divine attribute of speech. Allah speaks if He wills, whenever He wills, about whatever He wills. He spoke to Musa and will speak to His slaves on the Day of Resurrection. The Quran is the word of Allah and was not created.",
+  },
+  {
+    t: "h13",
+    q: "What did Ibn Hajar say about a small amount of charity?",
+    a: "The hadith urges us to give charity, whether small or large, and not to think little of it, for even a small amount could protect the giver from the Fire.",
+  },
+  {
+    t: "h13",
+    q: "What does a good word include?",
+    a: "Reading Quran, tasbeeh (saying SubhanAllah), tahleel (saying Laa ilaaha illa Allah), enjoining what is right and forbidding what is wrong, and learning and teaching knowledge.",
   },
 ];
 
@@ -2728,6 +3331,202 @@ export const HADITH2_QUIZ = [
     ],
     ans: 1,
     fb: "This world is nothing in comparison with the Hereafter. It is a passageway and a place to sow now and reap in the Hereafter.",
+  },
+  {
+    t: "h11",
+    q: "This narration of Abdullah ibn Amr ibn al-As is recorded by:",
+    opts: ["Al-Bukhari only", "Muslim", "Abu Dawud", "Ahmad only"],
+    ans: 1,
+    fb: "It was narrated from Abdullah ibn Amr ibn al-As رضي الله عنه and recorded by Muslim.",
+  },
+  {
+    t: "h11",
+    q: "The three characteristics in this hadith are:",
+    opts: [
+      "Becoming Muslim, just enough provision, and contentment",
+      "Hajj, jihad, and leaving off trade",
+      "Wealth, many children, and a high post",
+      "Silence, seclusion, and never working",
+    ],
+    ans: 0,
+    fb: "He has succeeded who becomes Muslim, is given just enough provision, and is made content with what Allah has given him.",
+  },
+  {
+    t: "h11",
+    q: "Just enough provision means the person is:",
+    opts: [
+      "So rich that he never needs to work",
+      "Neither poor nor rich",
+      "Required to ask people for his food",
+      "Left with a large surplus",
+    ],
+    ans: 1,
+    fb: "It is just as much as a person needs, so that he is neither poor nor rich. An-Nawawi: what suffices, no more and no less.",
+  },
+  {
+    t: "h11",
+    q: "The book Abdullah ibn Amr wrote of what he heard from the Prophet ﷺ was called:",
+    opts: ["Al-Muwatta", "as-Sadiqah", "Sahih Muslim", "as-Siddeeq"],
+    ans: 1,
+    fb: "He wrote them down with the Prophet’s permission. That book of his was called as-Sadiqah.",
+  },
+  {
+    t: "h11",
+    q: "Allah making him content means:",
+    opts: [
+      "He keeps asking for more than was decreed",
+      "He does not ask for more, because his provision is already decided",
+      "He abandons his work",
+      "He is displeased with what he has been given",
+    ],
+    ans: 1,
+    fb: "He does not ask for more, because he knows that his provision is already decided, and will never go beyond what has been decreed for him.",
+  },
+  {
+    t: "h11",
+    q: "This hadith means the person should:",
+    opts: [
+      "Stay home and not seek a livelihood",
+      "Work and strive for his provision, whilst being content with what Allah gives",
+      "Seek wealth with no limit",
+      "Refuse whatever provision he is given",
+    ],
+    ans: 1,
+    fb: "He should work and strive in pursuit of his provision, whilst being content and pleased with what Allah ﷻ gives him.",
+  },
+  {
+    t: "h12",
+    q: "Muawiyah’s narration, «When Allah wills good for a person», is:",
+    opts: ["In Muslim only", "In Abu Dawud only", "Agreed upon", "Classed da‘eef by al-Hakim"],
+    ans: 2,
+    fb: "It was narrated that Muawiyah رضي الله عنه said: I heard the Prophet ﷺ say it. Agreed upon.",
+  },
+  {
+    t: "h12",
+    q: "Understanding of religion, in this hadith, means Allah blesses a person until he becomes:",
+    opts: [
+      "A collector of worldly skills only",
+      "A faqeeh and scholar of Islamic teachings and rulings",
+      "Someone who worships without learning",
+      "A scribe who does not act",
+    ],
+    ans: 1,
+    fb: "He becomes a faqeeh and scholar who has great knowledge of Islamic teachings and rulings, and how to put them into practice.",
+  },
+  {
+    t: "h12",
+    q: "«I am merely a distributor» means:",
+    opts: [
+      "He divided what he shared out equally and equitably",
+      "He kept the larger share for himself",
+      "Only Allah distributes, and the Prophet gives from himself",
+      "He gave knowledge to one group and withheld it from the rest",
+    ],
+    ans: 0,
+    fb: "When he shared out something among them, he divided it equally and equitably among them. The true giver is Allah ﷻ.",
+  },
+  {
+    t: "h12",
+    q: "«Until the decree of Allah comes to pass» means:",
+    opts: [
+      "Until a ruler changes the law",
+      "The Day of Resurrection",
+      "Until this group is wiped out",
+      "Until knowledge is no longer taught",
+    ],
+    ans: 1,
+    fb: "That is, the Day of Resurrection.",
+  },
+  {
+    t: "h12",
+    q: "Calling someone by the kunyah Abu'l-Qasim:",
+    opts: [
+      "Was prohibited during the Prophet’s lifetime, and is permissible after his death",
+      "Is prohibited forever, before and after his death",
+      "Was encouraged during his lifetime",
+      "Was allowed only for Abu Hurayrah",
+    ],
+    ans: 0,
+    fb: "It was prohibited during his lifetime, lest he think he was the one being called. After his death, the correct view is that it is permissible. Ali رضي الله عنه was told «Yes.»",
+  },
+  {
+    t: "h12",
+    q: "Compared with supererogatory worship, knowledge:",
+    opts: [
+      "Benefits only the person who acquires it, then ends at death",
+      "Is knowledge plus action, and its benefit remains after the scholar dies",
+      "Is less virtuous because the worshipper does not need a scholar",
+      "Is limited to a “reader” who does not act",
+    ],
+    ans: 1,
+    fb: "Proper understanding is knowledge and action. The benefit of knowledge remains after the scholar dies, whereas supererogatory acts cease with the death of the worshipper.",
+  },
+  {
+    t: "h13",
+    q: "On the Day of Resurrection, Allah will speak to each person:",
+    opts: [
+      "Through an interpreter",
+      "Without an interpreter",
+      "Only to the prophets",
+      "Only in one language, so others will not understand",
+    ],
+    ans: 1,
+    fb: "There is no one among you but Allah will speak to him, without an interpreter.",
+  },
+  {
+    t: "h13",
+    q: "The hadith tells us to protect ourselves from the Fire even by:",
+    opts: ["A year’s savings", "Half a date", "Leaving off all charity", "A large sacrifice only"],
+    ans: 1,
+    fb: "So protect yourselves from the Fire, even by means of half a date. Another report adds a good word.",
+  },
+  {
+    t: "h13",
+    q: "Adiy ibn Hatim:",
+    opts: [
+      "Lost both eyes, one at the Camel and one at Siffeen, and died in 66 AH",
+      "Died at Badr while still a Christian",
+      "Lost his sight in old age in Makkah in 73 AH",
+      "Was the son of Abu Sufyan",
+    ],
+    ans: 0,
+    fb: "He lost one eye at the Battle of the Camel and the other at the Battle of Siffeen. He died in 66 AH.",
+  },
+  {
+    t: "h13",
+    q: "«An interpreter» means:",
+    opts: [
+      "A judge on the Day of Resurrection",
+      "Someone who translates from one language to another",
+      "The angel who records deeds",
+      "A person who gives half a date",
+    ],
+    ans: 1,
+    fb: "This refers to someone who translates from one language to another.",
+  },
+  {
+    t: "h13",
+    q: "Ahl as-Sunnah wa'l-Jama'ah say about Allah’s speech that:",
+    opts: [
+      "The attribute of speech is denied, as the Jahamis and Mutazila said",
+      "Allah speaks if He wills, whenever He wills, about whatever He wills",
+      "The Quran was created",
+      "Allah spoke to Musa only, and will not speak to His slaves",
+    ],
+    ans: 1,
+    fb: "They affirm the divine attribute of speech. Allah speaks if He wills, whenever He wills, about whatever He wills. The Quran is His word and was not created.",
+  },
+  {
+    t: "h13",
+    q: "A good word that may be a means of being saved from the Fire includes:",
+    opts: [
+      "Tasbeeh and tahleel",
+      "A rude word that puts people off",
+      "Silence only, with no Quran and no tasbeeh",
+      "Asking an interpreter to speak for you",
+    ],
+    ans: 0,
+    fb: "That includes reading Quran, tasbeeh (saying SubhanAllah), and tahleel (saying Laa ilaaha illa Allah).",
   },
 ];
 

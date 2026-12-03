@@ -2,6 +2,7 @@ import { DIARY_SURAHS, getDiaryItemsForJuz } from "./diarySurahs.js";
 import { JUZ_COURSES, juzCoursePath } from "./courseUnits.js";
 import { AQEEDAH2_META } from "./aqeedah2Course.js";
 import { FIQH_META } from "./fiqhCourse.js";
+import { FIQH2_META } from "./fiqh2Course.js";
 import { TARBIYAH2_META } from "./tarbiyah2Course.js";
 import { TAFSIR2_META } from "./tafsir2Course.js";
 import { HADITH2_META } from "./hadith2Course.js";
@@ -61,6 +62,19 @@ export const COURSE_CATALOG = [
     meta: FIQH_META.meta,
     accent: FIQH_META.accent,
     topics: FIQH_META.topics,
+  },
+  {
+    id: FIQH2_META.id,
+    name: FIQH2_META.name,
+    nameAr: FIQH2_META.nameAr,
+    tagline: FIQH2_META.tagline,
+    description: FIQH2_META.description,
+    available: true,
+    path: FIQH2_META.path,
+    category: FIQH2_META.category,
+    meta: FIQH2_META.meta,
+    accent: FIQH2_META.accent,
+    topics: FIQH2_META.topics,
   },
   {
     id: TAFSIR2_META.id,
@@ -148,6 +162,7 @@ export const COURSE_THEME_BY_ID = {
   "juz-30": { number: 2, color: "#3ECFBC" },
   tarbiyah: { number: 3, color: "#6BCB77" },
   fiqh: { number: 4, color: "#9B72F2" },
+  "fiqh-2": { number: 12, color: "#C2410C" },
   ajrumiyyah: { number: 5, color: "#6366F1" },
   "aqeedah-2": { number: 6, color: "#B45309" },
   "tarbiyah-2": { number: 7, color: "#0F766E" },
@@ -231,6 +246,16 @@ const LANDING_CARDS = {
     posterLine: "Wudu, ghusl, and the prayer",
     blurb:
       "Taharah, water, tayammum, impurities, the adhan, and the times and parts of salah.",
+  },
+  "fiqh-2": {
+    format: "notes",
+    name: "Fiqh 2",
+    nameAr: "كتاب الصلاة",
+    school: "Zad Academy · Fiqh Semester 2",
+    posterKicker: "Fiqh 2",
+    posterLine: "Completion of the Book of Prayer",
+    blurb:
+      "Voluntary prayers, Witr and Duha, the eclipse prayer, then Jumuah, Eid, the imam, and the funeral.",
   },
   "tafsir-2": {
     format: "notes",

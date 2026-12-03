@@ -1,0 +1,493 @@
+/* Fiqh 2 — a prayer niche. The lesson sits under a mihrab arch,
+   and the contents are a ring of chapters around the book title. */
+
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&display=swap");
+
+.course-main-inner.wide > .f2-sheet {
+  max-width: 52rem;
+  margin-inline: auto;
+}
+
+.f2-sheet {
+  --f2-ink: #1c1917;
+  --f2-clay: #c2410c;
+  --f2-clay-deep: #9a3412;
+  --f2-sand: #f7f1e8;
+  --f2-paper: #fffdf8;
+  container-type: inline-size;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(154, 52, 18, 0.05) 1px, transparent 0) 0 0 / 14px 14px,
+    var(--f2-sand);
+  border: 1px solid rgba(154, 52, 18, 0.14);
+  border-radius: 28px;
+  box-shadow: 0 16px 40px rgba(80, 28, 8, 0.06);
+  overflow: hidden;
+}
+
+.f2-arch {
+  position: relative;
+  margin: 0.9rem 0.9rem 0;
+  padding: 1.7rem 1.4rem 2.15rem;
+  text-align: center;
+  color: #fffaf3;
+  background:
+    radial-gradient(90% 70% at 50% 115%, rgba(253, 224, 71, 0.28), transparent 58%),
+    linear-gradient(180deg, #7c2d12 0%, #9a3412 42%, #c2410c 100%);
+  border-radius: 220px 220px 22px 22px;
+  box-shadow:
+    inset 0 0 0 2px rgba(254, 243, 199, 0.55),
+    inset 0 0 0 9px rgba(124, 45, 18, 0.28);
+}
+
+.f2-arch-kicker {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #ffedd5;
+}
+
+.f2-arch-ar {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 1.35rem;
+  color: #fde68a;
+}
+
+.f2-arch h2 {
+  margin: 0.35rem auto 0;
+  max-width: 28rem;
+  font-family: Fraunces, Georgia, serif;
+  font-size: clamp(1.55rem, 2.4vw, 2.05rem);
+  font-weight: 640;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.f2-arch-sub {
+  margin: 0.4rem 0 0;
+  color: rgba(255, 250, 243, 0.82);
+  font-size: 0.92rem;
+}
+
+.f2-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+  padding: 1.15rem 1.15rem 1.35rem;
+  color: var(--f2-ink);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.f2-body p {
+  margin: 0;
+}
+
+.f2-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.f2-keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.f2-keys li {
+  margin: 0;
+  padding: 0.28rem 0.65rem;
+  border: 1px solid #fdba74;
+  border-radius: 999px;
+  background: #fff7ed;
+  color: #9a3412;
+  font-size: 0.92rem;
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.f2-support {
+  color: #44403c;
+}
+
+.f2-mark {
+  padding: 0 0.12em;
+  border-radius: 0.2em;
+  background: #fde68a;
+  color: #1c1917;
+  font-weight: 750;
+}
+
+.f2-half .f2-mark {
+  background: rgba(255, 255, 255, 0.28);
+  color: #fff;
+}
+
+.f2-half-key {
+  display: block;
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+
+.f2-band {
+  display: inline-flex;
+  align-self: flex-start;
+  margin: 0.35rem 0 0;
+  padding: 0.45rem 0.9rem 0.5rem;
+  border-radius: 999px 14px 14px 999px;
+  color: #fff;
+  font-family: Fraunces, Georgia, serif;
+  font-size: 1.12rem;
+  font-weight: 560;
+  line-height: 1.3;
+}
+
+.f2-band--clay { background: #c2410c; }
+.f2-band--rose { background: #be123c; }
+.f2-band--gold { background: #b45309; }
+.f2-band--teal { background: #0f766e; }
+.f2-band--cyan { background: #0e7490; }
+.f2-band--plum { background: #6d28d9; }
+.f2-band--navy { background: #1e3a5f; }
+
+.f2-niche {
+  margin: 0;
+  padding: 1.15rem 1.2rem 1rem;
+  background: var(--f2-paper);
+  border: 1px solid rgba(194, 65, 12, 0.22);
+  border-radius: 78px 78px 18px 18px;
+  box-shadow: inset 0 -10px 0 #fff4e8;
+}
+
+.f2-niche p {
+  font-family: Fraunces, Georgia, serif;
+  font-size: 1.08rem;
+  font-weight: 560;
+  line-height: 1.6;
+}
+
+.f2-rule {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem;
+  align-items: start;
+  margin: 0;
+  padding: 0.85rem 0.95rem;
+  background: var(--f2-paper);
+  border-radius: 16px;
+  border: 1px solid rgba(28, 25, 23, 0.08);
+}
+
+.f2-rule-mark {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.7rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.f2-rule--sunnah .f2-rule-mark { background: #ccfbf1; color: #115e59; }
+.f2-rule--mustahabb .f2-rule-mark { background: #ecfccb; color: #3f6212; }
+.f2-rule--makruh .f2-rule-mark { background: #ffedd5; color: #9a3412; }
+.f2-rule--plain .f2-rule-mark { background: #f5f5f4; color: #44403c; }
+
+.f2-thread {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.f2-thread li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.8rem;
+  align-items: start;
+}
+
+.f2-bead {
+  display: grid;
+  place-items: center;
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: 50%;
+  color: #fff;
+  font-weight: 800;
+  box-shadow: 0 6px 0 rgba(28, 25, 23, 0.12);
+}
+
+.f2-bead--navy { background: #1e3a8a; }
+.f2-bead--rose { background: #e11d48; }
+.f2-bead--sky { background: #0284c7; }
+
+.f2-thread p {
+  padding-top: 0.15rem;
+}
+
+.f2-halves {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+  border-radius: 1.6rem;
+}
+
+.f2-half {
+  margin: 0;
+  padding: 1.25rem 1.15rem 1.35rem;
+  color: #fff;
+}
+
+.f2-half--a { background: #4d7c0f; }
+.f2-half--b { background: #44403c; }
+
+.f2-half span {
+  display: inline-grid;
+  place-items: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  margin-bottom: 0.45rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  font-weight: 800;
+}
+
+.f2-half p {
+  color: #fff;
+}
+
+.f2-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.f2-strip li {
+  padding: 0.75rem 0.55rem 0.8rem;
+  text-align: center;
+  background: var(--f2-paper);
+  border-top: 4px solid var(--f2-clay);
+  border-radius: 14px;
+  box-shadow: 0 1px 0 rgba(28, 25, 23, 0.04);
+}
+
+.f2-strip strong {
+  display: block;
+  font-family: Fraunces, Georgia, serif;
+  font-size: 1.02rem;
+}
+
+.f2-strip span {
+  display: block;
+  margin-top: 0.2rem;
+  color: #57534e;
+  font-size: 0.86rem;
+  line-height: 1.35;
+}
+
+.f2-ring {
+  position: relative;
+  width: min(100%, 40rem);
+  aspect-ratio: 1;
+  margin: 0.4rem auto 0.2rem;
+}
+
+.f2-ring-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 1;
+  width: 11.5rem;
+  transform: translate(-50%, -50%);
+  padding: 1rem 0.85rem;
+  text-align: center;
+  background: #f5f5f4;
+  border: 1px solid #e7e5e4;
+  box-shadow: 0 10px 24px rgba(28, 25, 23, 0.06);
+}
+
+.f2-ring-center p {
+  margin: 0;
+  color: #78716c;
+  font-size: 0.82rem;
+}
+
+.f2-ring-center strong {
+  display: block;
+  margin-top: 0.15rem;
+  color: #9f1239;
+  font-family: Fraunces, Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 640;
+  line-height: 1.15;
+}
+
+.f2-ring ul {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.f2-ring li {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 7.6rem;
+  transform:
+    translate(-50%, -50%)
+    rotate(calc(var(--i) * 30deg))
+    translateY(-15.2rem)
+    rotate(calc(var(--i) * -30deg));
+}
+
+.f2-disc {
+  display: grid;
+  place-items: center;
+  width: 7.6rem;
+  height: 7.6rem;
+  padding: 0.45rem;
+  border: 3px solid transparent;
+  border-radius: 50%;
+  color: #1c1917;
+  background: #fff;
+  font: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 8px 16px rgba(28, 25, 23, 0.08);
+}
+
+.f2-disc.is-long {
+  font-size: 0.58rem;
+  line-height: 1.15;
+}
+
+.f2-disc small {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.f2-disc--teal { border-color: #0f766e; background: #ccfbf1; }
+.f2-disc--rose { border-color: #be185d; background: #fce7f3; }
+.f2-disc--sage { border-color: #4d7c0f; background: #ecfccb; }
+.f2-disc--sky { border-color: #0369a1; background: #e0f2fe; }
+.f2-disc--lime { border-color: #65a30d; background: #f7fee7; }
+.f2-disc--gold { border-color: #d97706; background: #fef3c7; }
+.f2-disc--peach { border-color: #ea580c; background: #ffedd5; }
+.f2-disc--red { border-color: #dc2626; background: #fee2e2; }
+.f2-disc--cyan { border-color: #0891b2; background: #cffafe; }
+.f2-disc--plum { border-color: #7e22ce; background: #f3e8ff; }
+.f2-disc--blue { border-color: #0284c7; background: #e0f2fe; }
+.f2-disc--navy { border-color: #1e3a5f; background: #e2e8f0; color: #0f172a; }
+
+.f2-disc:hover,
+.f2-disc:focus-visible {
+  transform: translateY(-2px);
+  outline: none;
+  box-shadow: 0 10px 18px rgba(194, 65, 12, 0.18);
+}
+
+.f2-soon {
+  padding: 1.1rem 1.15rem;
+  background: var(--f2-paper);
+  border: 1px dashed rgba(154, 52, 18, 0.35);
+  border-radius: 18px;
+}
+
+.f2-soon-kicker {
+  margin: 0 0 0.25rem;
+  color: var(--f2-clay);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.f2-soon h3 {
+  margin: 0 0 0.4rem;
+  font-family: Fraunces, Georgia, serif;
+  font-size: 1.35rem;
+}
+
+.f2-draft {
+  margin-left: auto;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--course-color, #c2410c) 14%, white);
+  color: color-mix(in srgb, var(--course-color, #c2410c) 78%, black);
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.f2-sheet .course-lesson-nav {
+  margin: 0 1.15rem 1.15rem;
+}
+
+@container (max-width: 680px) {
+  .f2-ring {
+    width: 100%;
+    aspect-ratio: auto;
+  }
+
+  .f2-ring-center {
+    position: static;
+    width: auto;
+    transform: none;
+    margin-bottom: 0.85rem;
+  }
+
+  .f2-ring ul {
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.55rem;
+  }
+
+  .f2-ring li {
+    position: static;
+    width: auto;
+    transform: none;
+  }
+
+  .f2-disc {
+    width: 8.4rem;
+    height: 8.4rem;
+  }
+
+  .f2-halves,
+  .f2-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .f2-rule {
+    grid-template-columns: 1fr;
+  }
+}

@@ -21,6 +21,7 @@ export function courseThemeProps(courseId) {
 export function resolveCourseIdFromPath(pathname) {
   const juzMatch = pathname.match(/^\/juz\/(\d+)/);
   if (juzMatch) return `juz-${juzMatch[1]}`;
+  if (pathname.startsWith("/fiqh-2")) return "fiqh-2";
   if (pathname.startsWith("/fiqh")) return "fiqh";
   if (pathname.startsWith("/ajrumiyyah")) return "ajrumiyyah";
   if (pathname.startsWith("/tarbiyah-2")) return "tarbiyah-2";
