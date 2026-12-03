@@ -800,7 +800,7 @@ export default function Hadith2Page() {
             subtitle="Every hadith you have studied"
           />
           <div className="aq-body">
-            <NarratorMatch through={HADITH2_NARRATIONS.length} />
+            <NarratorMatch through={Math.max(...HADITH2_NARRATIONS.map((item) => item.n))} />
           </div>
         </article>
       )}

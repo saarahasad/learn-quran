@@ -1,7 +1,7 @@
 /**
  * Hadith 2 — selected Prophetic narrations.
- * Hadiths 1 to 8 and 11 to 13 are written in full. Hadiths 9, 10, and 14 to 21
- * keep their opening words until their notes are added.
+ * Hadiths 1 to 14 are written in full. Hadiths 15 to 21 keep their opening
+ * words until their notes are added.
  */
 
 export const HADITH2_META = {
@@ -13,10 +13,10 @@ export const HADITH2_META = {
     "In this semester, we will study selected Prophetic narrations (Hadiths), starting with the Hadith: “He who becomes an enemy of one of My allies; the five daily prayers; this worldly life is green and sweet; be in this life like a stranger; he whom Allah wills goodness for; shun that which you have doubts about” etc., as well as other narrations which are short in wording but rich in meaning and which comprise of great Islamic meanings. Allah is the Granter of success.",
   path: "/hadith-2",
   category: "Hadith",
-  meta: "56 lessons · Notes, flashcards & quiz",
+  meta: "65 lessons · Notes, flashcards & quiz",
   accent: "teal",
-  topics: ["Awliya of Allah", "Moderation & the Sunnah", "Holding the ember", "Obligations and Paradise", "Expiation of sins", "Marriage and chastity", "This world and fitnah", "Just enough provision", "Understanding of religion", "Half a date"],
-  units: 13,
+  topics: ["Awliya of Allah", "Moderation & the Sunnah", "Holding the ember", "Obligations and Paradise", "Expiation of sins", "Marriage and chastity", "This world and fitnah", "Stranger and wayfarer", "Hardships and desires", "Just enough provision", "Understanding of religion", "Half a date", "Charity in every dhikr"],
+  units: 16,
 };
 
 const comingSoon = (title, opening) => [
@@ -28,9 +28,6 @@ const comingSoon = (title, opening) => [
 ];
 
 const UPCOMING = [
-  { n: 9, id: "h9", title: "Be in this world as a stranger", opening: "«Be in this world as if you are a stranger…»" },
-  { n: 10, id: "h10", title: "Paradise is surrounded with hardships", opening: "«Paradise is surrounded with hardships»" },
-  { n: 14, id: "h14", title: "In every tasbeehah there is", opening: "«…In every tasbeehah (saying SubhanAllah) there is…»" },
   { n: 15, id: "h15", title: "Purification is half of faith", opening: "«Purification is half of faith»" },
   { n: 16, id: "h16", title: "Charity for every joint", opening: "«For every joint of a person, charity must be given …»" },
   { n: 17, id: "h17", title: "Leave that which makes you doubt", opening: "«Leave that which makes you doubt…»" },
@@ -49,9 +46,12 @@ export const HADITH2_NARRATIONS = [
   { n: 6, narrator: "Abu Hurayrah", opening: "The five daily prayers, one Jumuah to the next…" },
   { n: 7, narrator: "Abdullah ibn Mas‘ud", opening: "O young men, whoever among you is able to, let him get married…" },
   { n: 8, narrator: "Abu Saeed al-Khudri", opening: "This world is sweet and green…" },
+  { n: 9, narrator: "Abdullah ibn Umar", opening: "Be in this world as if you are a stranger or a wayfarer." },
+  { n: 10, narrator: "Anas ibn Malik", opening: "Paradise is surrounded with hardships…" },
   { n: 11, narrator: "Abdullah ibn Amr ibn al-As", opening: "He has succeeded who becomes Muslim…" },
   { n: 12, narrator: "Muawiyah ibn Abi Sufyan", opening: "When Allah wills good for a person…" },
   { n: 13, narrator: "Adiy ibn Hatim", opening: "There is no one among you but Allah will speak to him…" },
+  { n: 14, narrator: "Abu Dharr", opening: "In every tasbeehah there is charity…" },
 ];
 
 export const HADITH2_UNITS = [
@@ -104,11 +104,13 @@ export const HADITH2_UNITS = [
               { n: 6, text: "The five daily prayers…" },
               { n: 7, text: "O young men, whoever among you is able to, let him get married…" },
               { n: 8, text: "This world is sweet and green …" },
-              ...UPCOMING.filter((item) => item.n < 11).map((item) => ({ n: item.n, text: item.opening.replace(/^«|»$/g, "") })),
+              { n: 9, text: "Be in this world as if you are a stranger…" },
+              { n: 10, text: "Paradise is surrounded with hardships" },
               { n: 11, text: "He has succeeded who becomes Muslim…" },
               { n: 12, text: "When Allah wills good for a person…" },
               { n: 13, text: "There is no one among you but Allah will speak to him…" },
-              ...UPCOMING.filter((item) => item.n > 13).map((item) => ({ n: item.n, text: item.opening.replace(/^«|»$/g, "") })),
+              { n: 14, text: "…In every tasbeehah (saying SubhanAllah) there is…" },
+              ...UPCOMING.map((item) => ({ n: item.n, text: item.opening.replace(/^«|»$/g, "") })),
             ],
           },
         ],
@@ -1687,6 +1689,365 @@ export const HADITH2_UNITS = [
     ],
   },
   {
+    id: "hadith-9",
+    title: "Hadith 9 — Be in this world as a stranger",
+    titleAr: "الحديث ٩",
+    lessons: [
+      {
+        id: "h9-text",
+        title: "The narration",
+        icon: "1",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Al-Bukhari",
+            title: "Be in this world as if you are a stranger",
+          },
+          {
+            type: "flow",
+            title: "Read it as one path",
+            items: [
+              { title: "A stranger", body: "Be in this world as if you are a stranger." },
+              { title: "Or a wayfarer", body: "Or as if you are only passing through." },
+              { title: "Do not wait", body: "When evening comes, do not wait for morning, and when morning comes, do not wait for evening." },
+            ],
+          },
+          {
+            type: "matn",
+            kicker: "Abdullah ibn Umar رضي الله عنه",
+            source: "Narrated by al-Bukhari",
+            text: "It was narrated that Abdullah ibn Umar رضي الله عنه said: The Messenger of Allah ﷺ took hold of my shoulder and said: «Be in this world as if you are a stranger or a wayfarer.» Ibn Umar رضي الله عنه used to say: When evening comes, do not wait for morning, and when morning comes, do not wait for evening. Take from your good health for your sickness, and from your life for your death.",
+          },
+          {
+            type: "narrator",
+            title: "The narrator of the hadith",
+            name: "Abdullah ibn Umar ibn al-Khattab",
+            body: "The Companion of the Messenger of Allah ﷺ. He was present at al-Khandaq and subsequent campaigns; he was not present at Badr or Uhud because he was too young. He issued fatwas to the people for sixty years. He lost his sight at the end of his life, and he was the last of the Sahabah to die in Makkah, in 73 AH.",
+          },
+        ],
+      },
+      {
+        id: "h9-phrases",
+        title: "Explanation of phrases",
+        icon: "2",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Word by word",
+            title: "Explanation of phrases",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "took hold of my shoulder",
+                body: "The word translated here as shoulder refers to the place where the top of the arm meets the body.",
+              },
+              {
+                quote: "as if you are a stranger",
+                body: "Far from his homeland, who does not take the place where he is now as his home or place of residence, and does not think that he will remain there for long.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "The scholars on “stranger”",
+            body: "The scholars said concerning the Prophet’s word “stranger”: this is a general word which includes several types of advice, because the stranger does not know much about the people, therefore he has little envy, enmity, resentment, hypocrisy and disputes, and other bad characteristics that stem from mixing with people, Because his stay is of short duration, he does not have much in the way of a house, garden, farmland, family, children and all other connections that are the main reason for being distracted from the Creator. End quote.",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "a wayfarer",
+                body: "That is, one who is passing by on the road. He is more transient than the stranger, for his attachment to people and things is less than that of the stranger.",
+              },
+            ],
+          },
+          {
+            type: "intro",
+            text: "“When evening comes, do not wait for morning” – this has two meanings:",
+          },
+          {
+            type: "views",
+            items: [
+              {
+                n: 1,
+                tone: "rose",
+                body: "The first meaning is: do what you have to do in the evening before the morning comes, and do not say: Tomorrow I will do it. Do not delay the work of today until tomorrow. “And when morning comes, do not wait for evening” that is, do the deeds of the morning in the morning, and finish them.",
+              },
+              {
+                n: 2,
+                tone: "plum",
+                body: "The second meaning is: when evening comes, do not wait for morning, because you may die before morning comes. And when morning comes, do not wait for evening, because you may die before evening comes.",
+              },
+            ],
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "and from your life for your death",
+                body: "That is, make the most of the days of your life, so that it will benefit you before Allah ﷻ after you die.",
+              },
+            ],
+          },
+          {
+            type: "brief",
+            title: "Brief explanation of the hadith",
+            body: "In this hadith, the Prophet ﷺ instructs us to have little interest in this world, and not to take it for granted, because no matter how long you live, you will ultimately depart from it. Moreover, it is not the abode of constant ease and happiness; rather times of ease in this world are always mixed with annoyances and troubles, and happy times are always mixed with many causes of sadness and grief.",
+          },
+          {
+            type: "intro",
+            text: "So be in this world as if you are a stranger who does not know anyone and no one knows you, or a wayfarer who does not intend to stay and settle down.",
+          },
+          {
+            type: "intro",
+            text: "The stranger does not take this world as an abode or a place to halt for any length of time, and the wayfarer will never halt in it at all; rather he is simply passing through.",
+          },
+          {
+            type: "intro",
+            text: "The wayfarer is more disinterested in this world than the stranger, because the wayfarer does not halt, whereas the stranger may halt, even briefly, then he moves on.",
+          },
+          {
+            type: "intro",
+            text: "Hence Ibn Umar رضي الله عنه used to say: “When morning comes, do not wait for evening,” for you may die before evening comes.",
+          },
+          {
+            type: "intro",
+            text: "“And when evening comes, do not wait for morning,” for you may die before morning comes. Rather you should hasten to make the most of the opportunities that are available at that time and do not delay doing righteous duties, and do not take this world for granted, for you may fall sick and become unable to do righteous deeds, or you may become poor and unable to do righteous deeds, or you may die and your deeds will come to an end.",
+          },
+        ],
+      },
+      {
+        id: "h9-lessons",
+        title: "What we learn",
+        icon: "3",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Hadith 9",
+            title: "What we learn from the hadith",
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 1,
+                title: "Not a permanent abode",
+                body: "We should have little interest in this world and not regard it as a permanent abode, because he said:",
+                quotes: [
+                  {
+                    text: "«Be in this world as if you are a stranger or a wayfarer.»",
+                  },
+                ],
+              },
+              {
+                n: 2,
+                title: "A likeness conveys more",
+                body: "The Prophet ﷺ taught us by giving convincing likenesses. If he had said: Show little interest in this world and do not take it for granted, and so on, that would not be as effective in conveying the idea as saying, «Be in this world as if you are a stranger or a wayfarer.»",
+              },
+              {
+                n: 3,
+                title: "Do not count on morning or evening",
+                body: "Do not hope in the morning that you will live till evening, or hope in the evening that you will live till morning. How many individuals got up in the morning and did not live till evening, and how many individuals went to bed in the evening and did not wake up in the morning. How many individuals put on their clothes and no one took them off except the one who washes the deceased. How many individuals went out from their homes, and their wives prepared their lunch or dinner, but they never got to eat it. How many individuals went to sleep and never woke up again. So it is not appropriate for anyone to hope to live a long life; rather we should ensure that we are cautious, with resolve.",
+              },
+              {
+                n: 4,
+                title: "Take from health for sickness",
+                body: "Each person should take from his good health for his sickness, because when he is in good health, it is easy for him to do acts of worship and to avoid haram things, unlike when he is sick. By the same token, he should take from his life for his death, for the healthy person feels reassured, relaxed and clear-minded, and he has plenty of time and health. But how many there are who fail to make the most of that.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "h9-activities",
+        title: "Activities",
+        icon: "4",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Write it in your own words",
+            title: "Activities",
+          },
+          {
+            type: "activities",
+            items: [
+              "How did Ibn Umar رضي الله عنه learn from this hadith in practical terms?",
+              "What Islamic principle may be derived from this hadith and other, similar hadiths?",
+              "How can a person take from his youth for his old age, and take from the time of wealth for the time of poverty, and take from his health for his sickness?",
+            ],
+          },
+          { type: "match", through: 9 },
+        ],
+      },
+    ],
+  },
+  {
+    id: "hadith-10",
+    title: "Hadith 10 — Paradise is surrounded with hardships",
+    titleAr: "الحديث ١٠",
+    lessons: [
+      {
+        id: "h10-text",
+        title: "The narration",
+        icon: "1",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Agreed upon",
+            title: "Paradise is surrounded with hardships",
+          },
+          {
+            type: "flow",
+            title: "Read it as one path",
+            items: [
+              { title: "Paradise", body: "It is surrounded with hardships." },
+              { title: "Hell", body: "It is surrounded with desires." },
+              { title: "The path", body: "Reach Paradise by going through what surrounds it, and free yourself from forbidden desires." },
+            ],
+          },
+          {
+            type: "matn",
+            kicker: "Anas ibn Malik رضي الله عنه",
+            source: "Agreed upon",
+            text: "It was narrated that Anas ibn Malik رضي الله عنه said: The Messenger of Allah ﷺ said: «Paradise is surrounded with hardships, and Hell is surrounded with desires.»",
+          },
+        ],
+      },
+      {
+        id: "h10-phrases",
+        title: "Explanation of phrases",
+        icon: "2",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Word by word",
+            title: "Explanation of phrases",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "Paradise is surrounded",
+                body: "That is, it cannot be reached except by going through that which surrounds it.",
+              },
+              {
+                quote: "with hardships",
+                body: "This refers to things that people dislike and find difficult, such as doing acts of worship in the proper manner, like doing wudu properly in the winter, showing patience in the face of calamity, and so on.",
+              },
+              {
+                quote: "Hell is surrounded with desires",
+                body: "That is, with pleasures that Islam forbids one to engage in, or that may lead to neglecting obligatory duties, or cause one to fall into forbidden things.",
+              },
+            ],
+          },
+          {
+            type: "brief",
+            title: "Brief explanation of the hadith",
+            body: "This hadith is an example of the concise speech of the Prophet ﷺ, as Ibn Hajar said: “This is an example of the Prophet’s concise speech and sublime eloquence in condemning desires, even though people are naturally inclined towards them, and urging them to persist in doing acts of obedience, even though they may resent that and find it difficult.” End quote.",
+          },
+          {
+            type: "intro",
+            text: "Included among those difficult things are: striving hard and persisting in doing acts of worship, and showing patience when doing them; suppressing anger, forgiving people and showing forbearance; giving charity and treating kindly the one who mistreats you; showing patience in refraining from desires, and so on.",
+          },
+          {
+            type: "intro",
+            text: "As for pleasures, what is meant is those that are haram, such as alcohol, zina, looking at non-mahram women, backbiting, playing and listening to musical instruments, and so on.",
+          },
+          {
+            type: "intro",
+            text: "With regard to permissible pleasures, they are not referred to in this hadith, but it is disliked (makruh) to go to extremes in availing oneself of them, for fear that they may distract one from acts of obedience and worship, or lead to that which is haram.",
+          },
+        ],
+      },
+      {
+        id: "h10-lessons",
+        title: "What we learn",
+        icon: "3",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Hadith 10",
+            title: "What we learn from the hadith",
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 1,
+                title: "Patience and freedom from desires",
+                body: "Paradise can only be attained by means of patience in putting up with hardship, and no one can be saved from the Fire unless he is able to free himself from being under the control of forbidden desires.",
+              },
+              {
+                n: 2,
+                title: "The path is rugged",
+                body: "The path to Paradise is rugged, and it is sufficient to note that the Prophet ﷺ described it by saying, «Paradise is surrounded with hardships.» But those hardships may become easier to bear when one realizes that beyond them lies Paradise.",
+              },
+              {
+                n: 3,
+                title: "Look to the long-term benefit",
+                body: "This hadith urges us to pay attention to consequences, for if toiling and striving are followed by comfort and rest, then they become easier to bear. So the wise person is the one who looks at the long-term benefit, not the short-term difficulties. The wise men say: Ease cannot be attained through ease.",
+              },
+              {
+                n: 4,
+                title: "Calling to the truth is hard",
+                body: "The one who calls people to the truth is vulnerable to harm, and adhering to the path of truth is not a walk in the park. Rather it is as the Prophet ﷺ said: «Paradise is surrounded with hardships, and Hell is surrounded with desires.»",
+              },
+              {
+                n: 5,
+                title: "Paradise and Hell exist now",
+                body: "Paradise and Hell have already been created and exist at present, and they will never cease to exist or vanish. This is the view of Ahl as-Sunnah wa'l-Jama'ah in contrast to that of the Mutazila and Qadaris.",
+                follow:
+                  "This is proven by evidence from the Quran and Sunnah. Allah ﷻ says: {And hasten to forgiveness from your Lord and a garden as wide as the heavens and earth, prepared for the righteous} [Aal Imran 3:133] and {then fear the Fire, whose fuel is men and stones, prepared for the disbelievers} [al-Baqarah 2:24].",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "From the story of the Isra",
+            body: "Al-Bukhari and Muslim narrated from Anas رضي الله عنه the story of the Isra (Prophet’s Night Journey), at the end of which it says: «Then Jibreel took me up until he came to Sidrat al-Muntaha (the Lote-Tree of the Utmost Boundary), which was covered in colours, I do not know what they were. Then I entered Paradise, and saw domes of pearls, and its soil is musk.»",
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "Shown his place morning and evening",
+            body: "In as-Sahihayn it is narrated from Abdullah ibn Umar رضي الله عنه that the Messenger of Allah ﷺ said: «When one of you dies, he is shown his place morning and evening. If he is one of the people of Paradise, then he is one of the people of Paradise; and if he is one of the people of Hell then he is one of the people of Hell. It is said: This is your place, until Allah resurrects you on the Day of Resurrection.»",
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "I saw Paradise and Hell",
+            body: "In as-Sahihayn it is narrated that Abdullah ibn Abbas رضي الله عنه said: The sun was eclipsed at the time of the Messenger of Allah … and he said: «I saw Paradise, and I reached out to take a bunch [of its fruits]; if I had been enabled to take it, you would have eaten from it for as long as this world lasts. And I saw Hell, and I have never seen any scene more frightening than what I saw today…»",
+          },
+        ],
+      },
+      {
+        id: "h10-activities",
+        title: "Activities",
+        icon: "4",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Write it in your own words",
+            title: "Activities",
+          },
+          {
+            type: "activities",
+            items: [
+              "Explain what we see in this hadith of the brilliant eloquence of the Prophet ﷺ.",
+              "Write an essay about the effect of desires on the Muslim youth.",
+              "Quote other prophetic hadiths which prove that the Prophet ﷺ was given the power of concise speech.",
+            ],
+          },
+          { type: "match", through: 10 },
+        ],
+      },
+    ],
+  },
+  {
     id: "hadith-11",
     title: "Hadith 11 — He has succeeded who becomes Muslim",
     titleAr: "الحديث ١١",
@@ -2163,8 +2524,166 @@ export const HADITH2_UNITS = [
     ],
   },
   {
+    id: "hadith-14",
+    title: "Hadith 14 — In every tasbeehah there is charity",
+    titleAr: "الحديث ١٤",
+    lessons: [
+      {
+        id: "h14-text",
+        title: "The narration",
+        icon: "1",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Muslim",
+            title: "In every tasbeehah there is charity",
+          },
+          {
+            type: "flow",
+            title: "Read it as one path",
+            items: [
+              { title: "The complaint", body: "The wealthy are taking all the rewards by giving charity from their surplus wealth." },
+              { title: "Means of charity", body: "In every tasbeehah, takbeerah, tahmeedah and tahleelah there is charity." },
+              { title: "Intimacy", body: "In the intimacy of one of you with his wife there is charity." },
+              { title: "The analogy", body: "If fulfilling desire unlawfully brings sin, fulfilling it permissibly brings reward." },
+            ],
+          },
+          {
+            type: "matn",
+            kicker: "Abu Dharr رضي الله عنه",
+            source: "Narrated by Muslim",
+            text: "It was narrated from Abu Dharr رضي الله عنه that some of the Companions of the Prophet ﷺ said to him: O Messenger of Allah, the wealthy are taking all the rewards. They pray as we pray, they fast as we fast, and they give charity from their surplus wealth. He said: «Hasn't Allah granted you means of giving charity? In every tasbeehah (saying SubhanAllah) there is charity; in every takbeerah (saying Allahu akbar) there is charity; in every tahmeedah (saying Alhamdu Lillah) there is charity; in every tahleelah (saying Laa ilaaha illa Allah) there is charity; in enjoining what is right there is charity; in forbidding what is wrong there is charity; in the intimacy of one of you [with his wife] there is charity.» They said: O Messenger of Allah, if one of us fulfils his desire, will there be reward for him in that? He said: «Do you not think that if he fulfils it in an unlawful manner, he will incur a burden of sin? Likewise, if he fulfils it in a permissible manner, there will be reward for him.»",
+          },
+          {
+            type: "narrator",
+            title: "The narrator of the hadith",
+            name: "Abu Dharr Jundub ibn Junadah al-Ghifari",
+            body: "The fourth (or it was said, the fifth) person to enter Islam. Abu Dharr came to the Messenger of Allah ﷺ when he was in Makkah and became Muslim, then he went back to his people, and he used to mock their gods. Abu Dharr died in ar-Rabdhah in 32 AH, and Abdullah ibn Mas‘ud offered the funeral prayer for him, along with some others who were present when he died.",
+          },
+        ],
+      },
+      {
+        id: "h14-phrases",
+        title: "Explanation of phrases",
+        icon: "2",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Word by word",
+            title: "Explanation of phrases",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "the wealthy",
+                body: "The word translated here as wealthy refers to those who have immense wealth or, it was said, those who have a lot of everything.",
+              },
+            ],
+          },
+          {
+            type: "brief",
+            title: "Brief explanation of the hadith",
+            body: "Some people complained to the Messenger of Allah ﷺ, saying: O Messenger of Allah, the wealthy people are taking all the reward and keeping it for themselves. We and they are the same with regard to prayer and fasting, but they have surpassed us by giving charity from their surplus wealth – meaning, at the time when we do not give charity. This was a complaint based on positive envy (ghibtah), not negative envy (hasad), and it was not an objection to Allah's decree. Rather they were seeking a means to stand out from those whom Allah had made independent of means with wealth, so that they were able to give charity from their surplus wealth.",
+          },
+          {
+            type: "intro",
+            text: "The Prophet ﷺ said: «Hasn't Allah granted you means of giving charity?» In other words: if you miss out on giving charity in the form of wealth, there is charity that you may give by doing righteous deeds: «In every tasbeehah (saying SubhanAllah) there is charity; in every takbeerah (saying Allahu akbar) there is charity; in every tahmeedah (saying Alhamdu Lillah) there is charity; in every tahleelah (saying Laa ilaaha illa Allah) there is charity; in enjoining what is right there is charity; in forbidding what is wrong there is charity.»",
+          },
+          {
+            type: "intro",
+            text: "Then the Prophet ﷺ said: «in the intimacy of one of you [with his wife] there is charity.» In other words, if a man has intercourse with his wife, then that is (a form of) charity. They said: O Messenger of Allah, if one of us fulfils his desire, will there be reward for him in that? He said: «Do you not think that if he fulfils it in an unlawful manner, he will incur a burden of sin?» – meaning, if he commits zina and fulfils his desire in an unlawful manner, will there be a burden of sin on him? They said: Yes. He said: «Likewise, if he fulfils it in a permissible manner, there will be reward for him.» In other words, if a man avails himself of that which is halal so that he can keep away from that which is haram, he will have reward for that.",
+          },
+        ],
+      },
+      {
+        id: "h14-lessons",
+        title: "What we learn",
+        icon: "3",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Hadith 14",
+            title: "What we learn from the hadith",
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 1,
+                title: "The lofty aspirations of the Sahabah",
+                body: "The lofty aspirations of the Sahabah رضي الله عنهم and how they hastened to do and compete in righteous deeds. They felt positive envy towards their brethren because of what Allah had blessed them with of wealth that they used to do acts of obedience to Allah ﷻ and righteous deeds.",
+              },
+              {
+                n: 2,
+                title: "Means that cost nothing",
+                body: "The Prophet ﷺ showed the poor means of doing good deeds; they are readily available means that do not cost the doer anything.",
+              },
+              {
+                n: 3,
+                title: "Praiseworthy competition",
+                body: "Competing with regard to the Hereafter is a praiseworthy kind of competition, unlike competing for worldly gain, which is a cause of doom. In the hadith it says: «What I fear most for you is that a life of ease and prosperity, and worldly accumulation will become easily available to you as they did for those who came before you, then you will compete in that as they competed, and you will be doomed as they were doomed.» Narrated by al-Bukhari and Muslim.",
+              },
+              {
+                n: 4,
+                title: "Analogy (qiyas) is proof",
+                body: "Analogy (qiyas) constitutes proof, when one thing is compared to another in order to work out a ruling. «Do you not think that if he fulfils it in an unlawful manner, he will incur a burden of sin? Likewise, if he fulfils it in a permissible manner, there will be reward for him.» This is a comparison between the one who fulfils his desire in a permissible manner, which results in reward for him, and the one who fulfils his desire in an unlawful manner, which results in a burden of sin for him.",
+              },
+              {
+                n: 5,
+                title: "Halal as a means of drawing closer",
+                body: "Availing oneself of that which is permissible in order to protect oneself from that which is prohibited turns the permissible action into a means of drawing closer to Allah and an act of charity, because the Prophet ﷺ said: «in the intimacy of one of you [with his wife] there is charity.»",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "The virtue of dhikr",
+            body: "It was narrated from Abu'd-Darda رضي الله عنه that the Messenger of Allah ﷺ said: «Shall I not tell you of the best of your deeds, and the most appreciated by your Lord, which raises you most in status and is better for you than spending gold and silver [in charity], and better for you than meeting your enemy in battle, and you strike their necks and they strike your necks?» They said: Yes. He said: «Remembering Allah ﷻ.» Narrated by Imam Ahmad, at-Tirmidhi and Ibn Majah; classed as sahih by al-Albani.",
+          },
+          {
+            type: "cards",
+            title: "Two types of charity for the poor",
+            items: [
+              {
+                title: "Acts of worship",
+                body: "The first type is those that are acts of worship, not worldly matters. They are: tasbeeh (saying SubhanAllah), takbeer (saying Allahu akbar), tahmeed (saying Alhamdu Lillah), and tahleel (saying Laa ilaaha illa Allah).",
+              },
+              {
+                title: "Permissible actions with intention",
+                body: "The second type is permissible actions that one has an inclination to do and finds pleasure in doing them, and they become acts that are means of drawing closer to Allah if they are preceded by a sound intention, such as a man's fulfilling his desire, if he intends thereby to keep himself and his wife chaste, and to have children.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "h14-activities",
+        title: "Activities",
+        icon: "4",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Write it in your own words",
+            title: "Activities",
+          },
+          {
+            type: "activities",
+            items: [
+              "Speak about how the reward for righteous deeds may be multiplied.",
+              "What are praiseworthy competition and blameworthy competition? Quote texts from the Book of Allah ﷻ to support what you say.",
+              "In the hadith, there is a kind of analogy. Give some similar examples from Islamic texts, using other sources.",
+            ],
+          },
+          { type: "match", through: 14 },
+        ],
+      },
+    ],
+  },
+  {
     id: "remaining",
-    title: "Hadiths 9–10, 14–21",
+    title: "Hadiths 15–21",
     titleAr: "بقية الأحاديث",
     lessons: UPCOMING.map((item) => ({
       id: item.id,
@@ -2178,9 +2697,9 @@ export const HADITH2_UNITS = [
     id: "practice",
     title: "Practice",
     lessons: [
-      { id: "flashcards", title: "Flashcards", icon: "🃏", kind: "tool", badge: "100" },
-      { id: "quiz", title: "Knowledge Quiz", icon: "✏️", kind: "tool", badge: "74" },
-      { id: "match", title: "Match the narrator", icon: "🔗", kind: "tool", badge: "11" },
+      { id: "flashcards", title: "Flashcards", icon: "🃏", kind: "tool", badge: "124" },
+      { id: "quiz", title: "Knowledge Quiz", icon: "✏️", kind: "tool", badge: "92" },
+      { id: "match", title: "Match the narrator", icon: "🔗", kind: "tool", badge: "14" },
     ],
   },
 ];
@@ -2206,9 +2725,12 @@ export const HADITH2_TOPICS = [
   { id: "h6", label: "Hadith 6 — the five prayers" },
   { id: "h7", label: "Hadith 7 — young men" },
   { id: "h8", label: "Hadith 8 — this world" },
+  { id: "h9", label: "Hadith 9 — the stranger" },
+  { id: "h10", label: "Hadith 10 — hardships and desires" },
   { id: "h11", label: "Hadith 11 — just enough" },
   { id: "h12", label: "Hadith 12 — understanding of religion" },
   { id: "h13", label: "Hadith 13 — half a date" },
+  { id: "h14", label: "Hadith 14 — every tasbeehah" },
 ];
 
 export const HADITH2_FLASHCARDS = [
@@ -2593,6 +3115,86 @@ export const HADITH2_FLASHCARDS = [
     a: "It is the greatest and strongest of trials. They are the traps and nets of the Shaytan. The one who takes precautions and seeks Allah’s help can be spared it.",
   },
   {
+    t: "h9",
+    q: "Who narrated this hadith, and where is it recorded?",
+    a: "Abdullah ibn Umar رضي الله عنه. Narrated by al-Bukhari.",
+  },
+  {
+    t: "h9",
+    q: "What did the Messenger of Allah ﷺ say when he took hold of Ibn Umar’s shoulder?",
+    a: "«Be in this world as if you are a stranger or a wayfarer.»",
+  },
+  {
+    t: "h9",
+    q: "Who was Abdullah ibn Umar ibn al-Khattab?",
+    a: "He was present at al-Khandaq and the campaigns after it, and he was not present at Badr or Uhud because he was too young. He issued fatwas for sixty years. He lost his sight at the end of his life, and he was the last of the Sahabah to die in Makkah, in 73 AH.",
+  },
+  {
+    t: "h9",
+    q: "What is the difference between the stranger and the wayfarer?",
+    a: "The stranger is far from his homeland and does not expect to remain long. The wayfarer is passing by on the road. He is more transient, and his attachment to people and things is less, because he does not halt at all.",
+  },
+  {
+    t: "h9",
+    q: "What are the two meanings of “When evening comes, do not wait for morning”?",
+    a: "Do the work of the evening before morning, and do not delay today’s work until tomorrow. And you may die before morning comes, just as you may die before evening comes.",
+  },
+  {
+    t: "h9",
+    q: "What did Ibn Umar رضي الله عنه used to say?",
+    a: "When evening comes, do not wait for morning, and when morning comes, do not wait for evening. Take from your good health for your sickness, and from your life for your death.",
+  },
+  {
+    t: "h9",
+    q: "What did the scholars say about the word “stranger”?",
+    a: "It is a general word covering several types of advice. The stranger has little envy, enmity, resentment, hypocrisy and disputes, because he does not know the people, and his short stay leaves him with little that would distract him from the Creator. End quote.",
+  },
+  {
+    t: "h9",
+    q: "Why is the likeness stronger than a plain command?",
+    a: "If he had only said, show little interest in this world and do not take it for granted, that would not convey the idea as effectively as «Be in this world as if you are a stranger or a wayfarer.»",
+  },
+  {
+    t: "h10",
+    q: "Who narrated this hadith, and where is it recorded?",
+    a: "Anas ibn Malik رضي الله عنه. Agreed upon.",
+  },
+  {
+    t: "h10",
+    q: "What did the Messenger of Allah ﷺ say about Paradise and Hell?",
+    a: "«Paradise is surrounded with hardships, and Hell is surrounded with desires.»",
+  },
+  {
+    t: "h10",
+    q: "What does “Paradise is surrounded” mean?",
+    a: "It cannot be reached except by going through that which surrounds it.",
+  },
+  {
+    t: "h10",
+    q: "What are the hardships that surround Paradise?",
+    a: "Things that people dislike and find difficult, such as doing acts of worship properly, like doing wudu properly in the winter, and showing patience in the face of calamity.",
+  },
+  {
+    t: "h10",
+    q: "What is meant by the desires that surround Hell?",
+    a: "Haram pleasures, or pleasures that may lead to neglecting obligatory duties or falling into forbidden things — such as alcohol, zina, looking at non-mahram women, backbiting, and musical instruments.",
+  },
+  {
+    t: "h10",
+    q: "What did Ibn Hajar say about this hadith?",
+    a: "It is an example of the Prophet’s concise speech and sublime eloquence in condemning desires and urging persistence in acts of obedience, even though people find that difficult. End quote.",
+  },
+  {
+    t: "h10",
+    q: "Do Paradise and Hell exist now?",
+    a: "Yes. Ahl as-Sunnah wa'l-Jama'ah hold that they have already been created and exist at present, and they will never cease to exist. This is in contrast to the Mutazila and Qadaris.",
+  },
+  {
+    t: "h10",
+    q: "What do the wise men say about ease?",
+    a: "Ease cannot be attained through ease. The wise person looks at the long-term benefit, not the short-term difficulties.",
+  },
+  {
     t: "h11",
     q: "Who narrated this hadith, and where is it recorded?",
     a: "Abdullah ibn Amr ibn al-As رضي الله عنه. Narrated by Muslim.",
@@ -2711,6 +3313,46 @@ export const HADITH2_FLASHCARDS = [
     t: "h13",
     q: "What does a good word include?",
     a: "Reading Quran, tasbeeh (saying SubhanAllah), tahleel (saying Laa ilaaha illa Allah), enjoining what is right and forbidding what is wrong, and learning and teaching knowledge.",
+  },
+  {
+    t: "h14",
+    q: "Who narrated this hadith, and where is it recorded?",
+    a: "Abu Dharr رضي الله عنه. Narrated by Muslim.",
+  },
+  {
+    t: "h14",
+    q: "Who was Abu Dharr Jundub ibn Junadah al-Ghifari?",
+    a: "The fourth (or fifth) person to enter Islam. He became Muslim in Makkah, returned to his people and mocked their gods, and died in ar-Rabdhah in 32 AH. Abdullah ibn Mas‘ud offered the funeral prayer for him.",
+  },
+  {
+    t: "h14",
+    q: "What did the Companions complain about?",
+    a: "That the wealthy were taking all the rewards: they pray and fast as the others do, but they also give charity from their surplus wealth.",
+  },
+  {
+    t: "h14",
+    q: "What kind of envy was their complaint?",
+    a: "Positive envy (ghibtah), not negative envy (hasad). It was not an objection to Allah's decree.",
+  },
+  {
+    t: "h14",
+    q: "Which words of remembrance are charity in this hadith?",
+    a: "Every tasbeehah (SubhanAllah), takbeerah (Allahu akbar), tahmeedah (Alhamdu Lillah), and tahleelah (Laa ilaaha illa Allah); also enjoining what is right and forbidding what is wrong.",
+  },
+  {
+    t: "h14",
+    q: "What analogy did the Prophet ﷺ use about intimacy?",
+    a: "If fulfilling desire unlawfully brings a burden of sin, then fulfilling it in a permissible manner brings reward.",
+  },
+  {
+    t: "h14",
+    q: "What are the two types of charity he showed the poor?",
+    a: "Acts of worship such as tasbeeh, takbeer, tahmeed and tahleel; and permissible actions done with a sound intention, such as intimacy to keep oneself and one's wife chaste.",
+  },
+  {
+    t: "h14",
+    q: "What did Abu'd-Darda رضي الله عنه narrate about dhikr?",
+    a: "Remembering Allah is the best of deeds, most appreciated by the Lord, raises status most, and is better than spending gold and silver or meeting the enemy in battle. Narrated by Ahmad, at-Tirmidhi and Ibn Majah; classed as sahih by al-Albani.",
   },
 ];
 
@@ -3333,6 +3975,115 @@ export const HADITH2_QUIZ = [
     fb: "This world is nothing in comparison with the Hereafter. It is a passageway and a place to sow now and reap in the Hereafter.",
   },
   {
+    t: "h9",
+    q: "This narration of Abdullah ibn Umar is recorded by:",
+    opts: ["Muslim", "Al-Bukhari", "Abu Dawud", "At-Tirmidhi"],
+    ans: 1,
+    fb: "It was narrated that Abdullah ibn Umar رضي الله عنه said this, and it is narrated by al-Bukhari.",
+  },
+  {
+    t: "h9",
+    q: "The Messenger of Allah ﷺ told Ibn Umar to be in this world as if he were:",
+    opts: ["A king or a merchant", "A stranger or a wayfarer", "A scholar or a worshipper", "Rich or poor"],
+    ans: 1,
+    fb: "«Be in this world as if you are a stranger or a wayfarer.»",
+  },
+  {
+    t: "h9",
+    q: "Compared with the stranger, the wayfarer is:",
+    opts: ["More settled, because he builds a home", "More transient, because he is only passing by on the road", "The same, with no difference", "The one who expects to remain for a long time"],
+    ans: 1,
+    fb: "A wayfarer is one who is passing by on the road. He is more transient than the stranger, and his attachment to people and things is less.",
+  },
+  {
+    t: "h9",
+    q: "The first meaning of “do not wait for morning” is:",
+    opts: [
+      "Sleep through the evening and start tomorrow",
+      "Do today’s work before morning, and do not delay it",
+      "Wait until you are certain you will live",
+      "Leave the morning deeds until evening",
+    ],
+    ans: 1,
+    fb: "Do what you have to do in the evening before the morning comes, and do not say: Tomorrow I will do it.",
+  },
+  {
+    t: "h9",
+    q: "Ibn Umar was not present at Badr or Uhud because:",
+    opts: ["He was too young", "He was away in Damascus", "He had already lost his sight", "He was the last of the Sahabah to die"],
+    ans: 0,
+    fb: "He was present at al-Khandaq and subsequent campaigns. He was not present at Badr or Uhud because he was too young.",
+  },
+  {
+    t: "h9",
+    q: "“Take from your good health for your sickness” means:",
+    opts: [
+      "Worship is easier in sickness than in health",
+      "Use the ease of good health for worship and for avoiding haram, before sickness comes",
+      "A healthy person has no time for worship",
+      "Sickness ends a person’s deeds forever",
+    ],
+    ans: 1,
+    fb: "When he is in good health, it is easy for him to do acts of worship and to avoid haram things, unlike when he is sick.",
+  },
+  {
+    t: "h10",
+    q: "This narration of Anas ibn Malik is:",
+    opts: ["Narrated by Muslim only", "Agreed upon", "Narrated by Abu Dawud only", "A hadith qudsi only"],
+    ans: 1,
+    fb: "It was narrated that Anas ibn Malik رضي الله عنه said this, and it is agreed upon.",
+  },
+  {
+    t: "h10",
+    q: "Paradise is surrounded with:",
+    opts: ["Wealth and comfort", "Hardships", "Desires", "Empty talk"],
+    ans: 1,
+    fb: "«Paradise is surrounded with hardships, and Hell is surrounded with desires.»",
+  },
+  {
+    t: "h10",
+    q: "Hell is surrounded with:",
+    opts: ["Hardships of worship", "Desires", "The five daily prayers", "Knowledge alone"],
+    ans: 1,
+    fb: "Hell is surrounded with desires — pleasures that Islam forbids, or that may lead to neglecting duties or falling into the forbidden.",
+  },
+  {
+    t: "h10",
+    q: "Permissible pleasures in this hadith are:",
+    opts: [
+      "The main meaning of “desires” here",
+      "Not referred to here, though going to extremes in them is disliked (makruh)",
+      "Obligatory for every Muslim",
+      "The only path to Paradise",
+    ],
+    ans: 1,
+    fb: "Permissible pleasures are not referred to in this hadith, but going to extremes in them is disliked, lest they distract from worship or lead to the haram.",
+  },
+  {
+    t: "h10",
+    q: "Ahl as-Sunnah wa'l-Jama'ah hold that Paradise and Hell:",
+    opts: [
+      "Have not been created yet",
+      "Have already been created, exist now, and will never cease to exist",
+      "Exist only as metaphors",
+      "Will vanish after the Day of Resurrection",
+    ],
+    ans: 1,
+    fb: "They have already been created and exist at present, and they will never cease to exist. This is in contrast to the Mutazila and Qadaris.",
+  },
+  {
+    t: "h10",
+    q: "The wise men say:",
+    opts: [
+      "Ease is attained through ease",
+      "Ease cannot be attained through ease",
+      "Hardship has no reward",
+      "Desires lead to Paradise",
+    ],
+    ans: 1,
+    fb: "Ease cannot be attained through ease. Look at the long-term benefit, not the short-term difficulties.",
+  },
+  {
     t: "h11",
     q: "This narration of Abdullah ibn Amr ibn al-As is recorded by:",
     opts: ["Al-Bukhari only", "Muslim", "Abu Dawud", "Ahmad only"],
@@ -3527,6 +4278,53 @@ export const HADITH2_QUIZ = [
     ],
     ans: 0,
     fb: "That includes reading Quran, tasbeeh (saying SubhanAllah), and tahleel (saying Laa ilaaha illa Allah).",
+  },
+  {
+    t: "h14",
+    q: "This narration of Abu Dharr is recorded by:",
+    opts: ["Al-Bukhari only", "Muslim", "Abu Dawud only", "At-Tirmidhi only"],
+    ans: 1,
+    fb: "It was narrated from Abu Dharr رضي الله عنه and recorded by Muslim.",
+  },
+  {
+    t: "h14",
+    q: "In every tasbeehah there is:",
+    opts: ["A burden of sin", "Charity", "Worldly doom", "Nothing unless one is wealthy"],
+    ans: 1,
+    fb: "«In every tasbeehah (saying SubhanAllah) there is charity.»",
+  },
+  {
+    t: "h14",
+    q: "Their envy of the wealthy was:",
+    opts: ["Hasad that objected to Allah's decree", "Ghibtah — positive envy, seeking means to do good", "Hatred of charity", "A wish to stop praying"],
+    ans: 1,
+    fb: "This was a complaint based on positive envy (ghibtah), not negative envy (hasad).",
+  },
+  {
+    t: "h14",
+    q: "Competing for the Hereafter is:",
+    opts: [
+      "A cause of doom, like competing for the world",
+      "A praiseworthy kind of competition",
+      "Forbidden for the poor",
+      "Only for those with surplus wealth",
+    ],
+    ans: 1,
+    fb: "Competing with regard to the Hereafter is praiseworthy, unlike competing for worldly gain.",
+  },
+  {
+    t: "h14",
+    q: "The comparison about fulfilling desire is an example of:",
+    opts: ["Abrogation", "Analogy (qiyas)", "Abandoning the Sunnah", "Negative envy"],
+    ans: 1,
+    fb: "Analogy (qiyas) constitutes proof when one thing is compared to another to work out a ruling.",
+  },
+  {
+    t: "h14",
+    q: "Abu Dharr died in:",
+    opts: ["Makkah in 10 AH", "ar-Rabdhah in 32 AH", "Damascus in 78 AH", "Madinah in 11 AH"],
+    ans: 1,
+    fb: "Abu Dharr died in ar-Rabdhah in 32 AH, and Abdullah ibn Mas‘ud offered the funeral prayer for him.",
   },
 ];
 
