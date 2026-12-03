@@ -1,7 +1,6 @@
 /**
  * Hadith 2 — selected Prophetic narrations.
- * Hadiths 1 to 19 are written in full. Hadiths 20 to 21 keep their opening
- * words until their notes are added.
+ * Hadiths 1 to 21 are written in full.
  */
 
 export const HADITH2_META = {
@@ -13,10 +12,10 @@ export const HADITH2_META = {
     "In this semester, we will study selected Prophetic narrations (Hadiths), starting with the Hadith: “He who becomes an enemy of one of My allies; the five daily prayers; this worldly life is green and sweet; be in this life like a stranger; he whom Allah wills goodness for; shun that which you have doubts about” etc., as well as other narrations which are short in wording but rich in meaning and which comprise of great Islamic meanings. Allah is the Granter of success.",
   path: "/hadith-2",
   category: "Hadith",
-  meta: "80 lessons · Notes, flashcards & quiz",
+  meta: "86 lessons · Notes, flashcards & quiz",
   accent: "teal",
-  topics: ["Awliya of Allah", "Moderation & the Sunnah", "Holding the ember", "Obligations and Paradise", "Expiation of sins", "Marriage and chastity", "This world and fitnah", "Stranger and wayfarer", "Hardships and desires", "Just enough provision", "Understanding of religion", "Half a date", "Charity in every dhikr", "Purification is half of faith", "Charity for every joint", "Leave that which makes you doubt", "Upholding ties of kinship", "Removing hardship"],
-  units: 21,
+  topics: ["Awliya of Allah", "Moderation & the Sunnah", "Holding the ember", "Obligations and Paradise", "Expiation of sins", "Marriage and chastity", "This world and fitnah", "Stranger and wayfarer", "Hardships and desires", "Just enough provision", "Understanding of religion", "Half a date", "Charity in every dhikr", "Purification is half of faith", "Charity for every joint", "Leave that which makes you doubt", "Upholding ties of kinship", "Removing hardship", "Zuhd and the love of Allah", "Deeds that continue after death"],
+  units: 23,
 };
 
 const comingSoon = (title, opening) => [
@@ -27,10 +26,7 @@ const comingSoon = (title, opening) => [
   },
 ];
 
-const UPCOMING = [
-  { n: 20, id: "h20", title: "Show little interest in worldly gain", opening: "«Show little interest in worldly gain and Allah will love you…»" },
-  { n: 21, id: "h21", title: "When a person dies, except three", opening: "«When a person dies, his deeds come to an end except three…»" },
-];
+const UPCOMING = [];
 
 export const HADITH2_NARRATIONS = [
   { n: 1, narrator: "Abu Hurayrah", opening: "Whoever shows enmity to a close friend of Mine…" },
@@ -52,6 +48,8 @@ export const HADITH2_NARRATIONS = [
   { n: 17, narrator: "Al-Hasan ibn Ali", opening: "Leave that which makes you doubt…" },
   { n: 18, narrator: "Anas ibn Malik", opening: "Whoever would like his provision to be expanded…" },
   { n: 19, narrator: "Abu Hurayrah", opening: "Whoever removes a worldly hardship [kurbah] from a believer…" },
+  { n: 20, narrator: "Sahl ibn Sa'd as-Sa'idi", opening: "Show little interest in worldly gain and Allah will love you…" },
+  { n: 21, narrator: "Abu Hurayrah", opening: "When a person dies, his deeds come to an end except three…" },
 ];
 
 export const HADITH2_UNITS = [
@@ -115,6 +113,8 @@ export const HADITH2_UNITS = [
               { n: 17, text: "Leave that which makes you doubt…" },
               { n: 18, text: "Whoever would like his provision to be expanded…" },
               { n: 19, text: "Whoever removes a worldly hardship [kurbah] from a believer…" },
+              { n: 20, text: "Show little interest in worldly gain and Allah will love you…" },
+              { n: 21, text: "When a person dies, his deeds come to an end except three…" },
               ...UPCOMING.map((item) => ({ n: item.n, text: item.opening.replace(/^«|»$/g, "") })),
             ],
           },
@@ -3540,24 +3540,354 @@ export const HADITH2_UNITS = [
     ],
   },
   {
-    id: "remaining",
-    title: "Hadiths 20–21",
-    titleAr: "بقية الأحاديث",
-    lessons: UPCOMING.map((item) => ({
-      id: item.id,
-      title: `Hadith ${item.n}: ${item.title}`,
-      icon: String(item.n),
-      draft: true,
-      sections: comingSoon(`Hadith ${item.n}`, item.opening),
-    })),
+    id: "hadith-20",
+    title: "Hadith 20 — Show little interest in worldly gain",
+    titleAr: "الحديث ٢٠",
+    lessons: [
+      {
+        id: "h20-text",
+        title: "The narration",
+        icon: "1",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Ahmad · Ibn Majah",
+            title: "Show little interest in worldly gain",
+          },
+          {
+            type: "flow",
+            title: "Read it as one path",
+            items: [
+              { title: "A deed for love", body: "A man asked for a deed that would bring him the love of Allah and of people." },
+              { title: "Zuhd", body: "Show little interest in worldly gain, and Allah will love you." },
+              { title: "What people have", body: "Show little interest in what people have, and people will love you." },
+            ],
+          },
+          {
+            type: "matn",
+            kicker: "Sahl ibn Sa'd as-Sa'idi رضي الله عنه",
+            source: "Narrated by Ahmad and Ibn Majah; classed as sahih by al-Albani",
+            text: "It was narrated that Sahl ibn Sa'd as-Sa'idi رضي الله عنه said: A man came to the Prophet ﷺ and said: O Messenger of Allah, tell me of a deed which, if I do it, Allah will love me and people will love me. The Messenger of Allah ﷺ said: «Show little interest in worldly gain and Allah will love you; show little interest in what people have and people will love you.»",
+          },
+          {
+            type: "narrator",
+            title: "The narrator of the hadith",
+            name: "Sahl ibn Sa'd ibn Malik al-Ansari as-Sa'idi",
+            body: "Sahl lived a long life, until the time of al-Hajjaj ibn Yusuf, and he suffered trials and tribulations because of him. He رضي الله عنه said: I was present when the couple separated by means of li'aan in the presence of the Messenger of Allah ﷺ, when I was fifteen years old. He narrated a number of hadiths. He died in 88 AH.",
+          },
+        ],
+      },
+      {
+        id: "h20-phrases",
+        title: "Explanation of phrases",
+        icon: "2",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Word by word",
+            title: "Explanation of phrases",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "tell me of a deed",
+                body: "That is, a deed that is comprehensive and beneficial with regard to the matter of love.",
+              },
+              {
+                quote: "Show little interest [izhad] in worldly gain",
+                body: "The word zuhd (translated here as show little interest) is the opposite of desire. If a thing is described as zaheed, it means that it is little. Allah ﷻ says: {And they sold him for a reduced price – a few dirhams – and they were, concerning him, of those content with little [az-zaahidoon]} [Yusuf 12:20]. In Islamic terminology, the word zuhd (often translated as asceticism) has many definitions. It was said that it means not coveting that which you do not possess. It was said that it means refraining from that which will be of no benefit in the Hereafter. This is the definition of Shaykh al-Islam [Ibn Taymiyyah], and it is the best definition. The phrase «Show little interest in worldly gain» means: by not loving it, and by turning away from what you do not need, and by focusing on the Hereafter and deeds that will bring you good returns in the Hereafter.",
+              },
+              {
+                quote: "and Allah will love you",
+                body: "That is, because of your lack of interest in worldly gain, and because you are not preoccupied with this world.",
+              },
+              {
+                quote: "show little interest in what people have",
+                body: "That is, what they have of wealth and status.",
+              },
+              {
+                quote: "and people will love you",
+                body: "Because you show little interest in what they love and are attached to, and you are not competing with them to get it.",
+              },
+            ],
+          },
+          {
+            type: "brief",
+            title: "Brief explanation of the hadith",
+            body: "This hadith teaches us to have little interest in worldly gain [zuhd] and to refrain from worldly accumulation; it encourages us to focus on the Hereafter and invest in it. So the Muslim should take nothing from this world except that which will benefit him in the Hereafter; he should not covet what people have; he should ignore it and show no interest in it, then people will love him.",
+          },
+          {
+            type: "heading",
+            title: "Things that help one to develop lack of interest in worldly gain [zuhd]",
+          },
+          {
+            type: "cards",
+            items: [
+              { title: "Faith and watchfulness", body: "Strong faith and awareness that Allah is always watching." },
+              { title: "How base this world is", body: "Realizing how base this world is and how low are those who strive for its glamour." },
+              { title: "Toil of worldly focus", body: "Realizing what focusing on worldly gain leads to of toil, exhaustion and trouble." },
+              { title: "Deceit of pleasures", body: "Realizing that the pleasures of this world are a kind of deceit, falsehood and idle play." },
+            ],
+          },
+        ],
+      },
+      {
+        id: "h20-lessons",
+        title: "What we learn",
+        icon: "3",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Hadith 20",
+            title: "What we learn from the hadith",
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 1,
+                title: "Zuhd as the most sublime aim",
+                body: "Showing little interest in worldly gain [zuhd] is the most sublime and best aim that one may strive to attain, because the Prophet ﷺ described it as being a means of attaining the love of Allah ﷻ, and he told us that love of this world exposes one to being hated by Allah ﷻ.",
+              },
+            ],
+          },
+          {
+            type: "heading",
+            title: "Signs of one who truly has little interest in worldly gain (zuhd)",
+          },
+          {
+            type: "cards",
+            items: [
+              {
+                title: "a. Confidence in what is with Allah",
+                body: "He has more confidence in what is in Allah’s hand than what is in his own hand. Al-Hasan رحمه الله said: One of the signs that you are weak in faith is when you feel more confident in what you have in your hand than in what is in Allah’s hand.",
+              },
+              {
+                title: "b. Hope in reward after calamity",
+                body: "If a calamity befalls him in his worldly affairs, such as loss of wealth or a child, and the like, he has greater hope in the reward of what is with Allah ﷻ than in what he has lost.",
+              },
+              {
+                title: "c. Praise and criticism are the same",
+                body: "When it comes to adhering to the truth, the one who praises him and the one who criticizes him are all the same to him, because the one who is very attached to this world likes to be praised and hates to be criticized, but that praise may prompt him to give up a lot of righteous deeds for fear of criticism, and he may do a lot of bad deeds in hopes of praise.",
+              },
+            ],
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 2,
+                title: "The divine attribute of love",
+                body: "Affirmation of the divine attribute of love, and that Allah ﷻ loves His slaves in a real sense.",
+              },
+              {
+                n: 3,
+                title: "Seeking people’s love without attachment",
+                body: "There is nothing wrong with a person seeking to earn the love of people, and striving to attain that by all possible means. That includes showing no interest in what they have, being kind to them and doing favours to them, whilst being sincere towards Allah ﷻ. Zuhd (showing little interest in worldly gains) does not mean being dusty and unkempt, not caring about what one wears. In the hadith, the Prophet ﷺ said: «No one will enter Paradise in whose heart there is an atom’s weight of arrogance.» A man said: O Messenger of Allah, I like my garment and my shoes to be clean; is that a sign of arrogance? He said: «No; arrogance is rejecting the truth and looking down on people.» Narrated by Muslim.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "Thinking little of oneself (zuhd an-nafs)",
+            body: "That means not developing self-admiration, walking upon the earth exultantly and trying to reach the mountains in height, feeling arrogant because of one’s position or because of what Allah has bestowed of a good image. Rather the Muslim should be humble and lower his wing in humility to the believers, as Allah commanded His Prophet ﷺ: {And lower your wing to the believers} [al-Hijr 15:88].",
+          },
+        ],
+      },
+      {
+        id: "h20-activities",
+        title: "Activities",
+        icon: "4",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Write it in your own words",
+            title: "Activities",
+          },
+          {
+            type: "activities",
+            items: [
+              "Explain the meaning of having little interest in worldly gain (zuhd). What is the difference between it and cautious piety? Which of them is greater? Explain.",
+              "Write an essay affirming the divine attributes of love.",
+              "Mention a practical action that demonstrates thinking little of oneself. Is it part of zuhd (showing little interest in worldly affairs) to refrain from wearing nice clothes?",
+            ],
+          },
+          { type: "match", through: 20 },
+        ],
+      },
+    ],
+  },
+  {
+    id: "hadith-21",
+    title: "Hadith 21 — When a person dies, except three",
+    titleAr: "الحديث ٢١",
+    lessons: [
+      {
+        id: "h21-text",
+        title: "The narration",
+        icon: "1",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Muslim",
+            title: "When a person dies, except three",
+          },
+          {
+            type: "flow",
+            title: "Read it as one path",
+            items: [
+              { title: "Deeds end", body: "When a person dies, his deeds come to an end." },
+              { title: "Three exceptions", body: "Ongoing charity, beneficial knowledge, and a righteous child who prays for him." },
+              { title: "Continuing reward", body: "Reward keeps coming for as long as the benefit remains." },
+            ],
+          },
+          {
+            type: "matn",
+            kicker: "Abu Hurayrah رضي الله عنه",
+            source: "Narrated by Muslim",
+            text: "It was narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said: «When a person dies, his deeds come to an end except three: ongoing charity, beneficial knowledge, or a righteous child who prays for him.»",
+          },
+        ],
+      },
+      {
+        id: "h21-phrases",
+        title: "Explanation of phrases",
+        icon: "2",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Word by word",
+            title: "Explanation of phrases",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "When a person dies, his deeds come to an end",
+                body: "The scholars said: What the hadith means is that the deeds of the deceased come to an end with his death, and the accumulation of reward ceases, except in these three cases, because he is the cause of them. For his child is part of his earnings, as are the knowledge that he leaves behind by teaching and writing, and ongoing charity.",
+              },
+              {
+                quote: "ongoing charity (sadaqah jariyah)",
+                body: "That is, charity of which the benefit continues. It takes many forms.",
+              },
+            ],
+          },
+          {
+            type: "brief",
+            title: "Brief explanation of the hadith",
+            body: "This hadith indicates that Allah ﷻ has made this world a realm of action from which people take a supply of good or bad deeds for their journey in the Hereafter, which is the realm of requital in which the heedless will feel regret, when they depart from this world, for not having taken from it that which will help them in the Hereafter. At that time, it will not be possible to make up for their shortcomings and a person will not be able to increase his good deeds by even an atom’s weight, or to erase any of his bad deeds. A person’s deeds will come to an end, except in the case of these three actions.",
+          },
+          {
+            type: "heading",
+            title: "1. Ongoing charity (sadaqah jariyah)",
+          },
+          {
+            type: "intro",
+            text: "Charity of which the benefit continues. Examples include waqfs (endowments) of real estate, books, Mushafs, schools and so on. All of that will continue to earn reward for the person so long as there is still some benefit from them. This is the virtue of the waqf, especially one which helps in religious matters, such as knowledge, jihad, worship and so on.",
+          },
+          {
+            type: "heading",
+            title: "2. Knowledge that benefits others after the person dies",
+          },
+          {
+            type: "intro",
+            text: "An example is the knowledge that a scholar taught his students who are devoting their time to learning, knowledge that he spread among people, and books that he wrote about beneficial fields of knowledge. It also includes anything of which the benefit continued through teaching it. The reward of that will continue to come to him. How many great scholars died hundreds of years ago, but their books are still of benefit, and their students continued to pass down their knowledge for many years. This is the grace of Allah that He bestows upon whomever He wills.",
+          },
+          {
+            type: "heading",
+            title: "3. A righteous child",
+          },
+          {
+            type: "intro",
+            text: "This refers to a person’s own child or grandchild, male or female, from whose righteousness and supplication he benefits. So at all times he or she prays for his or her parents, seeking forgiveness and mercy for them, asking them to be raised in status and granted rewards.",
+          },
+        ],
+      },
+      {
+        id: "h21-lessons",
+        title: "What we learn",
+        icon: "3",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Hadith 21",
+            title: "What we learn from the hadith",
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 1,
+                title: "Reward continues for three deeds",
+                body: "That the reward for every deed stops when a person dies, except these three, for which reward continues to be earned after the person’s death for as long as the benefit remains: ongoing charity, such as waqfs (endowments) and the like; beneficial knowledge, such as teaching and writing; and the prayer of a righteous child.",
+              },
+              {
+                n: 2,
+                title: "What they put forth and what they left behind",
+                body: "The three deeds mentioned in this hadith are referred to in the verse in which Allah ﷻ says: {Indeed, it is We who bring the dead to life and record what they have put forth and what they left behind} [Ya-Seen 36:12]. What they have put forth is the deeds that they did themselves, good or bad, and what they left behind is the result of their deeds, that other people did, because they called them or advised them to do that, or because of their knowledge that became widespread among the Muslims, as in the case of the scholars who died, and left behind beneficial knowledge. A person may combine many benefits in one thing, such as a righteous child who is a scholar, whose father strove hard in teaching him, and the son constantly offers supplication for his father.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "The best thing for the deceased",
+            body: "This hadith indicates that the best thing that can be done for the deceased is offering supplication for him, not praying or fasting on his behalf, or reading Quran and giving the reward thereof to him, and other righteous deeds, because the Prophet ﷺ explained, in the context of speaking about deeds, that the deed that is most beneficial to the deceased is offering supplication (dua) for him.",
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 3,
+                title: "Nothing matches knowledge",
+                body: "The best of these three things is knowledge from which people benefit. Abu Hurayrah رضي الله عنه was a poor man who used to faint and fall to the ground due to severe hunger, yet despite that he is one of the Sahabah رضي الله عنهم who brought the greatest benefit to this ummah, for he is the one who transmitted many hadiths to us, which is an act of ongoing charity which surpasses any other charitable deeds done at his time. We are still learning from Shaykh al-Islam [Ibn Taymiyyah] and other scholars whilst they are in their graves, because their books are still extant, in contrast to the greatest caliphs and traders among those who came before us, the impact of whose good deeds has not reached us today. Ongoing charity may come to an end, a righteous child may die, but beneficial knowledge that helps the Muslims remains as long as Allah wills. Therefore nothing matches knowledge, as Imam Ahmad رحمه الله said, if the intention is sound.",
+              },
+              {
+                n: 4,
+                title: "Except that for which he strives",
+                body: "The deeds of the son of Adam come to an end when he dies, because Allah ﷻ said: {And that there is not for man except that [good] for which he strives} [an-Najm 53:39] – with the exception of the three deeds mentioned in the hadith.",
+              },
+              {
+                n: 5,
+                title: "Encouragement to marry",
+                body: "This hadith is quoted as evidence to encourage people to get married, one of the results of which is having righteous children; marriage also serves other interests, such as enabling the wife to become more righteous and teaching her that which will benefit her and others.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "h21-activities",
+        title: "Activities",
+        icon: "4",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Write it in your own words",
+            title: "Activities",
+          },
+          {
+            type: "activities",
+            items: [
+              "Explain which is the best of the three deeds mentioned in the hadith. Give your reason for that.",
+              "A man died, and his children want to pray and fast on his behalf; what advice can you give them, based on this hadith?",
+              "How do we learn from this hadith the importance of looking for a righteous wife?",
+            ],
+          },
+          { type: "match", through: 21 },
+        ],
+      },
+    ],
   },
   {
     id: "practice",
     title: "Practice",
     lessons: [
-      { id: "flashcards", title: "Flashcards", icon: "🃏", kind: "tool", badge: "164" },
-      { id: "quiz", title: "Knowledge Quiz", icon: "✏️", kind: "tool", badge: "122" },
-      { id: "match", title: "Match the narrator", icon: "🔗", kind: "tool", badge: "19" },
+      { id: "flashcards", title: "Flashcards", icon: "🃏", kind: "tool", badge: "180" },
+      { id: "quiz", title: "Knowledge Quiz", icon: "✏️", kind: "tool", badge: "134" },
+      { id: "match", title: "Match the narrator", icon: "🔗", kind: "tool", badge: "21" },
     ],
   },
 ];
@@ -3594,6 +3924,8 @@ export const HADITH2_TOPICS = [
   { id: "h17", label: "Hadith 17 — leave doubt" },
   { id: "h18", label: "Hadith 18 — ties of kinship" },
   { id: "h19", label: "Hadith 19 — removing hardship" },
+  { id: "h20", label: "Hadith 20 — zuhd" },
+  { id: "h21", label: "Hadith 21 — deeds after death" },
 ];
 
 export const HADITH2_FLASHCARDS = [
@@ -4416,6 +4748,86 @@ export const HADITH2_FLASHCARDS = [
     t: "h19",
     q: "When should faults of Muslims be concealed?",
     a: "When concealing faults serves a good purpose. The hadith encourages concealment, but the basic principles of Islam limit it to that.",
+  },
+  {
+    t: "h20",
+    q: "Who narrated this hadith, and where is it recorded?",
+    a: "Sahl ibn Sa'd as-Sa'idi رضي الله عنه. Narrated by Ahmad and Ibn Majah; classed as sahih by al-Albani.",
+  },
+  {
+    t: "h20",
+    q: "What did the man ask the Prophet ﷺ for?",
+    a: "A deed which, if he did it, Allah would love him and people would love him.",
+  },
+  {
+    t: "h20",
+    q: "What is the best definition of zuhd according to Shaykh al-Islam?",
+    a: "Refraining from that which will be of no benefit in the Hereafter. This is the definition of Shaykh al-Islam [Ibn Taymiyyah].",
+  },
+  {
+    t: "h20",
+    q: "What does «show little interest in what people have» mean?",
+    a: "What they have of wealth and status — so that you are not competing with them for it.",
+  },
+  {
+    t: "h20",
+    q: "Name one sign of true zuhd.",
+    a: "More confidence in what is in Allah’s hand than in one’s own; greater hope in Allah’s reward after a worldly calamity; or treating praise and criticism the same when adhering to the truth.",
+  },
+  {
+    t: "h20",
+    q: "Does zuhd mean being dusty and unkempt?",
+    a: "No. Wanting clean garments and shoes is not arrogance. Arrogance is rejecting the truth and looking down on people. Narrated by Muslim.",
+  },
+  {
+    t: "h20",
+    q: "What is zuhd an-nafs?",
+    a: "Thinking little of oneself: not developing self-admiration or arrogance because of position or appearance; rather being humble to the believers [al-Hijr 15:88].",
+  },
+  {
+    t: "h20",
+    q: "What helps one develop zuhd?",
+    a: "Strong faith and awareness that Allah is watching; realizing how base this world is; realizing the toil of focusing on it; and realizing that its pleasures are deceit, falsehood and idle play.",
+  },
+  {
+    t: "h21",
+    q: "Who narrated this hadith, and where is it recorded?",
+    a: "Abu Hurayrah رضي الله عنه. Narrated by Muslim.",
+  },
+  {
+    t: "h21",
+    q: "Which three deeds continue after death?",
+    a: "Ongoing charity (sadaqah jariyah), beneficial knowledge, and a righteous child who prays for him.",
+  },
+  {
+    t: "h21",
+    q: "What is sadaqah jariyah?",
+    a: "Charity of which the benefit continues — such as waqfs of real estate, books, Mushafs, schools and the like.",
+  },
+  {
+    t: "h21",
+    q: "Who is meant by a righteous child?",
+    a: "One’s own child or grandchild, male or female, whose righteousness and dua benefit the parent.",
+  },
+  {
+    t: "h21",
+    q: "What is the best of the three, and why?",
+    a: "Beneficial knowledge. Ongoing charity may end and a righteous child may die, but knowledge that helps the Muslims remains as long as Allah wills — as Imam Ahmad said, if the intention is sound.",
+  },
+  {
+    t: "h21",
+    q: "What is the best thing that can be done for the deceased?",
+    a: "Offering supplication (dua) for him — not praying or fasting on his behalf, or reading Quran and giving him the reward.",
+  },
+  {
+    t: "h21",
+    q: "How does Ya-Seen 36:12 relate to this hadith?",
+    a: "«What they have put forth» is their own deeds; «what they left behind» is the lasting result of those deeds that others continued because of them.",
+  },
+  {
+    t: "h21",
+    q: "How is this hadith used regarding marriage?",
+    a: "As evidence to encourage marriage, one result of which is righteous children; marriage also helps the wife become more righteous and learn what benefits her and others.",
   },
 ];
 
@@ -5668,6 +6080,145 @@ export const HADITH2_QUIZ = [
     ],
     ans: 1,
     fb: "«Whoever is slowed down by his deeds, his lineage will not help him to get ahead.»",
+  },
+  {
+    t: "h20",
+    q: "This narration of Sahl ibn Sa'd is:",
+    opts: [
+      "In al-Bukhari only",
+      "Narrated by Ahmad and Ibn Majah; classed as sahih by al-Albani",
+      "A fabricated report",
+      "Only in Muslim",
+    ],
+    ans: 1,
+    fb: "Narrated by Ahmad and Ibn Majah; classed as sahih by al-Albani.",
+  },
+  {
+    t: "h20",
+    q: "«Show little interest in worldly gain and Allah will love you» teaches that zuhd is:",
+    opts: [
+      "A means of attaining the love of Allah",
+      "A reason for Allah to hate a person",
+      "Only for the poor",
+      "The same as looking dusty and unkempt",
+    ],
+    ans: 0,
+    fb: "The Prophet ﷺ described zuhd as a means of attaining the love of Allah ﷻ.",
+  },
+  {
+    t: "h20",
+    q: "The best definition of zuhd (Ibn Taymiyyah) is:",
+    opts: [
+      "Owning nothing at all",
+      "Refraining from that which will be of no benefit in the Hereafter",
+      "Wearing only rough clothes",
+      "Avoiding all people",
+    ],
+    ans: 1,
+    fb: "Refraining from that which will be of no benefit in the Hereafter — the definition of Shaykh al-Islam, and the best definition.",
+  },
+  {
+    t: "h20",
+    q: "Arrogance, as defined in the Muslim narration, is:",
+    opts: [
+      "Liking clean garments and shoes",
+      "Rejecting the truth and looking down on people",
+      "Seeking people’s love through kindness",
+      "Hoping in Allah’s reward after a loss",
+    ],
+    ans: 1,
+    fb: "«No; arrogance is rejecting the truth and looking down on people.» Narrated by Muslim.",
+  },
+  {
+    t: "h20",
+    q: "Allah’s love for His slaves in this hadith affirms:",
+    opts: [
+      "That love is only metaphorical",
+      "The divine attribute of love in a real sense",
+      "That Allah does not love anyone",
+      "That people cannot seek each other’s love",
+    ],
+    ans: 1,
+    fb: "Affirmation of the divine attribute of love, and that Allah ﷻ loves His slaves in a real sense.",
+  },
+  {
+    t: "h20",
+    q: "Zuhd an-nafs means:",
+    opts: [
+      "Thinking little of oneself and avoiding arrogance",
+      "Refusing to wear nice clothes always",
+      "Competing for wealth and status",
+      "Ignoring the Hereafter",
+    ],
+    ans: 0,
+    fb: "Not developing self-admiration or arrogance; rather being humble to the believers [al-Hijr 15:88].",
+  },
+  {
+    t: "h21",
+    q: "This narration of Abu Hurayrah is recorded by:",
+    opts: ["Al-Bukhari only", "Muslim", "Abu Dawud only", "At-Tirmidhi only"],
+    ans: 1,
+    fb: "Narrated by Muslim.",
+  },
+  {
+    t: "h21",
+    q: "When a person dies, his deeds come to an end except:",
+    opts: [
+      "Five daily prayers only",
+      "Ongoing charity, beneficial knowledge, or a righteous child who prays for him",
+      "Lineage alone",
+      "Any deed done by relatives",
+    ],
+    ans: 1,
+    fb: "«When a person dies, his deeds come to an end except three: ongoing charity, beneficial knowledge, or a righteous child who prays for him.»",
+  },
+  {
+    t: "h21",
+    q: "The best of these three things is:",
+    opts: [
+      "Wealth left in the estate",
+      "Knowledge from which people benefit",
+      "Building a palace",
+      "A short-lived gift",
+    ],
+    ans: 1,
+    fb: "Nothing matches knowledge, as Imam Ahmad رحمه الله said, if the intention is sound.",
+  },
+  {
+    t: "h21",
+    q: "The best thing that can be done for the deceased is:",
+    opts: [
+      "Praying and fasting on his behalf",
+      "Reading Quran and giving him the reward",
+      "Offering supplication (dua) for him",
+      "Building a statue",
+    ],
+    ans: 2,
+    fb: "The deed most beneficial to the deceased is offering supplication (dua) for him.",
+  },
+  {
+    t: "h21",
+    q: "«What they left behind» in Ya-Seen 36:12 refers to:",
+    opts: [
+      "Only their burial shroud",
+      "The lasting result of their deeds that others continued because of them",
+      "Their lineage alone",
+      "Property with no benefit",
+    ],
+    ans: 1,
+    fb: "What they left behind is the result of their deeds that other people did because they called them, advised them, or left beneficial knowledge.",
+  },
+  {
+    t: "h21",
+    q: "This hadith is also quoted as evidence to:",
+    opts: [
+      "Discourage marriage",
+      "Encourage people to get married, hoping for righteous children",
+      "Abandon knowledge",
+      "Stop giving charity",
+    ],
+    ans: 1,
+    fb: "One of the results of marriage is having righteous children; marriage also serves other interests.",
   },
 ];
 
