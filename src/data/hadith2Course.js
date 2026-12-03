@@ -1,6 +1,6 @@
 /**
  * Hadith 2 — selected Prophetic narrations.
- * Hadiths 1 to 14 are written in full. Hadiths 15 to 21 keep their opening
+ * Hadiths 1 to 19 are written in full. Hadiths 20 to 21 keep their opening
  * words until their notes are added.
  */
 
@@ -13,10 +13,10 @@ export const HADITH2_META = {
     "In this semester, we will study selected Prophetic narrations (Hadiths), starting with the Hadith: “He who becomes an enemy of one of My allies; the five daily prayers; this worldly life is green and sweet; be in this life like a stranger; he whom Allah wills goodness for; shun that which you have doubts about” etc., as well as other narrations which are short in wording but rich in meaning and which comprise of great Islamic meanings. Allah is the Granter of success.",
   path: "/hadith-2",
   category: "Hadith",
-  meta: "65 lessons · Notes, flashcards & quiz",
+  meta: "80 lessons · Notes, flashcards & quiz",
   accent: "teal",
-  topics: ["Awliya of Allah", "Moderation & the Sunnah", "Holding the ember", "Obligations and Paradise", "Expiation of sins", "Marriage and chastity", "This world and fitnah", "Stranger and wayfarer", "Hardships and desires", "Just enough provision", "Understanding of religion", "Half a date", "Charity in every dhikr"],
-  units: 16,
+  topics: ["Awliya of Allah", "Moderation & the Sunnah", "Holding the ember", "Obligations and Paradise", "Expiation of sins", "Marriage and chastity", "This world and fitnah", "Stranger and wayfarer", "Hardships and desires", "Just enough provision", "Understanding of religion", "Half a date", "Charity in every dhikr", "Purification is half of faith", "Charity for every joint", "Leave that which makes you doubt", "Upholding ties of kinship", "Removing hardship"],
+  units: 21,
 };
 
 const comingSoon = (title, opening) => [
@@ -28,11 +28,6 @@ const comingSoon = (title, opening) => [
 ];
 
 const UPCOMING = [
-  { n: 15, id: "h15", title: "Purification is half of faith", opening: "«Purification is half of faith»" },
-  { n: 16, id: "h16", title: "Charity for every joint", opening: "«For every joint of a person, charity must be given …»" },
-  { n: 17, id: "h17", title: "Leave that which makes you doubt", opening: "«Leave that which makes you doubt…»" },
-  { n: 18, id: "h18", title: "Whoever would like his provision expanded", opening: "«Whoever would like his provision to be expanded…»" },
-  { n: 19, id: "h19", title: "Whoever removes a hardship from a believer", opening: "«Whoever removes a worldly hardship [kurbah] from a believer…»" },
   { n: 20, id: "h20", title: "Show little interest in worldly gain", opening: "«Show little interest in worldly gain and Allah will love you…»" },
   { n: 21, id: "h21", title: "When a person dies, except three", opening: "«When a person dies, his deeds come to an end except three…»" },
 ];
@@ -52,6 +47,11 @@ export const HADITH2_NARRATIONS = [
   { n: 12, narrator: "Muawiyah ibn Abi Sufyan", opening: "When Allah wills good for a person…" },
   { n: 13, narrator: "Adiy ibn Hatim", opening: "There is no one among you but Allah will speak to him…" },
   { n: 14, narrator: "Abu Dharr", opening: "In every tasbeehah there is charity…" },
+  { n: 15, narrator: "Abu Malik al-Ash'ari", opening: "Purification is half of faith…" },
+  { n: 16, narrator: "Abu Hurayrah", opening: "For every joint of a person, charity must be given…" },
+  { n: 17, narrator: "Al-Hasan ibn Ali", opening: "Leave that which makes you doubt…" },
+  { n: 18, narrator: "Anas ibn Malik", opening: "Whoever would like his provision to be expanded…" },
+  { n: 19, narrator: "Abu Hurayrah", opening: "Whoever removes a worldly hardship [kurbah] from a believer…" },
 ];
 
 export const HADITH2_UNITS = [
@@ -110,6 +110,11 @@ export const HADITH2_UNITS = [
               { n: 12, text: "When Allah wills good for a person…" },
               { n: 13, text: "There is no one among you but Allah will speak to him…" },
               { n: 14, text: "…In every tasbeehah (saying SubhanAllah) there is…" },
+              { n: 15, text: "Purification is half of faith" },
+              { n: 16, text: "For every joint of a person, charity must be given …" },
+              { n: 17, text: "Leave that which makes you doubt…" },
+              { n: 18, text: "Whoever would like his provision to be expanded…" },
+              { n: 19, text: "Whoever removes a worldly hardship [kurbah] from a believer…" },
               ...UPCOMING.map((item) => ({ n: item.n, text: item.opening.replace(/^«|»$/g, "") })),
             ],
           },
@@ -2682,8 +2687,861 @@ export const HADITH2_UNITS = [
     ],
   },
   {
+    id: "hadith-15",
+    title: "Hadith 15 — Purification is half of faith",
+    titleAr: "الحديث ١٥",
+    lessons: [
+      {
+        id: "h15-text",
+        title: "The narration",
+        icon: "1",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Muslim",
+            title: "Purification is half of faith",
+          },
+          {
+            type: "flow",
+            title: "Read it as one path",
+            items: [
+              { title: "Purification", body: "Purification is half of faith." },
+              { title: "Praise and glorification", body: "Alhamdu Lillah fills the balance; SubhanAllah wa'l-hamdu Lillah fills the heavens and the earth." },
+              { title: "Prayer, charity, patience", body: "Prayer is light, charity is proof, patience is radiance." },
+              { title: "The Quran and the self", body: "The Quran is evidence for you or against you; people ransom themselves or doom themselves." },
+            ],
+          },
+          {
+            type: "matn",
+            kicker: "Abu Malik al-Ash'ari رضي الله عنه",
+            source: "Narrated by Muslim",
+            text: "It was narrated that Abu Malik al-Ash'ari رضي الله عنه said: The Messenger of Allah ﷺ said: «Purification is half of faith. ‘Alhamdu Lillah’ fills the balance, and ‘SubhanAllah wa'l-hamdu Lillah’ fills the space between the heavens and the earth. Prayer is light (nur), charity is proof, patience is radiance (diya), and the Quran is evidence for you or against you. All people wake up in the morning (to strive) and sell themselves, either ransoming themselves or dooming themselves.»",
+          },
+          {
+            type: "narrator",
+            title: "The narrator of the hadith",
+            name: "Ka'b ibn Aasim Abu Malik al-Ash'ari",
+            body: "He came on the ship with the Ash'aris to meet the Prophet ﷺ. He became Muslim, stayed close to the Prophet ﷺ, and went on campaign with him, and he narrated reports from him. He died during the caliphate of Umar ibn al-Khattab رضي الله عنه in 18 AH.",
+          },
+        ],
+      },
+      {
+        id: "h15-phrases",
+        title: "Explanation of phrases",
+        icon: "2",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Word by word",
+            title: "Explanation of phrases",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "Purification (tuhur)",
+                body: "The words tuhur and wudu are used to refer to the act of purifying oneself. The related words tahur and wadu refer to the water with which one purifies oneself.",
+              },
+            ],
+          },
+          {
+            type: "cards",
+            title: "Purification (taharah) is of two types",
+            items: [
+              {
+                title: "Physical purification",
+                body: "Purifying the body from minor and major impurity (hadath), and from impure substances (najasaat).",
+              },
+              {
+                title: "Metaphorical purification",
+                body: "Purifying the heart by being sincere towards Allah ﷻ, and ridding oneself of rancour, envy and other negative feelings.",
+              },
+            ],
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "SubhanAllah wa'l-hamdu Lillah fills the space between the heavens and the earth",
+                body: "Because these two phrases include a declaration that Allah is above all shortcomings, in the words «SubhanAllah»; and an ascription to Him of all perfect qualities, in the words: «alhamdu Lillah.»",
+              },
+              {
+                quote: "prayer is light (nur)",
+                body: "That is, it prevents one from committing sins, keeps one from doing shameful and evil deeds, and guides one to that which is right and correct, just as light (nur) is something that shows one the way.",
+              },
+              {
+                quote: "charity is proof",
+                body: "The word burhan (translated here as a proof) refers to the rays of the sun. Hence definitive proof is called burhan because it clearly indicates what it shows. Similarly, charity is proof of sound faith.",
+              },
+              {
+                quote: "patience is radiance (diya)",
+                body: "That is, the patience that is appreciated according to Islamic teachings, which is patience in doing acts of obedience to Allah, patience in refraining from acts of disobedience, patience in keeping away from sin, and patience at the time of calamity and all kinds of hardship. What is meant is that patience is praiseworthy, and the patient person will always be illuminated and guided, adhering to the path of truth.",
+              },
+              {
+                quote: "the Quran is evidence for you or against you",
+                body: "That is, you will benefit from it if you read it and act upon it, otherwise it will be proof against you.",
+              },
+              {
+                quote: "All people wake up in the morning (to strive) and sell themselves, either ransoming themselves or dooming themselves",
+                body: "That is, each person is striving for himself. Some people sell themselves to Allah ﷻ by obeying Him, thus they ransom themselves from punishment. Some sell themselves to the Shaytan by following their whims and desires, so they doom themselves by committing sins and being punished for them.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "Prayer as light",
+            body: "By virtue of persisting in praying regularly, Allah will make the prayers light (nur) for a person during his lifetime, in his grave and on the sirat (bridge over Hell) in the hereafter.",
+          },
+          {
+            type: "brief",
+            title: "Brief explanation of the hadith",
+            body: "This is an important hadith which represents one of the basic principles of Islam and contains many basic Islamic concepts. It indicates that the one who purifies his heart of doubts and corrupt beliefs, and purifies his body of both metaphorical impurity (hadath) and physical impurity, has attained half of faith. For the one who praises Allah ﷻ, the reward for his praise will fill the balance, and his glorification and praise of Allah will fill the distance between heaven and earth with reward, because the one who praises Allah is giving thanks to his Lord ﷻ for all His praiseworthy attributes, which include attributes of perfection and majesty. The one who glorifies Allah is declaring Him to be above all shortcomings, defects and faults. Prayer is light (nur) by means of which a person is guided in this world and the Hereafter. Charity is evidence and proof of the strength of the giver's faith. A person's patience in obeying Allah and in bearing what he faces of trials and hardships is a means of increasing him in light (nur) and insight. Each person is striving to benefit himself. Some of them sell themselves to Allah by obeying Him, and thus they will ransom themselves from the Fire on the Day of Resurrection. Some of them sell themselves to the Shaytan for the sake of whims and desires, thus they will be doomed on the Day of Resurrection, and punishment may be hastened for them in this world.",
+          },
+        ],
+      },
+      {
+        id: "h15-lessons",
+        title: "What we learn",
+        icon: "3",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Hadith 15",
+            title: "What we learn from the hadith",
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 1,
+                title: "Physical and metaphorical purification",
+                body: "Islam urges us to purify ourselves both physically and metaphorically. The reason for that is, as the Prophet ﷺ said: «Purification is half of faith.»",
+              },
+              {
+                n: 2,
+                title: "Faith has parts",
+                body: "Faith may be regarded as being composed of different parts. Some of it is deeds, some of it is words, and some of it is refraining from certain things.",
+              },
+              {
+                n: 3,
+                title: "Words that fill the balance",
+                body: "The virtue of words that praise Allah ﷻ, as the Prophet ﷺ said that these words fill the balance.",
+              },
+              {
+                n: 4,
+                title: "The balance is literal",
+                body: "Affirmation of the balance, but is this balance something literal or metaphorical? The Mutazila said that it is metaphorical, and it represents the establishment of justice. This is not correct. Ahl as-Sunnah wa'l-Jama'ah are of the view that it is literal, a balance with two bowls and a pointer, in which righteous and bad deeds will be weighed. This is what is indicated by the texts, and it is the correct view.",
+              },
+              {
+                n: 5,
+                title: "SubhanAllah and alhamdu Lillah together",
+                body: "The virtue of saying the two phrases «SubhanAllah» and «alhamdu Lillah» together, the reason being that putting them together is combining negation of faults and shortcomings, and affirmation of perfect attributes. The phrase «SubhanAllah» is a negation of faults and shortcomings, and the phrase «alhamdu Lillah» is an affirmation of perfect attributes.",
+              },
+              {
+                n: 6,
+                title: "Pray, give, remember, and read",
+                body: "It is encouraged to pray a great deal, give a lot of charity, remember Allah by praising and glorifying Him, and read Quran and act in accordance with it, so that it will be proof in a person's favour.",
+              },
+              {
+                n: 7,
+                title: "Giving what is held dear",
+                body: "Giving something that is held dear is indicative of the giver's sincerity, and the most beloved thing that may be given in charity is wealth.",
+              },
+              {
+                n: 8,
+                title: "Patience is radiance",
+                body: "This hadith urges us to be patient, and tells us that patience is radiance (diya). The word diya refers to light that has some sort of heat. The difference between nur in prayer and diya in patience is that the diya of patience is accompanied by heat, because of what it involves of psychological and physical toil and effort.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "h15-activities",
+        title: "Activities",
+        icon: "4",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Write it in your own words",
+            title: "Activities",
+          },
+          {
+            type: "activities",
+            items: [
+              "What are the most important issues of belief (aqeedah) that are discussed in this hadith?",
+              "What is the reason why the phrases «SubhanAllah» and «alhamdu Lillah» are mentioned together here?",
+              "How can you make the Quran proof for you on the Day of Resurrection? Mention some practical ways of doing that.",
+            ],
+          },
+          { type: "match", through: 15 },
+        ],
+      },
+    ],
+  },
+  {
+    id: "hadith-16",
+    title: "Hadith 16 — Charity for every joint",
+    titleAr: "الحديث ١٦",
+    lessons: [
+      {
+        id: "h16-text",
+        title: "The narration",
+        icon: "1",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Agreed upon",
+            title: "Charity for every joint",
+          },
+          {
+            type: "flow",
+            title: "Read it as one path",
+            items: [
+              { title: "Every joint", body: "For every joint, charity must be given every day the sun rises." },
+              { title: "Examples", body: "Reconciling people, helping someone onto a mount, a good word, steps to prayer, removing harm." },
+              { title: "Duha", body: "Two rakahs in the forenoon are sufficient instead of all of that." },
+            ],
+          },
+          {
+            type: "matn",
+            kicker: "Abu Hurayrah رضي الله عنه",
+            source: "Agreed upon",
+            text: "It was narrated that Abu Hurayrah رضي الله عنه said: The Messenger of Allah ﷺ said: «For every joint of a person, charity must be given every day on which the sun rises. Reconciling between two people is a charity; helping a man onto his mount or lifting him up onto it, or lifting his luggage up onto it is a charity.» He said: «A good word is a charity; every step that you take to attend the prayer is a charity; removing a harmful thing from the road is a charity.» According to a report narrated by Muslim: «Sufficient instead of all of that is two rakahs that you pray in the forenoon.»",
+          },
+        ],
+      },
+      {
+        id: "h16-phrases",
+        title: "Explanation of phrases",
+        icon: "2",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Word by word",
+            title: "Explanation of phrases",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "joints",
+                body: "Humans have three hundred and sixty joints, as it was narrated by Muslim that the Messenger of Allah ﷺ said: «Man has been created with three hundred and sixty joints, and for each joint charity must be given.»",
+              },
+              {
+                quote: "charity must be given",
+                body: "This is by way of recommendation and encouragement, not by way of obligation.",
+              },
+              {
+                quote: "Reconciling between two people",
+                body: "That is, setting things right between them in a just manner.",
+              },
+              {
+                quote: "A good word is a charity",
+                body: "Whether it is in relation to Allah, by means of tasbeeh (‘SubhanAllah’), takbeer (‘Allahu akbar’) and tahleel (‘Laa ilaaha illa Allah’), or in relation to people, by having good manners and a good attitude towards them.",
+              },
+              {
+                quote: "every step that you take to attend the prayer is a charity",
+                body: "Whether the distance is long or short. If a person does wudu in his house, then sets out to attend the prayer, only going out for that purpose, he does not take a single step but Allah will raise him one degree in status thereby, and erase one sin from him. Thus he will earn two things: being raised in status and having one sin erased.",
+              },
+              {
+                quote: "Removing a harmful thing",
+                body: "Refers to removing something that harms or bothers people, such as a rock, garbage, and so on.",
+              },
+              {
+                quote: "Sufficient instead of all of that is two rakahs that you pray in the forenoon",
+                body: "That is because praying these two rakahs leads to the movement of all of these joints in this act of worship, namely the prayer; that is sufficient and there is no need to give charity for each joint on that day.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "The hand",
+            body: "The textbook diagram of the hand labels the wrist bones, the metacarpal bones, and the joints. The thumb has two joints only.",
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "Modern medicine and three hundred and sixty joints",
+            body: "Modern medicine has proven that the number of joints in the human body is three hundred and sixty, as stated by the Prophet ﷺ. They include 147 joints in the spinal column; 24 joints in the thorax; 86 joints in the upper half of the body; 88 joints in the lower half of the body; and 15 joints in the pelvis. Who other than Allah ﷻ could have taught the last of the Prophets ﷺ about this scientific fact? What could have compelled the Prophet ﷺ to discuss an unknown matter such as this? Miraculous statements such as this are among the proofs of prophethood.",
+          },
+          {
+            type: "brief",
+            title: "Brief explanation of the hadith",
+            body: "In this hadith, the Prophet ﷺ stated that for every joint of a person charity must be given every day, by way of thanking and praising Allah for having given him these faculties and made his creation perfect both inside and out. If He had willed, He could have taken away the ability of these joints to function, so that he would not be able to move or to do any of his religious duties or any worldly deeds. The fact that these faculties and joints are maintained in good condition is something that requires gratitude, in the form of giving charity, for this ongoing blessing. Every righteous deed, such as reconciling between people, judging between them on the basis of justice, spreading the greeting of salam, speaking good words, helping the needy, and showing sincerity towards the Muslims in word and deed – each of these actions is a charity.",
+          },
+        ],
+      },
+      {
+        id: "h16-lessons",
+        title: "What we learn",
+        icon: "3",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Hadith 16",
+            title: "What we learn from the hadith",
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 1,
+                title: "Charity every day the sun rises",
+                body: "It is encouraged for each person to give charity every day on which the sun rises, for every joint of his body. The Prophet ﷺ explained that instead of that, it is sufficient to pray two rakahs in the forenoon (Duha prayer).",
+              },
+              {
+                n: 2,
+                title: "Help your brother",
+                body: "It is encouraged for a person to help his brother and remove harmful things from the road.",
+              },
+              {
+                n: 3,
+                title: "Metaphorical harm",
+                body: "If removing from the road a physical object that causes harm or annoyance is an act of charity, then removing things that are harmful in a metaphorical sense is more important. That may be done by exposing innovations, reprehensible deeds, haram actions, and so on.",
+              },
+              {
+                n: 4,
+                title: "Examples of charity",
+                body: "Anything that brings one closer to Allah ﷻ, whether it is an act of worship or showing kindness to His creation, is a charity. What the Prophet ﷺ mentioned here are just examples of that.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "Regularly offering two rakahs of Duha prayer",
+            body: "The Muslim should regularly offer two rakahs of Duha prayer. The time for this prayer is from when the sun has reached the height of a spear, which is approximately fifteen minutes after sunrise, until just before the sun reaches the meridian, that is, approximately one quarter of an hour before. Offering this prayer ‘when the young camels feel the heat of the sand’ is better. This refers to the time when the sun has risen high, when it gets very hot. The minimum is two rakahs; there is no maximum.",
+          },
+        ],
+      },
+      {
+        id: "h16-activities",
+        title: "Activities",
+        icon: "4",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Write it in your own words",
+            title: "Activities",
+          },
+          {
+            type: "activities",
+            items: [
+              "In this hadith, we see a great prophetic miracle. Give similar examples of such miracles from other texts.",
+              "Speak about the rulings on Duha prayer and its importance. Use other sources.",
+              "How can you remove metaphorical harmful things from the road? Give some practical examples.",
+            ],
+          },
+          { type: "match", through: 16 },
+        ],
+      },
+    ],
+  },
+  {
+    id: "hadith-17",
+    title: "Hadith 17 — Leave that which makes you doubt",
+    titleAr: "الحديث ١٧",
+    lessons: [
+      {
+        id: "h17-text",
+        title: "The narration",
+        icon: "1",
+        sections: [
+          {
+            type: "heading",
+            kicker: "At-Tirmidhi",
+            title: "Leave that which makes you doubt",
+          },
+          {
+            type: "flow",
+            title: "Read it as one path",
+            items: [
+              { title: "Leave", body: "Turn away from that which makes you doubt." },
+              { title: "Take", body: "Turn to that which does not make you doubt." },
+              { title: "Ease", body: "So that you may feel at ease and maintain your well-being." },
+            ],
+          },
+          {
+            type: "matn",
+            kicker: "Al-Hasan ibn Ali رضي الله عنه",
+            source: "Narrated by at-Tirmidhi; he said: It is a hasan sahih hadith",
+            text: "It was narrated that Abu'l-Hawra as-Sa'di said: I said to al-Hasan ibn Ali رضي الله عنه: What do you remember of the sayings of the Messenger of Allah ﷺ? He said: I remember the Messenger of Allah ﷺ saying: «Leave that which makes you doubt for that which does not make you doubt.»",
+          },
+          {
+            type: "narrator",
+            title: "The narrator of the hadith",
+            name: "Al-Hasan ibn Ali ibn Abi Talib",
+            body: "The grandson of the Messenger of Allah ﷺ and his “fragrant herb” [i.e., his dearly beloved] in this world, one of the two leaders of the youth of the people of Paradise. He was forbearing and pious, a man of virtue. He became caliph for a few months after his father, then he yielded the caliphate to Muawiyah رضي الله عنه, and by means of this action Allah maintained the unity of the Muslims. He died in 50 AH.",
+          },
+        ],
+      },
+      {
+        id: "h17-phrases",
+        title: "Explanation of phrases",
+        icon: "2",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Word by word",
+            title: "Explanation of phrases",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "Leave",
+                body: "That is, turn away from.",
+              },
+              {
+                quote: "that which makes you doubt",
+                body: "That is, that because of which you feel uncertain, uneasy and anxious.",
+              },
+              {
+                quote: "that which does not make you doubt",
+                body: "That is, that which does not make you uncertain or anxious.",
+              },
+            ],
+          },
+          {
+            type: "brief",
+            title: "Brief explanation of the hadith",
+            body: "This hadith is an example of concise speech, and represents an important principle concerning pious caution. It urges us to keep away from dubious matters and to base our affairs on certainty, keeping away from that of which we are unsure. What excellent and beneficial advice this is for a person to follow. He may feel uncertain about many things, so we say: Leave that which makes you doubt for that concerning which there is no doubt, so that you may feel at ease and maintain your well-being. So leave everything that causes you to feel doubtful, anxious and uncertain, for that concerning which you do not feel any uncertainty.",
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "Al-Hafiz Ibn Rajab said",
+            body: "This hadith has to do with refraining from dubious matters and keeping away from them. When something is clearly halal, the believer will not have any doubt in his heart about it; rather he will feel at ease and comfortable with it. As for dubious matters, he will feel uneasy and anxious, and will feel discomfort that gives rise to doubt.",
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "Al-Khattabi said",
+            body: "With regard to everything about which you are unsure, you should err on the side of caution and avoid it.",
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "Abu Bakr as-Siddeeq",
+            body: "It was narrated that Aisha رضي الله عنها said: Abu Bakr as-Siddeeq رضي الله عنه had a slave who brought him some income, and Abu Bakr used to eat from the income he brought. One day he brought something, and Abu Bakr ate from it, then that slave said to him: Do you know what this is? Abu Bakr said: What is it? He said: I used to tell fortunes to someone during the Jahiliyyah; I was not good at fortune telling, but I deceived him. I met him and he gave me in return for that this food from which you have eaten. Abu Bakr put his hand in his mouth and regurgitated everything that was in his stomach. Narrated by al-Bukhari.",
+          },
+        ],
+      },
+      {
+        id: "h17-lessons",
+        title: "What we learn",
+        icon: "3",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Hadith 17",
+            title: "What we learn from the hadith",
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 1,
+                title: "Peace of mind",
+                body: "This hadith teaches us some guidelines to maintain psychological well-being. The Islamic religion does not want its followers to be in a state of doubt or anxiety, so if you want peace of mind and reassurance, leave that which is doubtful and cast it aside, especially after finishing an act of worship, so as to spare yourself from anxiety.",
+              },
+              {
+                n: 2,
+                title: "Hearts that feel the truth",
+                body: "The hadith refers to pious people whose hearts and souls are pure, when they develop doubts, because the heart of the believer is created in such a way that it feels at ease with the truth and feels an aversion towards lies. This is for those whose hearts are clean and whose souls are pure, not others whose hearts are darkened because of sins, for they may think that what is wrong is something good, and that what is good is something wrong.",
+              },
+              {
+                n: 3,
+                title: "Certainty is not dispelled by doubt",
+                body: "The hadith proves one of the five holistic principles, which is: that which is certain cannot be dispelled by that which is uncertain. What this means is that if something doubtful conflicts with something that is certain, then that which is certain is to be followed and that which is doubtful should be ignored.",
+                parts: [
+                  {
+                    label: "Purity then doubt about wudu",
+                    body: "So if a person is certain that he is in a state of purity, then he develops some doubt as to whether he invalidated his wudu, he should proceed on the basis of what is certain, which is that he is in a state of purity.",
+                  },
+                  {
+                    label: "Impurity then doubt about wudu",
+                    body: "If he is certain that he is in a state of impurity, then is not sure whether he did wudu, he should proceed on the basis of what is certain, which is that he is in a state of impurity.",
+                  },
+                  {
+                    label: "Doubt about najasah",
+                    body: "If he is not certain whether a particular item is contaminated with impurity (najasah), he should proceed on the basis of what is certain, which is that it is pure.",
+                  },
+                  {
+                    label: "Certain najasah then doubt about cleansing",
+                    body: "If he is certain that the item is contaminated with impurity, then he becomes unsure about whether it has been cleansed or not, he should proceed on the basis of certainty, which is that it is contaminated with impurity, and so on.",
+                  },
+                ],
+              },
+              {
+                n: 4,
+                title: "Concise speech",
+                body: "The Prophet ﷺ was given the power of concise speech and the ability to say brief words that conveyed a great deal of meaning.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "h17-activities",
+        title: "Activities",
+        icon: "4",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Write it in your own words",
+            title: "Activities",
+          },
+          {
+            type: "activities",
+            items: [
+              "This hadith highlights an example of the Prophet’s eloquence. Give some similar examples from the Sunnah.",
+              "This hadith highlights one of the principles of Islam. State what it is, along with some of the evidence for it, and give some examples of that.",
+              "Give some examples of the cautious piety of the early generations (Salaf), starting with the Sahabah رضي الله عنهم.",
+            ],
+          },
+          { type: "match", through: 17 },
+        ],
+      },
+    ],
+  },
+  {
+    id: "hadith-18",
+    title: "Hadith 18 — Whoever would like his provision expanded",
+    titleAr: "الحديث ١٨",
+    lessons: [
+      {
+        id: "h18-text",
+        title: "The narration",
+        icon: "1",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Agreed upon",
+            title: "Whoever would like his provision to be expanded",
+          },
+          {
+            type: "flow",
+            title: "Read it as one path",
+            items: [
+              { title: "Provision", body: "Whoever would like his provision to be expanded." },
+              { title: "Lifespan", body: "And his lifespan to be extended." },
+              { title: "The means", body: "Let him uphold ties of kinship." },
+            ],
+          },
+          {
+            type: "matn",
+            kicker: "Anas ibn Malik رضي الله عنه",
+            source: "Agreed upon",
+            text: "It was narrated from Anas ibn Malik رضي الله عنه that the Messenger of Allah ﷺ said: «Whoever would like his provision to be expanded and his lifespan to be extended, let him uphold ties of kinship.»",
+          },
+        ],
+      },
+      {
+        id: "h18-phrases",
+        title: "Explanation of phrases",
+        icon: "2",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Word by word",
+            title: "Explanation of phrases",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "his provision to be expanded",
+                body: "Means: to be increased.",
+              },
+              {
+                quote: "his provision",
+                body: "That is, in this world or the Hereafter.",
+              },
+              {
+                quote: "and his lifespan to be extended",
+                body: "That is, to be granted long life.",
+              },
+              {
+                quote: "ties of kinship",
+                body: "The word rahim (translated here as “ties of kinship”) literally refers to the womb of a woman. The word is used metaphorically to refer to ties of kinship, because relatives come from the same womb. What is meant by relatives here is relatives on both the father's and mother's side. What is meant by upholding ties of kinship is treating relatives kindly in word and deed. That includes visiting them, checking on them, asking after them, helping the needy among them, and putting effort into taking care of their needs.",
+              },
+            ],
+          },
+          {
+            type: "brief",
+            title: "Brief explanation of the hadith",
+            body: "This hadith urges Muslims to uphold ties of kinship, and tells us that just as it brings the pleasure of Allah ﷻ and His reward in the Hereafter, it also brings reward in this world, for it is a means of expanded provision and long life. This is to be understood in the true sense of the word, for Allah ﷻ has ordained for every goal a means and a path to attain it. In His wisdom, He has caused the reward to match the deed. Just as a person upholds ties of kinship and shows kindness and generosity to his relatives, and brings joy to their hearts, by the same token Allah grants him an extended lifespan and abundant provision, and opens doors to provision for him and blesses what He gives him.",
+          },
+        ],
+      },
+      {
+        id: "h18-lessons",
+        title: "What we learn",
+        icon: "3",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Hadith 18",
+            title: "What we learn from the hadith",
+          },
+          {
+            type: "note",
+            tone: "warning",
+            title: "The one who severs ties of kinship",
+            body: "The one who severs ties of kinship is cursed in the Book of Allah ﷻ, and punishment is hastened for him in this world. Allah ﷻ says: {So would you perhaps, if you turned away, cause corruption on earth and sever your [ties of] relationship? Those [who do so] are the ones that Allah has cursed, so He deafened them and blinded their vision} [Muhammad 47:22-23]. Ali ibn al-Husayn said to his son: O my son, you should never befriend one who severs ties of kinship, for I have found such a one to be cursed in the book of Allah ﷻ. It was narrated from Abu Bakrah رضي الله عنه that the Messenger of Allah ﷺ said: «There is no sin more deserving that Allah should hasten the punishment for its doer in this world, in addition to what He has stored up for him in the Hereafter, than transgression and severing ties of kinship.» Narrated by Abu Dawud with a sahih isnad.",
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 1,
+                title: "A means of long life",
+                body: "Upholding ties of kinship is one of the means of attaining a long life. The best of people are those who live long and do good deeds.",
+              },
+              {
+                n: 2,
+                title: "Long life with righteous deeds",
+                body: "Simply living a long life is not necessarily good for a person, unless he spends his life in doing righteous deeds, because sometimes a long life may be bad and harmful for a person, as Allah ﷻ says: {And let not those who disbelieve ever think that [because] We extend their time [of enjoyment] it is better for them. We only extend it for them so that they may increase in sin, and for them is a humiliating punishment} [Aal Imran 3:178]. Allah ﷻ grants those disbelievers respite, giving them provision, good health, a long life, sons and wives, but that is not good for them; rather it is bad for them, because they will only increase in sin as a result.",
+              },
+              {
+                n: 3,
+                title: "Worldly reward with a sound intention",
+                body: "The reward that results from good deeds in this world will not harm the doer, if his primary intention is to seek the pleasure of Allah and the Hereafter.",
+              },
+            ],
+          },
+          {
+            type: "ask",
+            question:
+              "Concerning that there is a famous issue: if lifespans and provision have already been decided, and will not increase or decrease – as Allah ﷻ says: {And for every nation is a [specified] term. So when their time has come, they will not remain behind an hour, nor will they precede [it]} [al-A'raf 7:34] – then how can a person's lifespan be extended if he upholds ties of kinship?",
+            answer: "The scholars answered this question in several ways, including the following:",
+          },
+          {
+            type: "cards",
+            title: "The scholars answered this question in several ways",
+            items: [
+              {
+                title: "Firstly",
+                body: "That has to do with what appears to the angels to be the case and what is written in al-Lawh al-Mahfuz. In al-Lawh al-Mahfuz, it may appear to them that this person's lifespan will be sixty years, unless he upholds ties of kinship; if he does that, his lifespan will be increased by a certain amount. Allah ﷻ already knows what will happen in that regard. This is what is meant in the verse in which Allah ﷻ says: {Allah eliminates what He wills or confirms} [ar-Ra'd 13:39]. This is the best explanation.",
+              },
+              {
+                title: "Secondly",
+                body: "This increase results from the blessing (barakah) in his lifespan and from Allah's enabling him to do acts of worship and to make use of his time in ways that will benefit him in the Hereafter, and to protect his time from being wasted in doing anything other than that.",
+              },
+            ],
+          },
+          {
+            type: "note",
+            tone: "info",
+            title: "True upholding of kinship ties",
+            body: "The one who truly upholds ties of kinship is the one who upholds ties with those of his relatives who cut him off, visits those who keep a distance from him and shows kindness to those who mistreat him. It was narrated from Abdullah ibn Amr ibn al-As رضي الله عنه that the Messenger of Allah ﷺ said: «The one who upholds ties of kinship is not the one who responds in kind; rather the one who upholds ties of kinship is the one who, if his relatives cut him off, he upholds ties with them.» Narrated by al-Bukhari. It was narrated from Abu Hurayrah رضي الله عنه that a man said: O Messenger of Allah, I have relatives with whom I uphold ties of kinship, but they cut me off; I treat them kindly, but they mistreat me; I show forbearance towards them, but they treat me in an ignorant manner. The Prophet ﷺ said: «If you are as you say, it is as if you are stuffing hot ashes in their mouths. You will continue to have with you a supporter from Allah, so long as you continue like that.» Narrated by Muslim. An-Nawawi said: What is meant is: it is as if you are feeding them hot ashes. This is a likeness of what they incur of sin, which is similar to what the one who eats hot ashes incurs of pain.",
+          },
+        ],
+      },
+      {
+        id: "h18-activities",
+        title: "Activities",
+        icon: "4",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Write it in your own words",
+            title: "Activities",
+          },
+          {
+            type: "activities",
+            items: [
+              "How do you explain the hadith when one is certain that lifespans are already decided and decreed?",
+              "Write about the impact of upholding ties of kinship on Muslim society.",
+              "Write briefly about what has been narrated of condemnation for those who sever ties of kinship, and how serious it is. Use other sources.",
+            ],
+          },
+          { type: "match", through: 18 },
+        ],
+      },
+    ],
+  },
+  {
+    id: "hadith-19",
+    title: "Hadith 19 — Whoever removes a worldly hardship",
+    titleAr: "الحديث ١٩",
+    lessons: [
+      {
+        id: "h19-text",
+        title: "The narration",
+        icon: "1",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Muslim",
+            title: "Whoever removes a worldly hardship",
+          },
+          {
+            type: "flow",
+            title: "Read it as one path",
+            items: [
+              { title: "Hardship", body: "Remove a worldly hardship from a believer, and Allah will remove a hardship of the Day of Resurrection from you." },
+              { title: "Help", body: "Grant respite, conceal faults, and help your brother — Allah will help you." },
+              { title: "Knowledge and gathering", body: "Seek knowledge, gather to study the Book of Allah, and do not rely on lineage." },
+            ],
+          },
+          {
+            type: "matn",
+            kicker: "Abu Hurayrah رضي الله عنه",
+            source: "Narrated by Muslim",
+            text: "It was narrated that Abu Hurayrah رضي الله عنه said: The Messenger of Allah ﷺ said: «Whoever removes a worldly hardship [kurbah] from a believer, Allah will remove one of the hardships of the Day of Resurrection from him. Whoever grants respite to (a debtor) who is in difficulty, Allah will grant him relief in this world and in the Hereafter. Whoever conceals (the fault of) a Muslim in this world, Allah will conceal him (his faults) in this world and in the Hereafter. Allah will help a person so long as he is helping his brother. Whoever follows a path seeking knowledge, Allah will make a path to Paradise easy for him. No people gather in one of the houses of Allah, reciting the Book of Allah and studying it together, but tranquillity will descend upon them, mercy will overshadow them, the angels will surround them and Allah will mention them to those who are with Him. Whoever is slowed down by his deeds, his lineage will not help him to get ahead.»",
+          },
+        ],
+      },
+      {
+        id: "h19-phrases",
+        title: "Explanation of phrases",
+        icon: "2",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Word by word",
+            title: "Explanation of phrases",
+          },
+          {
+            type: "phrases",
+            items: [
+              {
+                quote: "Whoever removes",
+                body: "That is, alleviates.",
+              },
+              {
+                quote: "a worldly hardship",
+                body: "The word translated here as hardship refers to great hardship that causes distress, grief and worry. Removing it means alleviating its impact. The root meaning of the word translated here as removing refers to releasing something that is constricting the neck, such as loosening it so that the person may take a breath. Allah ﷻ says: {Say, “It is Allah who saves you from it and from every distress [karb]; then you [still] associate others with Him”} [al-An'am 6:64] and {And [mention] Noah, when he called [to Allah] before [that time], so We responded to him and saved him and his family from great distress [al-karb al-'azeem]} [al-Anbiya 21:76].",
+              },
+              {
+                quote: "(a debtor) who is in difficulty",
+                body: "This refers to a debtor who is going through hardship, as Allah ﷻ says: {And if someone is in hardship, then [let there be] postponement until [a time of] ease} [al-Baqarah 2:280].",
+              },
+              {
+                quote: "Whoever conceals (the fault of) a Muslim",
+                body: "That is, concealing and covering a Muslim who has committed a shameful action that impacted his integrity and character, or did something that is not befitting to his religious commitment or undermines his good deeds.",
+              },
+              {
+                quote: "Whoever follows a path",
+                body: "That is, embarks upon a course.",
+              },
+              {
+                quote: "seeking knowledge",
+                body: "That is, pursuing knowledge. What is meant here is Islamic knowledge and fields of knowledge that support it, such as Arabic language, history and so on.",
+              },
+              {
+                quote: "Allah will make a path to Paradise easy for him",
+                body: "That is, through His help and guidance, Allah will make the path to Paradise easy for him.",
+              },
+              {
+                quote: "but tranquillity will descend upon them",
+                body: "That is, reassurance and feelings of ease.",
+              },
+              {
+                quote: "mercy will overshadow them",
+                body: "That is, envelop them. What is meant here is the mercy of Allah ﷻ.",
+              },
+              {
+                quote: "the angels will surround them",
+                body: "By way of honouring them.",
+              },
+              {
+                quote: "and Allah will mention them to those who are with Him",
+                body: "That is, with regard to these people who gather in the mosque, studying the word of Allah together, Allah ﷻ will mention them to those who are with Him. This is like the words of Allah in the hadith qudsi: «Whoever mentions Me in a gathering, I will mention him in a gathering better than them.» Agreed upon.",
+              },
+              {
+                quote: "Whoever is slowed down by his deeds, his lineage will not help him to get ahead",
+                body: "That is, his deeds are lacking, so they did not help him to reach the same level as those who strove hard in doing righteous deeds, so he should not rely on his noble lineage or illustrious forefathers and fall short in striving, for the one who is held back by his deeds will not be helped by his lineage.",
+              },
+            ],
+          },
+          {
+            type: "brief",
+            title: "Brief explanation of the hadith",
+            body: "This hadith indicates that for the one who relieves a Muslim of hardship or helps him to overcome something that is difficult for him, or conceals his mistake or error, Allah will reward him in a manner that will match the deeds by means of which he helped the other person. Allah ﷻ will help that person by guiding him in this world and the Hereafter, when he helps his Muslim brother cope with difficulties. The one who follows a literal path, such as walking to gatherings of dhikr or to gatherings of trustworthy scholars with the intention of learning, or follows a metaphorical path that leads to attaining this knowledge, such as studying, reading, reflecting and understanding what he is taught of beneficial knowledge, and so on – Allah will enable the one who follows such a path with a sound and sincere intention to attain beneficial knowledge that will lead him to Paradise. With regard to those who gather in one of the houses of Allah to read Quran and study it together, Allah will grant them reassurance and mercy, the angels will be present with them, and Allah will praise them among those on high. All honour is in doing righteous deeds, not in lineage or honourable ancestry.",
+          },
+        ],
+      },
+      {
+        id: "h19-lessons",
+        title: "What we learn",
+        icon: "3",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Hadith 19",
+            title: "What we learn from the hadith",
+          },
+          {
+            type: "points",
+            items: [
+              {
+                n: 1,
+                title: "The requital matches the deed",
+                body: "The requital matches the deed, by the perfect justice of Allah ﷻ. But, because of the immense grace of Allah ﷻ, the reward is greater than the deed. Thus a good deed earns a tenfold reward, up to seven hundredfold. So if a person relieves his brother of some worldly hardship, the reward for that is greater than his deed: Allah ﷻ will relieve that person of some hardship in the Hereafter.",
+              },
+              {
+                n: 2,
+                title: "Make things easy for a debtor",
+                body: "The hadith encourages us to make things easy for a debtor who is in difficulty, in return for which Allah will make things easy for him in this world and the Hereafter. The debtor may owe something to you, or he may owe something to someone else. The hadith refers to both cases.",
+              },
+              {
+                n: 3,
+                title: "Conceal faults for a good purpose",
+                body: "The hadith encourages us to conceal the faults of our fellow Muslims, but the basic principles of Islam indicate that this is limited to cases where concealing faults serves a good purpose.",
+              },
+              {
+                n: 4,
+                title: "Help in righteousness and piety",
+                body: "The hadith urges the Muslim to help his brethren in everything for which they need help. But this is restricted to helping them in righteousness and piety, because Allah ﷻ says: {And cooperate in righteousness and piety} [al-Ma'idah 5:2]. With regard to anything other than righteousness and piety, then it depends. If it is helping in sin, then it is forbidden to help him, because Allah ﷻ says: {but do not cooperate in sin and aggression} [al-Ma'idah 5:2]. If it is helping in something permissible, then if it serves an interest for the one being helped, it comes under the heading of showing kindness and doing good, which is included in the general meaning of the verse in which Allah ﷻ says: {and do good; and Allah loves the doers of good} [al-Ma'idah 5:93]. If it does not serve any interest for the person seeking help, then the way to help him is by advising him and telling him: Avoid that, for there is nothing good for you in it.",
+              },
+              {
+                n: 5,
+                title: "Follow the paths to knowledge",
+                body: "The hadith urges the Muslim to follow the paths that lead to knowledge, encouraging him to do so by mentioning the reward for that.",
+              },
+              {
+                n: 6,
+                title: "Do not be deceived by lineage",
+                body: "No one should be deceived by his lineage; rather he should focus on doing righteous deeds so that he may attain high status thereby. Lineage will not benefit a person if it holds him back from doing righteous deeds, because Allah ﷻ says: {Indeed, the most noble of you in the sight of Allah is the most righteous of you} [al-Hujurat 49:13].",
+                follow:
+                  "Hence Abu Lahab, the paternal uncle of the Messenger of Allah ﷺ, a man of noble lineage, did not benefit from his lineage because he was a disbeliever. He is in Hell and will abide therein forever. On the other hand, Bilal al-Habashi (the Ethiopian) and Suhayb ar-Rumi (the Byzantine) رضي الله عنهما attained high status, even though they were not of noble lineage. The Prophet ﷺ said: «O people, indeed your Lord is one and your father [Adam] is one. Indeed, there is no superiority for an Arab over a non-Arab, or for a non-Arab over an Arab, or for a red man over a black man, or for a black man over a red man, except in terms of piety.» Narrated by Ahmad; classed as sahih by al-Arna'ut.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "h19-activities",
+        title: "Activities",
+        icon: "4",
+        sections: [
+          {
+            type: "heading",
+            kicker: "Write it in your own words",
+            title: "Activities",
+          },
+          {
+            type: "activities",
+            items: [
+              "Explain the great need that Muslim society has for the important ideas mentioned in this hadith.",
+              "Write about the virtue of reciting the Book of Allah and studying it together in the houses of Allah ﷻ.",
+              "Write an essay condemning racism and hateful tribalism, supported with texts from the Quran and Sunnah.",
+            ],
+          },
+          { type: "match", through: 19 },
+        ],
+      },
+    ],
+  },
+  {
     id: "remaining",
-    title: "Hadiths 15–21",
+    title: "Hadiths 20–21",
     titleAr: "بقية الأحاديث",
     lessons: UPCOMING.map((item) => ({
       id: item.id,
@@ -2697,9 +3555,9 @@ export const HADITH2_UNITS = [
     id: "practice",
     title: "Practice",
     lessons: [
-      { id: "flashcards", title: "Flashcards", icon: "🃏", kind: "tool", badge: "124" },
-      { id: "quiz", title: "Knowledge Quiz", icon: "✏️", kind: "tool", badge: "92" },
-      { id: "match", title: "Match the narrator", icon: "🔗", kind: "tool", badge: "14" },
+      { id: "flashcards", title: "Flashcards", icon: "🃏", kind: "tool", badge: "164" },
+      { id: "quiz", title: "Knowledge Quiz", icon: "✏️", kind: "tool", badge: "122" },
+      { id: "match", title: "Match the narrator", icon: "🔗", kind: "tool", badge: "19" },
     ],
   },
 ];
@@ -2731,6 +3589,11 @@ export const HADITH2_TOPICS = [
   { id: "h12", label: "Hadith 12 — understanding of religion" },
   { id: "h13", label: "Hadith 13 — half a date" },
   { id: "h14", label: "Hadith 14 — every tasbeehah" },
+  { id: "h15", label: "Hadith 15 — purification" },
+  { id: "h16", label: "Hadith 16 — every joint" },
+  { id: "h17", label: "Hadith 17 — leave doubt" },
+  { id: "h18", label: "Hadith 18 — ties of kinship" },
+  { id: "h19", label: "Hadith 19 — removing hardship" },
 ];
 
 export const HADITH2_FLASHCARDS = [
@@ -3353,6 +4216,206 @@ export const HADITH2_FLASHCARDS = [
     t: "h14",
     q: "What did Abu'd-Darda رضي الله عنه narrate about dhikr?",
     a: "Remembering Allah is the best of deeds, most appreciated by the Lord, raises status most, and is better than spending gold and silver or meeting the enemy in battle. Narrated by Ahmad, at-Tirmidhi and Ibn Majah; classed as sahih by al-Albani.",
+  },
+  {
+    t: "h15",
+    q: "Who narrated this hadith, and where is it recorded?",
+    a: "Abu Malik al-Ash'ari رضي الله عنه. Narrated by Muslim.",
+  },
+  {
+    t: "h15",
+    q: "Who was Ka'b ibn Aasim Abu Malik al-Ash'ari?",
+    a: "He came on the ship with the Ash'aris, became Muslim, stayed close to the Prophet ﷺ and went on campaign with him. He died during the caliphate of Umar ibn al-Khattab رضي الله عنه in 18 AH.",
+  },
+  {
+    t: "h15",
+    q: "What are the two types of purification (taharah)?",
+    a: "Physical: purifying the body from hadath and najasaat. Metaphorical: purifying the heart by sincerity and ridding oneself of rancour, envy and other negative feelings.",
+  },
+  {
+    t: "h15",
+    q: "What fills the balance, and what fills the heavens and the earth?",
+    a: "‘Alhamdu Lillah’ fills the balance. ‘SubhanAllah wa'l-hamdu Lillah’ fills the space between the heavens and the earth.",
+  },
+  {
+    t: "h15",
+    q: "What are prayer, charity and patience called in this hadith?",
+    a: "Prayer is light (nur), charity is proof, and patience is radiance (diya).",
+  },
+  {
+    t: "h15",
+    q: "What did Ahl as-Sunnah say about the balance?",
+    a: "It is literal: a balance with two bowls and a pointer, in which righteous and bad deeds will be weighed. The Mutazila said it was only metaphorical, which is not correct.",
+  },
+  {
+    t: "h15",
+    q: "Why are SubhanAllah and alhamdu Lillah mentioned together?",
+    a: "Together they combine negation of faults and shortcomings with affirmation of perfect attributes.",
+  },
+  {
+    t: "h15",
+    q: "How does diya differ from nur in this hadith?",
+    a: "Diya is light with some heat. The diya of patience is accompanied by heat because of psychological and physical toil, unlike the nur of prayer.",
+  },
+  {
+    t: "h16",
+    q: "Who narrated this hadith, and where is it recorded?",
+    a: "Abu Hurayrah رضي الله عنه. Agreed upon. Muslim also has the report that two rakahs in the forenoon suffice instead of all of that.",
+  },
+  {
+    t: "h16",
+    q: "How many joints does a person have, according to the hadith in Muslim?",
+    a: "Three hundred and sixty joints, and for each joint charity must be given.",
+  },
+  {
+    t: "h16",
+    q: "Is charity for every joint obligatory?",
+    a: "No. It is by way of recommendation and encouragement, not by way of obligation.",
+  },
+  {
+    t: "h16",
+    q: "What examples of charity does the hadith give?",
+    a: "Reconciling between two people; helping a man onto his mount or lifting his luggage; a good word; every step to the prayer; removing a harmful thing from the road.",
+  },
+  {
+    t: "h16",
+    q: "What is sufficient instead of charity for every joint?",
+    a: "Two rakahs that you pray in the forenoon (Duha), because that prayer moves all the joints.",
+  },
+  {
+    t: "h16",
+    q: "What is the time of Duha prayer?",
+    a: "From when the sun has reached the height of a spear (about fifteen minutes after sunrise) until about a quarter of an hour before the meridian. Offering it when it gets very hot is better. The minimum is two rakahs; there is no maximum.",
+  },
+  {
+    t: "h16",
+    q: "What does metaphorical harm on the road include?",
+    a: "Exposing innovations, reprehensible deeds, haram actions, and so on — removing that is more important than removing a physical obstacle.",
+  },
+  {
+    t: "h16",
+    q: "Why does this hadith mention joints and charity every day?",
+    a: "By way of thanking Allah for these faculties and perfect creation. Maintaining the joints in good condition requires gratitude in the form of charity.",
+  },
+  {
+    t: "h17",
+    q: "Who narrated this hadith, and where is it recorded?",
+    a: "Al-Hasan ibn Ali رضي الله عنه, asked by Abu'l-Hawra as-Sa'di. Narrated by at-Tirmidhi, who said it is a hasan sahih hadith.",
+  },
+  {
+    t: "h17",
+    q: "Who was Al-Hasan ibn Ali ibn Abi Talib?",
+    a: "The grandson of the Prophet ﷺ, one of the two leaders of the youth of Paradise. He was caliph for a few months, then yielded to Muawiyah, and died in 50 AH.",
+  },
+  {
+    t: "h17",
+    q: "What does «Leave that which makes you doubt» mean?",
+    a: "Turn away from that because of which you feel uncertain, uneasy and anxious, and take that which does not make you uncertain or anxious.",
+  },
+  {
+    t: "h17",
+    q: "What did Al-Hafiz Ibn Rajab say about this hadith?",
+    a: "It has to do with refraining from dubious matters. What is clearly halal puts the believer at ease; dubious matters make him uneasy and anxious.",
+  },
+  {
+    t: "h17",
+    q: "What did Al-Khattabi advise?",
+    a: "With regard to everything about which you are unsure, you should err on the side of caution and avoid it.",
+  },
+  {
+    t: "h17",
+    q: "What holistic principle does this hadith prove?",
+    a: "That which is certain cannot be dispelled by that which is uncertain. Certainty is followed; doubt is ignored.",
+  },
+  {
+    t: "h17",
+    q: "What did Abu Bakr رضي الله عنه do when he learned the food was from fortune-telling?",
+    a: "He put his hand in his mouth and regurgitated everything that was in his stomach. Narrated by al-Bukhari.",
+  },
+  {
+    t: "h17",
+    q: "To whom does this hadith especially apply when doubts arise?",
+    a: "Pious people whose hearts and souls are pure. Hearts darkened by sins may reverse good and wrong.",
+  },
+  {
+    t: "h18",
+    q: "Who narrated this hadith, and where is it recorded?",
+    a: "Anas ibn Malik رضي الله عنه. Agreed upon.",
+  },
+  {
+    t: "h18",
+    q: "What did the Messenger of Allah ﷺ promise the one who upholds ties of kinship?",
+    a: "Expanded provision and an extended lifespan.",
+  },
+  {
+    t: "h18",
+    q: "What does rahim literally mean, and what is meant by upholding it?",
+    a: "Literally the womb. Upholding ties means treating relatives kindly in word and deed — visiting, checking on them, helping the needy among them, and caring for their needs. Relatives include both father's and mother's side.",
+  },
+  {
+    t: "h18",
+    q: "What did Abu Bakrah رضي الله عنه narrate about severing ties of kinship?",
+    a: "There is no sin more deserving that Allah should hasten punishment for its doer in this world, in addition to what is stored for him in the Hereafter, than transgression and severing ties of kinship. Narrated by Abu Dawud with a sahih isnad.",
+  },
+  {
+    t: "h18",
+    q: "How did the scholars explain an extended lifespan when terms are already set?",
+    a: "Firstly: what appears to the angels in al-Lawh al-Mahfuz may be conditional, while Allah already knows what will happen. Secondly: the increase is barakah in the lifespan and enabling more worship.",
+  },
+  {
+    t: "h18",
+    q: "Who truly upholds ties of kinship?",
+    a: "The one who upholds ties with those who cut him off, visits those who keep a distance, and shows kindness to those who mistreat him — not merely the one who responds in kind.",
+  },
+  {
+    t: "h18",
+    q: "What did An-Nawawi say about “stuffing hot ashes in their mouths”?",
+    a: "It is as if you are feeding them hot ashes: a likeness of the sin they incur, similar to the pain of one who eats hot ashes.",
+  },
+  {
+    t: "h18",
+    q: "When is a long life not necessarily good?",
+    a: "Unless it is spent in righteous deeds. For disbelievers, extended time may only increase them in sin, as in Aal Imran 3:178.",
+  },
+  {
+    t: "h19",
+    q: "Who narrated this hadith, and where is it recorded?",
+    a: "Abu Hurayrah رضي الله عنه. Narrated by Muslim.",
+  },
+  {
+    t: "h19",
+    q: "What does removing a worldly hardship [kurbah] from a believer bring?",
+    a: "Allah will remove one of the hardships of the Day of Resurrection from him.",
+  },
+  {
+    t: "h19",
+    q: "What happens when people gather in a house of Allah to recite and study the Book?",
+    a: "Tranquillity descends, mercy overshadows them, the angels surround them, and Allah mentions them to those who are with Him.",
+  },
+  {
+    t: "h19",
+    q: "What knowledge is meant by “seeking knowledge”?",
+    a: "Islamic knowledge and fields that support it, such as Arabic language, history and so on.",
+  },
+  {
+    t: "h19",
+    q: "Helping a brother is restricted to what?",
+    a: "Helping in righteousness and piety. Helping in sin is forbidden. Helping in something permissible depends on whether it serves an interest.",
+  },
+  {
+    t: "h19",
+    q: "What did the Prophet ﷺ say about Arab and non-Arab, red and black?",
+    a: "There is no superiority for an Arab over a non-Arab, or a non-Arab over an Arab, or a red man over a black man, or a black man over a red man, except in terms of piety. Narrated by Ahmad; classed as sahih by al-Arna'ut.",
+  },
+  {
+    t: "h19",
+    q: "Who did not benefit from noble lineage, and who attained high status without it?",
+    a: "Abu Lahab did not benefit because he was a disbeliever. Bilal al-Habashi and Suhayb ar-Rumi attained high status though they were not of noble lineage.",
+  },
+  {
+    t: "h19",
+    q: "When should faults of Muslims be concealed?",
+    a: "When concealing faults serves a good purpose. The hadith encourages concealment, but the basic principles of Islam limit it to that.",
   },
 ];
 
@@ -4325,6 +5388,286 @@ export const HADITH2_QUIZ = [
     opts: ["Makkah in 10 AH", "ar-Rabdhah in 32 AH", "Damascus in 78 AH", "Madinah in 11 AH"],
     ans: 1,
     fb: "Abu Dharr died in ar-Rabdhah in 32 AH, and Abdullah ibn Mas‘ud offered the funeral prayer for him.",
+  },
+  {
+    t: "h15",
+    q: "This narration of Abu Malik al-Ash'ari is recorded by:",
+    opts: ["Al-Bukhari only", "Muslim", "Abu Dawud only", "Ahmad only"],
+    ans: 1,
+    fb: "It was narrated that Abu Malik al-Ash'ari رضي الله عنه said this, and it is narrated by Muslim.",
+  },
+  {
+    t: "h15",
+    q: "Purification is:",
+    opts: ["A small part of faith", "Half of faith", "The whole of faith", "Not part of faith"],
+    ans: 1,
+    fb: "«Purification is half of faith.»",
+  },
+  {
+    t: "h15",
+    q: "Charity in this hadith is described as:",
+    opts: ["Radiance (diya)", "Proof", "Light (nur)", "A burden of sin"],
+    ans: 1,
+    fb: "Charity is proof — definitive proof of sound faith, like the rays of the sun.",
+  },
+  {
+    t: "h15",
+    q: "Ahl as-Sunnah hold that the balance is:",
+    opts: [
+      "Only metaphorical justice",
+      "Literal, with two bowls and a pointer",
+      "Not mentioned in any text",
+      "Only for the Mutazila",
+    ],
+    ans: 1,
+    fb: "It is literal: a balance with two bowls and a pointer in which deeds will be weighed.",
+  },
+  {
+    t: "h15",
+    q: "The Quran is evidence:",
+    opts: [
+      "Only for the wealthy",
+      "For you or against you",
+      "Never against anyone",
+      "Only in this world",
+    ],
+    ans: 1,
+    fb: "You will benefit from it if you read it and act upon it; otherwise it will be proof against you.",
+  },
+  {
+    t: "h15",
+    q: "Abu Malik al-Ash'ari died in:",
+    opts: ["32 AH in ar-Rabdhah", "18 AH during the caliphate of Umar", "73 AH in Makkah", "11 AH in Madinah"],
+    ans: 1,
+    fb: "He died during the caliphate of Umar ibn al-Khattab رضي الله عنه in 18 AH.",
+  },
+  {
+    t: "h16",
+    q: "This narration of Abu Hurayrah is:",
+    opts: ["Narrated by Abu Dawud only", "Agreed upon", "A hadith qudsi only", "Narrated by at-Tirmidhi only"],
+    ans: 1,
+    fb: "It is agreed upon. Muslim also narrates that two rakahs in the forenoon suffice instead of all of that.",
+  },
+  {
+    t: "h16",
+    q: "Man has been created with how many joints?",
+    opts: ["One hundred", "Three hundred and sixty", "Seventy", "Twenty-four"],
+    ans: 1,
+    fb: "«Man has been created with three hundred and sixty joints, and for each joint charity must be given.»",
+  },
+  {
+    t: "h16",
+    q: "Charity for every joint is:",
+    opts: ["An obligation like zakat", "By way of recommendation and encouragement", "Only for the wealthy", "Only on Friday"],
+    ans: 1,
+    fb: "This is by way of recommendation and encouragement, not by way of obligation.",
+  },
+  {
+    t: "h16",
+    q: "Sufficient instead of charity for every joint is:",
+    opts: ["One rakah after Maghrib", "Two rakahs in the forenoon (Duha)", "Fasting every Monday", "Giving half a date only"],
+    ans: 1,
+    fb: "«Sufficient instead of all of that is two rakahs that you pray in the forenoon.»",
+  },
+  {
+    t: "h16",
+    q: "Removing metaphorical harm from the road includes:",
+    opts: [
+      "Only picking up rocks",
+      "Exposing innovations, reprehensible deeds and haram actions",
+      "Ignoring what harms people",
+      "Leaving the road alone",
+    ],
+    ans: 1,
+    fb: "Removing things that are harmful in a metaphorical sense is more important than removing a physical object.",
+  },
+  {
+    t: "h16",
+    q: "The minimum for Duha prayer is:",
+    opts: ["Four rakahs with a fixed maximum", "Two rakahs; there is no maximum", "Eight rakahs only", "One rakah only"],
+    ans: 1,
+    fb: "The minimum is two rakahs; there is no maximum.",
+  },
+  {
+    t: "h17",
+    q: "This narration from al-Hasan ibn Ali is recorded by:",
+    opts: ["Muslim only", "At-Tirmidhi, who classed it as hasan sahih", "Abu Dawud only", "Al-Bukhari only"],
+    ans: 1,
+    fb: "Narrated by at-Tirmidhi; he said: It is a hasan sahih hadith.",
+  },
+  {
+    t: "h17",
+    q: "The Messenger of Allah ﷺ said:",
+    opts: [
+      "Follow every doubt that comes to you",
+      "Leave that which makes you doubt for that which does not make you doubt",
+      "Ignore certainty for the sake of doubt",
+      "Doubt is better than purity",
+    ],
+    ans: 1,
+    fb: "«Leave that which makes you doubt for that which does not make you doubt.»",
+  },
+  {
+    t: "h17",
+    q: "One of the five holistic principles proven here is:",
+    opts: [
+      "Doubt always overrides certainty",
+      "That which is certain cannot be dispelled by that which is uncertain",
+      "Najasah is never certain",
+      "Wudu is never certain",
+    ],
+    ans: 1,
+    fb: "If something doubtful conflicts with something certain, follow what is certain and ignore the doubt.",
+  },
+  {
+    t: "h17",
+    q: "If you are certain you are in a state of purity, then doubt whether you invalidated wudu:",
+    opts: [
+      "You must redo wudu because of the doubt",
+      "Proceed on the basis of certainty: you are in a state of purity",
+      "You are impure until proven otherwise",
+      "The prayer is invalid in every case",
+    ],
+    ans: 1,
+    fb: "Proceed on the basis of what is certain, which is that he is in a state of purity.",
+  },
+  {
+    t: "h17",
+    q: "Al-Hasan ibn Ali died in:",
+    opts: ["18 AH", "50 AH", "32 AH", "73 AH"],
+    ans: 1,
+    fb: "He died in 50 AH.",
+  },
+  {
+    t: "h17",
+    q: "Al-Khattabi’s advice about what you are unsure of is:",
+    opts: [
+      "Always choose the doubtful option",
+      "Err on the side of caution and avoid it",
+      "Ignore the matter completely forever",
+      "Ask only after acting",
+    ],
+    ans: 1,
+    fb: "With regard to everything about which you are unsure, you should err on the side of caution and avoid it.",
+  },
+  {
+    t: "h18",
+    q: "This narration of Anas ibn Malik is:",
+    opts: ["Narrated by Muslim only", "Agreed upon", "Narrated by Abu Dawud only", "A hadith qudsi only"],
+    ans: 1,
+    fb: "It was narrated from Anas ibn Malik رضي الله عنه and it is agreed upon.",
+  },
+  {
+    t: "h18",
+    q: "Whoever would like his provision expanded and his lifespan extended should:",
+    opts: ["Sever ties of kinship", "Uphold ties of kinship", "Avoid all relatives", "Live alone"],
+    ans: 1,
+    fb: "«Whoever would like his provision to be expanded and his lifespan to be extended, let him uphold ties of kinship.»",
+  },
+  {
+    t: "h18",
+    q: "The word rahim literally refers to:",
+    opts: ["Gold", "The womb", "A mountain", "A marketplace"],
+    ans: 1,
+    fb: "Rahim literally refers to the womb of a woman, and is used metaphorically for ties of kinship.",
+  },
+  {
+    t: "h18",
+    q: "The best explanation of an “extended” lifespan with a fixed term is:",
+    opts: [
+      "Allah does not know what will happen",
+      "What appears to the angels in al-Lawh al-Mahfuz may be conditional, while Allah already knows",
+      "Lifespans never change in any sense",
+      "Only the Mutazila explain this",
+    ],
+    ans: 1,
+    fb: "In al-Lawh al-Mahfuz it may appear that the lifespan increases if he upholds ties; Allah already knows what will happen. {Allah eliminates what He wills or confirms} [ar-Ra'd 13:39].",
+  },
+  {
+    t: "h18",
+    q: "True upholding of kinship ties means:",
+    opts: [
+      "Only responding when relatives are kind",
+      "Upholding ties with those who cut you off",
+      "Cutting off all relatives first",
+      "Visiting only the wealthy among them",
+    ],
+    ans: 1,
+    fb: "The one who upholds ties is not the one who responds in kind; rather the one who, if his relatives cut him off, upholds ties with them.",
+  },
+  {
+    t: "h18",
+    q: "Severing ties of kinship is:",
+    opts: [
+      "A small matter with no worldly effect",
+      "Cursed in the Book of Allah, and among the sins for which punishment may be hastened in this world",
+      "Recommended for the strong",
+      "Only a social custom",
+    ],
+    ans: 1,
+    fb: "Such a one is cursed in the Book of Allah, and the hadith of Abu Bakrah says there is no sin more deserving that Allah should hasten punishment for it in this world, along with what is stored in the Hereafter.",
+  },
+  {
+    t: "h19",
+    q: "This narration of Abu Hurayrah is recorded by:",
+    opts: ["Al-Bukhari only", "Muslim", "Abu Dawud only", "At-Tirmidhi only"],
+    ans: 1,
+    fb: "It was narrated that Abu Hurayrah رضي الله عنه said this, and it is narrated by Muslim.",
+  },
+  {
+    t: "h19",
+    q: "Whoever removes a worldly hardship from a believer:",
+    opts: [
+      "Gains nothing in the Hereafter",
+      "Allah will remove one of the hardships of the Day of Resurrection from him",
+      "Must conceal every public sin always",
+      "Is slowed down by his lineage",
+    ],
+    ans: 1,
+    fb: "«Whoever removes a worldly hardship [kurbah] from a believer, Allah will remove one of the hardships of the Day of Resurrection from him.»",
+  },
+  {
+    t: "h19",
+    q: "Whoever follows a path seeking knowledge:",
+    opts: [
+      "Gains only worldly status",
+      "Allah will make a path to Paradise easy for him",
+      "Must abandon Arabic and history",
+      "Is harmed by his lineage",
+    ],
+    ans: 1,
+    fb: "«Whoever follows a path seeking knowledge, Allah will make a path to Paradise easy for him.»",
+  },
+  {
+    t: "h19",
+    q: "Helping a brother in sin is:",
+    opts: [
+      "Always recommended",
+      "Forbidden, because Allah says not to cooperate in sin and aggression",
+      "The same as helping in piety",
+      "Only for the wealthy",
+    ],
+    ans: 1,
+    fb: "Help is restricted to righteousness and piety. Helping in sin is forbidden [al-Ma'idah 5:2].",
+  },
+  {
+    t: "h19",
+    q: "Superiority among people is only by:",
+    opts: ["Lineage", "Piety", "Colour", "Wealth"],
+    ans: 1,
+    fb: "There is no superiority for an Arab over a non-Arab… except in terms of piety.",
+  },
+  {
+    t: "h19",
+    q: "Whoever is slowed down by his deeds:",
+    opts: [
+      "Will be saved by noble lineage",
+      "His lineage will not help him to get ahead",
+      "Needs no righteous deeds",
+      "Is better than those who strive",
+    ],
+    ans: 1,
+    fb: "«Whoever is slowed down by his deeds, his lineage will not help him to get ahead.»",
   },
 ];
 
